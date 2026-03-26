@@ -1,0 +1,28 @@
+{
+  "model": "research_sparse_assoclite_relsharp",
+  "params": 137014,
+  "runtime_sec": 70.55537350001396,
+  "mean_step_sec": 1.448138916666115,
+  "train_tokens_per_sec": 1060.671723080378,
+  "forward_tokens_per_sec": 3252.061782819324,
+  "peak_memory_mb": 41.7998046875,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.6108149053085095,
+      "token_accuracy": 3.0518043793392844e-05
+    },
+    {
+      "step": 3,
+      "loss": 4.807294622300336,
+      "token_accuracy": 0.15878538185702296
+    },
+    {
+      "step": 6,
+      "loss": 3.925086050149259,
+      "token_accuracy": 0.15880064087891965
+    }
+  ],
+  "best_val_loss": 3.925086050149259,
+  "final_token_accuracy": 0.15880064087891965
+}

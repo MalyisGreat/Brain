@@ -1,0 +1,75 @@
+{
+  "model": "gru",
+  "seed": 0,
+  "params": 76993,
+  "initial_val_loss": 5.5986817176567385,
+  "best_val_loss": 2.905311427102206,
+  "best_val_bits_per_byte": 4.19147838811839,
+  "best_val_perplexity": 18.270932829946958,
+  "test_loss": 2.9026617157311008,
+  "test_bits_per_byte": 4.187655662663509,
+  "test_perplexity": 18.222584214692407,
+  "test_token_accuracy": 0.23549248493171587,
+  "best_step": 30,
+  "max_updates": 30,
+  "eval_interval": 10,
+  "batch_size": 32,
+  "seq_len": 64,
+  "total_train_tokens": 61440,
+  "tokens_per_sec": 112580.48432512091,
+  "runtime_sec": 0.5457429000089178,
+  "aux_metrics": {
+    "event_rate": 1.0,
+    "active_fraction": 1.0
+  },
+  "curve": [
+    {
+      "step": 0,
+      "tokens_seen": 0,
+      "train_loss": NaN,
+      "loss": 5.5986817176567385,
+      "perplexity": 270.0701439476127,
+      "bits_per_byte": 8.07719034957908,
+      "token_accuracy": 0.0007934691386282139,
+      "tokens": 65535.0,
+      "event_rate": 1.0,
+      "active_fraction": 1.0
+    },
+    {
+      "step": 10,
+      "tokens_seen": 20480,
+      "train_loss": 4.4116918563842775,
+      "loss": 3.2958542497750867,
+      "perplexity": 27.00046936589012,
+      "bits_per_byte": 4.754912581643333,
+      "token_accuracy": 0.1560234988937209,
+      "tokens": 65535.0,
+      "event_rate": 1.0,
+      "active_fraction": 1.0
+    },
+    {
+      "step": 20,
+      "tokens_seen": 40960,
+      "train_loss": 3.1967613458633424,
+      "loss": 3.0938860650883666,
+      "perplexity": 22.0626484898361,
+      "bits_per_byte": 4.463534083178455,
+      "token_accuracy": 0.1783016708628977,
+      "tokens": 65535.0,
+      "event_rate": 1.0,
+      "active_fraction": 1.0
+    },
+    {
+      "step": 30,
+      "tokens_seen": 61440,
+      "train_loss": 3.0147303342819214,
+      "loss": 2.905311427102206,
+      "perplexity": 18.270932829946958,
+      "bits_per_byte": 4.19147838811839,
+      "token_accuracy": 0.23692683299000533,
+      "tokens": 65535.0,
+      "event_rate": 1.0,
+      "active_fraction": 1.0
+    }
+  ]
+}

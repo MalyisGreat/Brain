@@ -1,0 +1,3 @@
+Associative fallback
+
+Can weak-relation tokens bypass explicit relation memory and ride a cheaper associative path?

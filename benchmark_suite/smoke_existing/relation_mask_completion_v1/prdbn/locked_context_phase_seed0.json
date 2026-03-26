@@ -1,0 +1,32 @@
+{
+  "benchmark_name": "relation_mask_completion_v1",
+  "seed": 0,
+  "params": 661,
+  "best_epoch": 1,
+  "val_loss": 0.6928948760032654,
+  "val_accuracy": 0.59375,
+  "test_loss": 0.6934000849723816,
+  "test_accuracy": 0.4375,
+  "runtime_sec": 0.7658187000051839,
+  "manifest_sha256": "d8ddee285011be4691c7f38c16f531cbf459e1d4886d4b927024c1676bf42fc9",
+  "split_sha256": {
+    "train": "f560c88f4898fd53ff33b80763e3eb2e7e31e6e2f5f3737ae0d03725d560bc4a",
+    "val": "533da0156740dc7c50862ff301fa0dedc712bf6fd896d872e5303419fe232e16",
+    "test": "554f89978ccd2d5372ddf1e3e76daa620cc77f9199bb1e537ed649292cc030e5"
+  },
+  "aux_metrics": {
+    "event_rate": 0.012015063315629959,
+    "active_fraction": 0.003162202425301075
+  },
+  "config": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": 1,
+    "max_eval_batches": 1,
+    "device": "cpu"
+  }
+}

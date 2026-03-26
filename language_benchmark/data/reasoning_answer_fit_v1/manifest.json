@@ -1,0 +1,79 @@
+{
+  "spec": {
+    "name": "reasoning_answer_fit_v1",
+    "description": "Choose the correct answer to a language-based reasoning question.",
+    "genre": "reasoning",
+    "context_dim": 16,
+    "max_seq_len": 160,
+    "vocab_size": 512
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reasoning_answer_fit_v1\\splits\\train.pt",
+      "sha256": "ea7b242cf3e2904ff0ad57a6c637352f6fa6d10670312cff5e2e0a582481068e",
+      "size": 72,
+      "source_count": 18,
+      "positive_count": 18,
+      "negative_count": 54,
+      "mean_tokens": 74.01388888888889,
+      "mean_oov_tokens": 13.402777777777779,
+      "unique_topics": [
+        "because clause reference",
+        "charity boxes",
+        "classroom supplies",
+        "delivery route",
+        "directions in town",
+        "doubling a recipe",
+        "height comparison",
+        "inventory count",
+        "meeting room change",
+        "package recipient",
+        "repair responsibility",
+        "rescheduled meeting",
+        "seating arrangement",
+        "shelf location",
+        "sibling visit",
+        "title disambiguation",
+        "tool reference",
+        "travel connection"
+      ]
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reasoning_answer_fit_v1\\splits\\val.pt",
+      "sha256": "0361b5ab6131a8f1887088ece38389fe0fb53bda50db406d3990fed6fb2e0dfd",
+      "size": 28,
+      "source_count": 7,
+      "positive_count": 7,
+      "negative_count": 21,
+      "mean_tokens": 73.0,
+      "mean_oov_tokens": 21.357142857142858,
+      "unique_topics": [
+        "age comparison",
+        "appointment timing",
+        "club membership",
+        "league standings",
+        "ownership transfer",
+        "rain plan",
+        "wet floor clue"
+      ]
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reasoning_answer_fit_v1\\splits\\test.pt",
+      "sha256": "c9d6893adc5b85937a3e37272f4c7730c612fad70d6665f75c99f42ae7475e2c",
+      "size": 20,
+      "source_count": 5,
+      "positive_count": 5,
+      "negative_count": 15,
+      "mean_tokens": 72.0,
+      "mean_oov_tokens": 19.9,
+      "unique_topics": [
+        "early deadline",
+        "hospital shift coverage",
+        "lab safety rule",
+        "line at the theater",
+        "project assignment"
+      ]
+    }
+  }
+}

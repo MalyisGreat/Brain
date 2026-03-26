@@ -1,0 +1,35 @@
+{
+  "date": "2026-03-25",
+  "best_variant_name": "moonshot_celllite_delta",
+  "selection_basis": "best current compute-base variant after the follow-on moonshot pass, edging out compute_celllite_condskip on the shared verification run with slightly lower FineWeb validation loss and slightly better runtime",
+  "notes": [
+    "moonshot_celllite_delta keeps the compact entity/cell world of compute_celllite_condskip but adds delta-write updates to make relation writes more novelty-sensitive.",
+    "In the moonshot verification run it was slightly better than compute_celllite_condskip on both validation loss and runtime.",
+    "The gain is incremental, not a step change, so compute_celllite_condskip remains the main fallback reference.",
+    "The original language-first champion research_sparse_assoclite is still preserved in current_best_pre_compute_round1_20260325.json.",
+    "Native-task behavior is still slightly weaker than the older language-first variants, so this promotion is for the compute-base objective."
+  ],
+  "best_runtime_compare": {
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round1_verify\\summary.json",
+    "best_val_loss": 3.2070918520737304,
+    "final_token_accuracy": 0.1590142671854734,
+    "runtime_sec": 63.722925799986115,
+    "mean_step_sec": 1.1659120399941458
+  },
+  "previous_quality_champion": {
+    "variant_name": "compute_celllite_condskip",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round1_verify\\summary.json",
+    "best_val_loss": 3.2071596955892887,
+    "final_token_accuracy": 0.1590142671854734,
+    "runtime_sec": 65.06014779998804,
+    "mean_step_sec": 1.1932047499984038
+  },
+  "previous_efficiency_champion": {
+    "variant_name": "compute_combo_fastbase",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round1_verify\\summary.json",
+    "best_val_loss": 3.3522277479724005,
+    "final_token_accuracy": 0.17892729076066224,
+    "runtime_sec": 44.31424179999158,
+    "mean_step_sec": 1.1374768750029034
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "task": "locked_shared",
+    "model": "hybrid_rdn",
+    "params": 4739,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "task": "locked_shared",
+        "model": "hybrid_rdn",
+        "seed": 0,
+        "params": 4739,
+        "best_epoch": 1,
+        "val_loss": 0.7364083528518677,
+        "test_loss": 0.7098756432533264,
+        "test_accuracy": 0.4375,
+        "test_mae": null,
+        "event_rate": 0.1958657205104828,
+        "active_fraction": 0.007452391553670168,
+        "runtime_sec": 1.8625433000051999
+      }
+    ],
+    "mean_val_loss": 0.7364083528518677,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 0.7098756432533264,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 0.1958657205104828,
+    "std_event_rate": 0.0,
+    "mean_active_fraction": 0.007452391553670168,
+    "std_active_fraction": 0.0,
+    "mean_runtime_sec": 1.8625433444976807,
+    "std_runtime_sec": 0.0,
+    "mean_test_accuracy": 0.4375,
+    "std_test_accuracy": 0.0
+  }
+]

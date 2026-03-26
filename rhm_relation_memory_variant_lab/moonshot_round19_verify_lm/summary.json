@@ -1,0 +1,135 @@
+{
+  "models": [
+    {
+      "model": "moonshot_compresscache_factorutility_rolefloor",
+      "params": 135798,
+      "runtime_sec": 61.89680529999896,
+      "mean_step_sec": 1.0691218300024048,
+      "tokens_per_sec": 1436.6931409459155,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.544799804425561,
+          "token_accuracy": 7.629510948348211e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7928893330059545,
+          "token_accuracy": 0.1593957427328908
+        },
+        {
+          "step": 10,
+          "loss": 3.134652097908958,
+          "token_accuracy": 0.18866254673075455
+        }
+      ],
+      "best_val_loss": 3.134652097908958,
+      "final_token_accuracy": 0.18866254673075455
+    },
+    {
+      "model": "moonshot_compresscache_factorutility_contrastrole",
+      "params": 135798,
+      "runtime_sec": 63.41135760000907,
+      "mean_step_sec": 1.1059908500028541,
+      "tokens_per_sec": 1388.7999163790878,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.544671614968441,
+          "token_accuracy": 7.629510948348211e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7931619639581116,
+          "token_accuracy": 0.15933470664530403
+        },
+        {
+          "step": 10,
+          "loss": 3.134820228016985,
+          "token_accuracy": 0.18873884184023804
+        }
+      ],
+      "best_val_loss": 3.134820228016985,
+      "final_token_accuracy": 0.18873884184023804
+    },
+    {
+      "model": "moonshot_compresscache_factorutility_orthocontrast",
+      "params": 135798,
+      "runtime_sec": 64.32361160000437,
+      "mean_step_sec": 1.1103604499978246,
+      "tokens_per_sec": 1383.3345739241788,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.544613188108173,
+          "token_accuracy": 9.155413138017853e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7940304209367994,
+          "token_accuracy": 0.15933470664530403
+        },
+        {
+          "step": 10,
+          "loss": 3.134891042013031,
+          "token_accuracy": 0.18873884184023804
+        }
+      ],
+      "best_val_loss": 3.134891042013031,
+      "final_token_accuracy": 0.18873884184023804
+    },
+    {
+      "model": "moonshot_compresscache_factorutility",
+      "params": 135798,
+      "runtime_sec": 62.23213290001149,
+      "mean_step_sec": 1.0861660800059325,
+      "tokens_per_sec": 1414.148377743126,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.545051650625531,
+          "token_accuracy": 9.155413138017853e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7943178056169904,
+          "token_accuracy": 0.1593957427328908
+        },
+        {
+          "step": 10,
+          "loss": 3.135327720751231,
+          "token_accuracy": 0.18873884184023804
+        }
+      ],
+      "best_val_loss": 3.135327720751231,
+      "final_token_accuracy": 0.18873884184023804
+    },
+    {
+      "model": "moonshot_skipsemantic_compresscache",
+      "params": 135798,
+      "runtime_sec": 68.65437249999377,
+      "mean_step_sec": 1.2508922599983634,
+      "tokens_per_sec": 1227.9234983850724,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.554465858579964,
+          "token_accuracy": 3.0518043793392844e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7724930201059186,
+          "token_accuracy": 0.1590142671854734
+        },
+        {
+          "step": 10,
+          "loss": 3.145724435539097,
+          "token_accuracy": 0.18628213931486992
+        }
+      ],
+      "best_val_loss": 3.145724435539097,
+      "final_token_accuracy": 0.18628213931486992
+    }
+  ],
+  "elapsed_sec": 328.6121473000094
+}

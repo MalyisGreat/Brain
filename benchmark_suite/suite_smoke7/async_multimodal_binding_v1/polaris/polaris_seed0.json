@@ -1,0 +1,34 @@
+{
+  "task": "async_multimodal_binding_v1",
+  "model": "polaris",
+  "benchmark_name": "async_multimodal_binding_v1",
+  "seed": 0,
+  "params": 18178,
+  "best_epoch": 1,
+  "val_loss": 0.6903070211410522,
+  "val_accuracy": 0.59375,
+  "test_loss": 0.7276167273521423,
+  "test_accuracy": 0.46875,
+  "runtime_sec": 1.2586387999981525,
+  "manifest_sha256": "b6a14f4b3b71ab1aa54cf6d9fffd84c543b964f5e79db6f6d7cd95a263a5071b",
+  "split_sha256": {
+    "train": "38bf3b6a4c2e80af8105c142389cbe51b349292d82da040fbd9fbaac5a46155b",
+    "val": "fd4f9a4425d8fba0efd73eb65fd3246c354418d30da92533e22ead63e03fd1c6",
+    "test": "034f7aedb797eb13ad76c060d05cd88dd3f1051009e9c08a34989545d893d60c"
+  },
+  "aux_metrics": {
+    "event_rate": 0.3747965395450592,
+    "active_fraction": 0.3462863266468048
+  },
+  "config": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": 1,
+    "max_eval_batches": 1,
+    "device": "cpu"
+  }
+}

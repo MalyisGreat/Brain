@@ -1,0 +1,228 @@
+{
+  "benchmark_name": "locked_context_phase_window_v1",
+  "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+  "split_sha256": {
+    "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+    "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+    "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+  },
+  "models": [
+    "pacdr",
+    "cgwp",
+    "prdbn",
+    "hybrid_rdn"
+  ],
+  "seeds": [
+    0
+  ],
+  "runs": [
+    {
+      "model": "pacdr",
+      "seed": 0,
+      "params": 60,
+      "best_epoch": 1,
+      "val_loss": 0.6505321860313416,
+      "val_accuracy": 0.65625,
+      "test_loss": 0.6928916573524475,
+      "test_accuracy": 0.546875,
+      "runtime_sec": 0.31447969999862835,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      },
+      "event_rate": 0.0684257447719574,
+      "active_fraction": 0.0634765625,
+      "mask_sparsity": null,
+      "effective_weight_sparsity": null
+    },
+    {
+      "model": "cgwp",
+      "seed": 0,
+      "params": 111,
+      "best_epoch": 1,
+      "val_loss": 2.716613531112671,
+      "val_accuracy": 0.34375,
+      "test_loss": 2.202359914779663,
+      "test_accuracy": 0.453125,
+      "runtime_sec": 0.08220040000014706,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      },
+      "event_rate": 0.20741795003414154,
+      "active_fraction": 1.0,
+      "mask_sparsity": 0.4166666567325592,
+      "effective_weight_sparsity": 0.5
+    },
+    {
+      "model": "prdbn",
+      "seed": 0,
+      "params": 201,
+      "best_epoch": 1,
+      "val_loss": 0.6699659824371338,
+      "val_accuracy": 0.65625,
+      "test_loss": 0.6899244785308838,
+      "test_accuracy": 0.546875,
+      "runtime_sec": 0.4562126000018907,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      },
+      "event_rate": 0.7854463458061218,
+      "active_fraction": 0.80810546875,
+      "mask_sparsity": null,
+      "effective_weight_sparsity": null
+    },
+    {
+      "model": "hybrid_rdn",
+      "seed": 0,
+      "params": 3620,
+      "best_epoch": 1,
+      "val_loss": 0.786239504814148,
+      "val_accuracy": 0.34375,
+      "test_loss": 0.7416988015174866,
+      "test_accuracy": 0.453125,
+      "runtime_sec": 1.156125699999393,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      },
+      "event_rate": 0.3573623597621918,
+      "active_fraction": 0.263216108083725,
+      "mask_sparsity": null,
+      "effective_weight_sparsity": null
+    }
+  ],
+  "aggregates": [
+    {
+      "model": "pacdr",
+      "params": 60,
+      "seeds": [
+        0
+      ],
+      "mean_val_loss": 0.6505321860313416,
+      "std_val_loss": 0.0,
+      "mean_val_accuracy": 0.65625,
+      "std_val_accuracy": 0.0,
+      "mean_test_loss": 0.6928916573524475,
+      "std_test_loss": 0.0,
+      "mean_test_accuracy": 0.546875,
+      "std_test_accuracy": 0.0,
+      "mean_runtime_sec": 0.3144797086715698,
+      "std_runtime_sec": 0.0,
+      "mean_event_rate": 0.0684257447719574,
+      "std_event_rate": 0.0,
+      "mean_active_fraction": 0.0634765625,
+      "std_active_fraction": 0.0,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      }
+    },
+    {
+      "model": "cgwp",
+      "params": 111,
+      "seeds": [
+        0
+      ],
+      "mean_val_loss": 2.716613531112671,
+      "std_val_loss": 0.0,
+      "mean_val_accuracy": 0.34375,
+      "std_val_accuracy": 0.0,
+      "mean_test_loss": 2.202359914779663,
+      "std_test_loss": 0.0,
+      "mean_test_accuracy": 0.453125,
+      "std_test_accuracy": 0.0,
+      "mean_runtime_sec": 0.08220040053129196,
+      "std_runtime_sec": 0.0,
+      "mean_event_rate": 0.20741795003414154,
+      "std_event_rate": 0.0,
+      "mean_active_fraction": 1.0,
+      "std_active_fraction": 0.0,
+      "mean_mask_sparsity": 0.4166666567325592,
+      "std_mask_sparsity": 0.0,
+      "mean_effective_weight_sparsity": 0.5,
+      "std_effective_weight_sparsity": 0.0,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      }
+    },
+    {
+      "model": "prdbn",
+      "params": 201,
+      "seeds": [
+        0
+      ],
+      "mean_val_loss": 0.6699659824371338,
+      "std_val_loss": 0.0,
+      "mean_val_accuracy": 0.65625,
+      "std_val_accuracy": 0.0,
+      "mean_test_loss": 0.6899244785308838,
+      "std_test_loss": 0.0,
+      "mean_test_accuracy": 0.546875,
+      "std_test_accuracy": 0.0,
+      "mean_runtime_sec": 0.4562126100063324,
+      "std_runtime_sec": 0.0,
+      "mean_event_rate": 0.7854463458061218,
+      "std_event_rate": 0.0,
+      "mean_active_fraction": 0.80810546875,
+      "std_active_fraction": 0.0,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      }
+    },
+    {
+      "model": "hybrid_rdn",
+      "params": 3620,
+      "seeds": [
+        0
+      ],
+      "mean_val_loss": 0.786239504814148,
+      "std_val_loss": 0.0,
+      "mean_val_accuracy": 0.34375,
+      "std_val_accuracy": 0.0,
+      "mean_test_loss": 0.7416988015174866,
+      "std_test_loss": 0.0,
+      "mean_test_accuracy": 0.453125,
+      "std_test_accuracy": 0.0,
+      "mean_runtime_sec": 1.1561256647109985,
+      "std_runtime_sec": 0.0,
+      "mean_event_rate": 0.3573623597621918,
+      "std_event_rate": 0.0,
+      "mean_active_fraction": 0.263216108083725,
+      "std_active_fraction": 0.0,
+      "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+      "split_sha256": {
+        "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+        "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+        "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+      }
+    }
+  ],
+  "invocation": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "device": "cpu",
+    "max_train_batches": 1,
+    "max_eval_batches": 1
+  }
+}

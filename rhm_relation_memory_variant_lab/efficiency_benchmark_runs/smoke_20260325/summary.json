@@ -1,0 +1,432 @@
+{
+  "suite_name": "rhm_efficiency_benchmark_v1",
+  "current_best_variant": "moonshot_skipsemantic_compresscache",
+  "rows": [
+    {
+      "corpus": "fineweb_edu",
+      "train_bytes": 150000,
+      "model": "gru",
+      "params": 76993,
+      "initial_val_loss": 5.585308849811554,
+      "best_val_loss": 4.598902583122253,
+      "final_token_accuracy": 0.14737955729166666,
+      "loss_drop": 0.9864062666893005,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 0.2929753000207711,
+      "tokens_per_sec": 20971.051141732452,
+      "mean_event_rate": 1.0,
+      "mean_active_fraction": 1.0,
+      "mean_coherence": 0.0,
+      "mean_router_sparsity": 0.0,
+      "loss_drop_per_sec": 3.366858116091586,
+      "loss_drop_per_million_tokens": 160.54789496896169,
+      "loss_drop_per_param_second_proxy": 43.729405479609646,
+      "model_family": "gru",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.585308849811554,
+          "token_accuracy": 0.00048828125,
+          "tokens": 12288.0,
+          "event_rate": 1.0,
+          "active_fraction": 1.0
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 5.181711137294769,
+          "token_accuracy": 0.09326171875,
+          "tokens": 12288.0,
+          "event_rate": 1.0,
+          "active_fraction": 1.0
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.598902583122253,
+          "token_accuracy": 0.14737955729166666,
+          "tokens": 12288.0,
+          "event_rate": 1.0,
+          "active_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "corpus": "fineweb_edu",
+      "train_bytes": 150000,
+      "model": "transformer",
+      "params": 158145,
+      "initial_val_loss": 5.560759782791138,
+      "best_val_loss": 4.249209880828857,
+      "final_token_accuracy": 0.10294596354166667,
+      "loss_drop": 1.3115499019622803,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 0.15072020000661723,
+      "tokens_per_sec": 40764.27711567695,
+      "mean_event_rate": 0.0,
+      "mean_active_fraction": 0.0,
+      "mean_coherence": 0.0,
+      "mean_router_sparsity": 0.0,
+      "loss_drop_per_sec": 8.701885360453993,
+      "loss_drop_per_million_tokens": 213.46840852250654,
+      "loss_drop_per_param_second_proxy": 55.02472642482527,
+      "model_family": "transformer",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.560759782791138,
+          "token_accuracy": 0.0025227864583333335,
+          "tokens": 12288.0,
+          "event_rate": 0.0,
+          "active_fraction": 0.0,
+          "coherence": 0.0,
+          "router_sparsity": 0.0
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 5.012877583503723,
+          "token_accuracy": 0.11149088541666667,
+          "tokens": 12288.0,
+          "event_rate": 0.0,
+          "active_fraction": 0.0,
+          "coherence": 0.0,
+          "router_sparsity": 0.0
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.249209880828857,
+          "token_accuracy": 0.10294596354166667,
+          "tokens": 12288.0,
+          "event_rate": 0.0,
+          "active_fraction": 0.0,
+          "coherence": 0.0,
+          "router_sparsity": 0.0
+        }
+      ]
+    },
+    {
+      "corpus": "fineweb_edu",
+      "train_bytes": 150000,
+      "model": "rhm",
+      "params": 147192,
+      "initial_val_loss": 5.481336176395416,
+      "best_val_loss": 4.157687187194824,
+      "final_token_accuracy": 0.16194661458333334,
+      "loss_drop": 1.323648989200592,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 26.575092899991432,
+      "tokens_per_sec": 231.1939236909302,
+      "mean_event_rate": 0.6841912344098091,
+      "mean_active_fraction": 0.3036041334271431,
+      "mean_coherence": 0.0,
+      "mean_router_sparsity": 0.0,
+      "loss_drop_per_sec": 0.04980787815801083,
+      "loss_drop_per_million_tokens": 215.4376610027005,
+      "loss_drop_per_param_second_proxy": 0.33838712809127425,
+      "model_family": "rhm",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.481336176395416,
+          "token_accuracy": 0.001220703125,
+          "tokens": 12288.0,
+          "event_rate": 0.6520641222596169,
+          "active_fraction": 0.2598622739315033
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 4.893631398677826,
+          "token_accuracy": 0.158447265625,
+          "tokens": 12288.0,
+          "event_rate": 0.7170510664582253,
+          "active_fraction": 0.2638041265308857
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.157687187194824,
+          "token_accuracy": 0.16194661458333334,
+          "tokens": 12288.0,
+          "event_rate": 0.6841912344098091,
+          "active_fraction": 0.3036041334271431
+        }
+      ]
+    },
+    {
+      "corpus": "fineweb_edu",
+      "train_bytes": 150000,
+      "model": "current_best",
+      "params": 136134,
+      "initial_val_loss": 5.55655312538147,
+      "best_val_loss": 4.275738179683685,
+      "final_token_accuracy": 0.16129557291666666,
+      "loss_drop": 1.2808149456977844,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 15.011557600024389,
+      "tokens_per_sec": 409.2846434529897,
+      "mean_event_rate": 0.6121963560581207,
+      "mean_active_fraction": 0.3256998732686043,
+      "mean_coherence": 0.4682329259812832,
+      "mean_router_sparsity": 0.22288627177476883,
+      "loss_drop_per_sec": 0.08532192193671519,
+      "loss_drop_per_million_tokens": 208.46597423466542,
+      "loss_drop_per_param_second_proxy": 0.6267495404286598,
+      "model_family": "variant_rhm",
+      "variant_name": "moonshot_skipsemantic_compresscache",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.55655312538147,
+          "token_accuracy": 0.0010579427083333333,
+          "tokens": 12288.0,
+          "event_rate": 0.7217797785997391,
+          "active_fraction": 0.2333658915013075,
+          "coherence": 0.5649322494864464,
+          "router_sparsity": 0.21111753024160862
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 4.940069258213043,
+          "token_accuracy": 0.160888671875,
+          "tokens": 12288.0,
+          "event_rate": 0.6484732404351234,
+          "active_fraction": 0.3473144583404064,
+          "coherence": 0.4983457922935486,
+          "router_sparsity": 0.20180893316864967
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.275738179683685,
+          "token_accuracy": 0.16129557291666666,
+          "tokens": 12288.0,
+          "event_rate": 0.6121963560581207,
+          "active_fraction": 0.3256998732686043,
+          "coherence": 0.4682329259812832,
+          "router_sparsity": 0.22288627177476883
+        }
+      ]
+    },
+    {
+      "corpus": "tinystories",
+      "train_bytes": 150000,
+      "model": "gru",
+      "params": 76993,
+      "initial_val_loss": 5.580788254737854,
+      "best_val_loss": 4.533791363239288,
+      "final_token_accuracy": 0.193359375,
+      "loss_drop": 1.0469968914985657,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 0.07850779997534119,
+      "tokens_per_sec": 78259.73982113614,
+      "mean_event_rate": 1.0,
+      "mean_active_fraction": 1.0,
+      "mean_coherence": 0.0,
+      "mean_router_sparsity": 0.0,
+      "loss_drop_per_sec": 13.33621489619402,
+      "loss_drop_per_million_tokens": 170.40965030901134,
+      "loss_drop_per_param_second_proxy": 173.21334272198797,
+      "model_family": "gru",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.580788254737854,
+          "token_accuracy": 0.00048828125,
+          "tokens": 12288.0,
+          "event_rate": 1.0,
+          "active_fraction": 1.0
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 5.148263990879059,
+          "token_accuracy": 0.10791015625,
+          "tokens": 12288.0,
+          "event_rate": 1.0,
+          "active_fraction": 1.0
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.533791363239288,
+          "token_accuracy": 0.193359375,
+          "tokens": 12288.0,
+          "event_rate": 1.0,
+          "active_fraction": 1.0
+        }
+      ]
+    },
+    {
+      "corpus": "tinystories",
+      "train_bytes": 150000,
+      "model": "transformer",
+      "params": 158145,
+      "initial_val_loss": 5.5827102065086365,
+      "best_val_loss": 4.268022954463959,
+      "final_token_accuracy": 0.209716796875,
+      "loss_drop": 1.3146872520446777,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 0.12642349998350255,
+      "tokens_per_sec": 48598.55960958012,
+      "mean_event_rate": 0.0,
+      "mean_active_fraction": 0.0,
+      "mean_coherence": 0.0,
+      "mean_router_sparsity": 0.0,
+      "loss_drop_per_sec": 10.399073370190163,
+      "loss_drop_per_million_tokens": 213.97904492914677,
+      "loss_drop_per_param_second_proxy": 65.75657384166531,
+      "model_family": "transformer",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.5827102065086365,
+          "token_accuracy": 0.00146484375,
+          "tokens": 12288.0,
+          "event_rate": 0.0,
+          "active_fraction": 0.0,
+          "coherence": 0.0,
+          "router_sparsity": 0.0
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 5.03248006105423,
+          "token_accuracy": 0.14298502604166666,
+          "tokens": 12288.0,
+          "event_rate": 0.0,
+          "active_fraction": 0.0,
+          "coherence": 0.0,
+          "router_sparsity": 0.0
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.268022954463959,
+          "token_accuracy": 0.209716796875,
+          "tokens": 12288.0,
+          "event_rate": 0.0,
+          "active_fraction": 0.0,
+          "coherence": 0.0,
+          "router_sparsity": 0.0
+        }
+      ]
+    },
+    {
+      "corpus": "tinystories",
+      "train_bytes": 150000,
+      "model": "rhm",
+      "params": 147192,
+      "initial_val_loss": 5.475911498069763,
+      "best_val_loss": 4.104572296142578,
+      "final_token_accuracy": 0.19140625,
+      "loss_drop": 1.371339201927185,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 26.408473499992397,
+      "tokens_per_sec": 232.65259917434338,
+      "mean_event_rate": 0.6845730021595955,
+      "mean_active_fraction": 0.3223114088177681,
+      "mean_coherence": 0.0,
+      "mean_router_sparsity": 0.0,
+      "loss_drop_per_sec": 0.05192799962207508,
+      "loss_drop_per_million_tokens": 223.19973989700276,
+      "loss_drop_per_param_second_proxy": 0.3527909099820309,
+      "model_family": "rhm",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.475911498069763,
+          "token_accuracy": 0.00146484375,
+          "tokens": 12288.0,
+          "event_rate": 0.6508727595210075,
+          "active_fraction": 0.25387574173510075
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 4.8640830516815186,
+          "token_accuracy": 0.19051106770833334,
+          "tokens": 12288.0,
+          "event_rate": 0.7148920148611069,
+          "active_fraction": 0.2437845915555954
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.104572296142578,
+          "token_accuracy": 0.19140625,
+          "tokens": 12288.0,
+          "event_rate": 0.6845730021595955,
+          "active_fraction": 0.3223114088177681
+        }
+      ]
+    },
+    {
+      "corpus": "tinystories",
+      "train_bytes": 150000,
+      "model": "current_best",
+      "params": 136134,
+      "initial_val_loss": 5.546076476573944,
+      "best_val_loss": 4.1589475274086,
+      "final_token_accuracy": 0.19091796875,
+      "loss_drop": 1.3871289491653442,
+      "train_tokens_seen": 6144,
+      "runtime_sec": 14.99643230001675,
+      "tokens_per_sec": 409.69744517121836,
+      "mean_event_rate": 0.6146588698029518,
+      "mean_active_fraction": 0.34344077855348587,
+      "mean_coherence": 0.4665067456662655,
+      "mean_router_sparsity": 0.22144197300076485,
+      "loss_drop_per_sec": 0.09249726344337213,
+      "loss_drop_per_million_tokens": 225.7696857365469,
+      "loss_drop_per_param_second_proxy": 0.6794574716336266,
+      "model_family": "variant_rhm",
+      "variant_name": "moonshot_skipsemantic_compresscache",
+      "curve": [
+        {
+          "step": 0,
+          "train_tokens_seen": 0,
+          "loss": 5.546076476573944,
+          "token_accuracy": 0.0008138020833333334,
+          "tokens": 12288.0,
+          "event_rate": 0.7205103039741516,
+          "active_fraction": 0.23367513716220856,
+          "coherence": 0.5646937265992165,
+          "router_sparsity": 0.21082415990531445
+        },
+        {
+          "step": 2,
+          "train_tokens_seen": 3072,
+          "loss": 4.873989999294281,
+          "token_accuracy": 0.19075520833333334,
+          "tokens": 12288.0,
+          "event_rate": 0.6565141603350639,
+          "active_fraction": 0.33230796083807945,
+          "coherence": 0.5008116215467453,
+          "router_sparsity": 0.20177785865962505
+        },
+        {
+          "step": 4,
+          "train_tokens_seen": 6144,
+          "loss": 4.1589475274086,
+          "token_accuracy": 0.19091796875,
+          "tokens": 12288.0,
+          "event_rate": 0.6146588698029518,
+          "active_fraction": 0.34344077855348587,
+          "coherence": 0.4665067456662655,
+          "router_sparsity": 0.22144197300076485
+        }
+      ]
+    }
+  ]
+}

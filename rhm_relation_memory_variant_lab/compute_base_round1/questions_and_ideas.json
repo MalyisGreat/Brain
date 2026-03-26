@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "variant": "research_sparse_assoclite_skiplight",
+    "title": "Mild chunk skipping",
+    "question": "Can a very light skip policy reduce useless chunk updates without changing learning behavior?"
+  },
+  {
+    "id": "02",
+    "variant": "research_sparse_assoclite_relsharp",
+    "title": "Sharper relation read",
+    "question": "Can a more selective relation gate reduce wasted read work while preserving quality?"
+  },
+  {
+    "id": "03",
+    "variant": "research_sparse_assoclite_chunkresid",
+    "title": "Chunk residual summary",
+    "question": "Can a stronger chunk summary let the model update memory less often and still keep loss stable?"
+  },
+  {
+    "id": "04",
+    "variant": "research_sparse_assoclite_assocfallback",
+    "title": "Associative fallback",
+    "question": "Can weak-relation tokens bypass explicit relation memory and ride a cheaper associative path?"
+  },
+  {
+    "id": "05",
+    "variant": "research_sparse_assoclite_condskip",
+    "title": "Conditional relation skipping",
+    "question": "Can stronger relation-on-demand gating improve loss while suppressing unnecessary relation activity?"
+  },
+  {
+    "id": "06",
+    "variant": "compute_fusedpair_assoclite",
+    "title": "Fused input-delta projection",
+    "question": "Can one shared projection replace the separate input and delta matmuls without hurting learning?"
+  },
+  {
+    "id": "07",
+    "variant": "compute_lowrankrole_assoclite",
+    "title": "Low-rank role scoring",
+    "question": "Can the role-address path be compressed enough to cut scoring overhead without changing behavior?"
+  },
+  {
+    "id": "08",
+    "variant": "compute_celllite_condskip",
+    "title": "Cell-lite conditional compute",
+    "question": "Can fewer relation cells plus stronger gating give a better compute base?"
+  },
+  {
+    "id": "09",
+    "variant": "compute_entitylite_chunkresid",
+    "title": "Entity-lite chunk residual",
+    "question": "Can a smaller entity world with chunk residual transport preserve performance more efficiently?"
+  },
+  {
+    "id": "10",
+    "variant": "compute_combo_fastbase",
+    "title": "Fused fast-base synthesis",
+    "question": "Can chunk residuals, conditional skipping, and a fused projection combine into a better compute base?"
+  }
+]

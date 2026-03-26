@@ -1,0 +1,18 @@
+{
+  "task": "async_multimodal_binding_v1",
+  "seed": 0,
+  "params": 78747,
+  "best_epoch": 1,
+  "val_loss": 0.7000797986984253,
+  "val_accuracy": 0.53125,
+  "test_loss": 0.7400154769420624,
+  "test_accuracy": 0.40625,
+  "event_rate": 0.1556023582816124,
+  "active_fraction": 0.03365325927734375,
+  "coherence": null,
+  "coherence_gate": null,
+  "router_sparsity": null,
+  "workspace_norm": null,
+  "runtime_sec": 11.21852729999955,
+  "manifest_sha256": "b6a14f4b3b71ab1aa54cf6d9fffd84c543b964f5e79db6f6d7cd95a263a5071b"
+}

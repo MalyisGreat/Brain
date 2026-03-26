@@ -1,0 +1,12 @@
+{
+  "model": "prdbn",
+  "dataset": "locked_shared",
+  "seed": 0,
+  "params": 201,
+  "best_epoch": 1,
+  "val_accuracy": 0.6875,
+  "test_accuracy": 0.5625,
+  "event_rate": 0.8196544051170349,
+  "active_fraction": 0.8193359375,
+  "benchmark_name": "locked_context_phase_window_v1"
+}

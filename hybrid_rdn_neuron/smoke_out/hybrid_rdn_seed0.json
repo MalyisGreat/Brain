@@ -1,0 +1,14 @@
+{
+  "task": "phase_language",
+  "model": "hybrid_rdn",
+  "seed": 0,
+  "params": 4105,
+  "best_epoch": 2,
+  "val_loss": 2.4880120754241943,
+  "test_loss": 2.5031007528305054,
+  "test_accuracy": 0.1897786483168602,
+  "test_mae": null,
+  "event_rate": 0.3727753311395645,
+  "active_fraction": 0.27191300690174103,
+  "runtime_sec": 25.970772200002102
+}

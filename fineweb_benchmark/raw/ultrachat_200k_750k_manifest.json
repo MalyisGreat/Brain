@@ -1,0 +1,9 @@
+{
+  "source": "HuggingFaceH4/ultrachat_200k",
+  "target_words": 750000,
+  "collected_words": 750302,
+  "documents": 819,
+  "min_doc_words": 80,
+  "output_name": "ultrachat_200k_750k.jsonl",
+  "output_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\raw\\ultrachat_200k_750k.jsonl"
+}

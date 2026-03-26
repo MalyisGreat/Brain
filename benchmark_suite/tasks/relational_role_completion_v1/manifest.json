@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "name": "relational_role_completion_v1",
+    "seq_len": 72,
+    "input_dim": 6,
+    "context_dim": 4,
+    "train_size": 768,
+    "val_size": 192,
+    "test_size": 192,
+    "train_seed": 3109,
+    "val_seed": 3119,
+    "test_seed": 3121,
+    "suite": "moonshot_benchmark_suite_v1"
+  },
+  "splits": {
+    "train": {
+      "path": "splits/train.pt",
+      "sha256": "def8b589ad6827ef170382b45b570e8b7d2885956c9f91644f6d4ed2daff73ad",
+      "size": 768,
+      "seed": 3109
+    },
+    "val": {
+      "path": "splits/val.pt",
+      "sha256": "6a5c6808a61a63c9e4723e8141aba66dde42b053ea5f7550764aac482fdd187a",
+      "size": 192,
+      "seed": 3119
+    },
+    "test": {
+      "path": "splits/test.pt",
+      "sha256": "b53c5a85cfd214f81c36a9725d1261157a2f548d4faba34e2b5d7eed1ebb741d",
+      "size": 192,
+      "seed": 3121
+    }
+  },
+  "leak_policy": {
+    "train_only": true,
+    "immutable_artifacts": true,
+    "note": "Use train for fitting, val for selection, test for reporting only."
+  }
+}

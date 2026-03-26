@@ -1,0 +1,27 @@
+{
+  "suite_name": "mosaic_pacer_smoke",
+  "tasks": {
+    "phase_context_binding_v2": {
+      "runs": 1,
+      "mean_test_accuracy": 0.4296875,
+      "mean_val_accuracy": 0.4453125,
+      "mean_runtime_sec": 10.2260466000007,
+      "mean_params": 47575.0
+    },
+    "async_multimodal_binding_v1": {
+      "runs": 1,
+      "mean_test_accuracy": 0.40625,
+      "mean_val_accuracy": 0.53125,
+      "mean_runtime_sec": 11.21852729999955,
+      "mean_params": 78747.0
+    },
+    "relational_role_completion_v1": {
+      "runs": 1,
+      "mean_test_accuracy": 0.4921875,
+      "mean_val_accuracy": 0.453125,
+      "mean_runtime_sec": 11.967105299998366,
+      "mean_params": 109679.0
+    }
+  },
+  "mean_test_accuracy": 0.4427083333333333
+}

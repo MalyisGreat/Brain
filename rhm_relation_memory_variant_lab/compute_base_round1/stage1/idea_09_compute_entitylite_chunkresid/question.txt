@@ -1,0 +1,3 @@
+Entity-lite chunk residual
+
+Can a smaller entity world with chunk residual transport preserve performance more efficiently?

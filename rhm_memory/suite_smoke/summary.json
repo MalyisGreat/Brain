@@ -1,0 +1,37 @@
+[
+  {
+    "benchmark_name": "locked_context_phase_window_v1",
+    "seed": 0,
+    "params": 32288,
+    "best_epoch": 1,
+    "val_loss": 0.7723602652549744,
+    "val_accuracy": 0.3125,
+    "test_loss": 0.7193642854690552,
+    "test_accuracy": 0.4375,
+    "runtime_sec": 0.4164035999929183,
+    "manifest_sha256": "a89bb78fa950f1af6ce6ebf3491e76e19aa67642ad47e3b94bf37ae9d3bd45e0",
+    "split_sha256": {
+      "train": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+      "val": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+      "test": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4"
+    },
+    "aux_metrics": {
+      "event_rate": 0.14612841606140137,
+      "active_fraction": 0.017578125,
+      "mask_sparsity": 0.4346974790096283
+    },
+    "config": {
+      "epochs": 1,
+      "train_batch_size": 16,
+      "eval_batch_size": 16,
+      "lr": 0.003,
+      "weight_decay": 0.0,
+      "selection_metric": "val_accuracy",
+      "max_train_batches": 1,
+      "max_eval_batches": 1,
+      "device": "cpu"
+    },
+    "variant": "synthesis",
+    "dataset": "locked_suite"
+  }
+]

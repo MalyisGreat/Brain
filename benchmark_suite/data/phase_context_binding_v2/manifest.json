@@ -1,0 +1,60 @@
+{
+  "spec": {
+    "name": "phase_context_binding_v2",
+    "family": "temporal_phase",
+    "description": "Detect the correct interval only when it lands in the context-selected phase window.",
+    "seq_len": 96,
+    "input_dim": 8,
+    "context_dim": 4,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 28,
+    "phase_width": 0.42,
+    "preferred_interval": 4,
+    "alt_interval": 6,
+    "wrong_intervals": [
+      2,
+      7,
+      9
+    ],
+    "noise_std": 0.03,
+    "distractors_train": 2,
+    "distractors_test": 4,
+    "num_entities": 8,
+    "tags": [
+      "phase",
+      "temporal",
+      "gating"
+    ]
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\phase_context_binding_v2\\splits\\train.pt",
+      "sha256": "49775d8938255a87a54fca7a53d23ca71ffe1bd0240521ef0afcb7a5e4437ea2",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\phase_context_binding_v2\\splits\\val.pt",
+      "sha256": "38f207752b38d470b3ed3af09367113749f62eca8f1d49c30f097abd73abb59f",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\phase_context_binding_v2\\splits\\test.pt",
+      "sha256": "92ef92a1ae68344dc9b5794a498f0fd09ade684e75d3bf31fdffbfab12d15779",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

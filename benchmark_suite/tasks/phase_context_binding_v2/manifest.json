@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "name": "phase_context_binding_v2",
+    "seq_len": 96,
+    "input_dim": 4,
+    "context_dim": 3,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 32,
+    "phase_width": 0.42,
+    "preferred_interval": 4,
+    "wrong_intervals": [
+      2,
+      7,
+      9
+    ],
+    "noise_std": 0.035
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\phase_context_binding_v2\\splits\\train.pt",
+      "sha256": "923fee88b49e7119873b1051aaf7eca9e6581778a676085714a2ed5732041e50",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\phase_context_binding_v2\\splits\\val.pt",
+      "sha256": "b990233aa69b0624394d9a2da5b72f26919baf577c67fd431cf8bdcf3481e818",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\phase_context_binding_v2\\splits\\test.pt",
+      "sha256": "a7e06d4e5f83086ed4ed957625c9e7f90743cbee548d1fe7e9c47f9aaedfeab6",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

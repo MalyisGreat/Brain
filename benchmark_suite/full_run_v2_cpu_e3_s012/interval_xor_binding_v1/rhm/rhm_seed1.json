@@ -1,0 +1,34 @@
+{
+  "task": "interval_xor_binding_v1",
+  "model": "rhm",
+  "benchmark_name": "interval_xor_binding_v1",
+  "seed": 1,
+  "params": 34485,
+  "best_epoch": 1,
+  "val_loss": 0.3318091183900833,
+  "val_accuracy": 1.0,
+  "test_loss": 0.38962459564208984,
+  "test_accuracy": 1.0,
+  "runtime_sec": 23.34957459999714,
+  "manifest_sha256": "510705d650bf08330bf831896b1517babc673c065859692fc88975fdaffbcfae",
+  "split_sha256": {
+    "train": "d7aa77b626db47e188928f4a725219166e34ef37b57dca4322218b7db8d3eb5a",
+    "val": "80c2e7691d7b2e97450173433507ee661f69faaf5550d5bfb955a1524ecb1d65",
+    "test": "6d26b0be0686e22f1b340688fe01f23de6c9592cdcaea471a3071825be7a53df"
+  },
+  "aux_metrics": {
+    "event_rate": 0.5670008659362793,
+    "active_fraction": 0.1817496195435524
+  },
+  "config": {
+    "epochs": 3,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,2 @@
+model,seed,params,initial_val_loss,best_val_loss,best_val_bits_per_byte,test_loss,test_bits_per_byte,test_perplexity,test_token_accuracy,best_step,total_train_tokens,tokens_per_sec,runtime_sec,event_rate,active_fraction
+polaris,0,155640,5.504404544830322,4.092798829078674,5.90466057406796,4.034921646118164,5.821161449230209,56.53849005459528,0.097412109375,4,8192,381.9272296034067,21.449112200003583,0.46678926050662994,0.47710420936346054

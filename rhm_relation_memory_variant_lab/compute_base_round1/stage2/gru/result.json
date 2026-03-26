@@ -1,0 +1,28 @@
+{
+  "model": "gru",
+  "params": 76993,
+  "runtime_sec": 0.39327480000793,
+  "mean_step_sec": 0.004481059993850067,
+  "train_tokens_per_sec": 342776.04006820923,
+  "forward_tokens_per_sec": 511059.6502920076,
+  "peak_memory_mb": 40.13134765625,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.587127979638293,
+      "token_accuracy": 0.0007324330510414282
+    },
+    {
+      "step": 5,
+      "loss": 4.2109891942994055,
+      "token_accuracy": 0.16018921187151905
+    },
+    {
+      "step": 10,
+      "loss": 3.2514709890448112,
+      "token_accuracy": 0.16488899061570153
+    }
+  ],
+  "best_val_loss": 3.2514709890448112,
+  "final_token_accuracy": 0.16488899061570153
+}

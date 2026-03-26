@@ -1,0 +1,11 @@
+{
+  "dataset": "HuggingFaceFW/fineweb-edu",
+  "config_name": "sample-10BT",
+  "target_words": 750000,
+  "collected_words": 750385,
+  "documents": 741,
+  "min_language_score": 0.95,
+  "min_doc_words": 160,
+  "output_name": "finewebedu_sample-10BT_750k.jsonl",
+  "output_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\raw\\finewebedu_sample-10BT_750k.jsonl"
+}

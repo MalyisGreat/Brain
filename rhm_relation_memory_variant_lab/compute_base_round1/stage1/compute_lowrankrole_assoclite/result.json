@@ -1,0 +1,28 @@
+{
+  "model": "compute_lowrankrole_assoclite",
+  "params": 137046,
+  "runtime_sec": 69.53004489999148,
+  "mean_step_sec": 1.3513695500053775,
+  "train_tokens_per_sec": 1136.6246930707355,
+  "forward_tokens_per_sec": 3260.7220837188547,
+  "peak_memory_mb": 41.9677734375,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.613108602097281,
+      "token_accuracy": 0.004852368963149462
+    },
+    {
+      "step": 3,
+      "loss": 4.911832456202386,
+      "token_accuracy": 0.09759670405127031
+    },
+    {
+      "step": 6,
+      "loss": 3.951072158975005,
+      "token_accuracy": 0.15870908674753947
+    }
+  ],
+  "best_val_loss": 3.951072158975005,
+  "final_token_accuracy": 0.15870908674753947
+}

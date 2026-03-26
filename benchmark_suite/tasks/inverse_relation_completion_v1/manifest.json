@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "name": "inverse_relation_completion_v1",
+    "seq_len": 96,
+    "input_dim": 4,
+    "context_dim": 3,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 32,
+    "phase_width": 0.42,
+    "preferred_interval": 2,
+    "wrong_intervals": [
+      4,
+      6,
+      8
+    ],
+    "noise_std": 0.035
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\inverse_relation_completion_v1\\splits\\train.pt",
+      "sha256": "167f1ba6a91cb60a012405cdb7d0f587f5ffeed076de6ab872089d2a501ad3ba",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\inverse_relation_completion_v1\\splits\\val.pt",
+      "sha256": "59fb32ba236059939fdeba7c405c86773f0485af6fb139b11fe72f3d7566962f",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\inverse_relation_completion_v1\\splits\\test.pt",
+      "sha256": "14256e2c3e28d9c2e8e4e218a17d4aecc96fcfa890cf9944b86179cd462fb2de",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

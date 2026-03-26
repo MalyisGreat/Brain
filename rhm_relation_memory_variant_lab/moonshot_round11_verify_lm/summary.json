@@ -1,0 +1,83 @@
+{
+  "models": [
+    {
+      "model": "moonshot_compresscache_checkpointbridge",
+      "params": 135798,
+      "runtime_sec": 67.07460430002538,
+      "mean_step_sec": 1.168614190001972,
+      "tokens_per_sec": 1314.3773309798746,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.554430460651561,
+          "token_accuracy": 3.0518043793392844e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7739536277323955,
+          "token_accuracy": 0.1590142671854734
+        },
+        {
+          "step": 10,
+          "loss": 3.1427455944009766,
+          "token_accuracy": 0.18646524757763028
+        }
+      ],
+      "best_val_loss": 3.1427455944009766,
+      "final_token_accuracy": 0.18646524757763028
+    },
+    {
+      "model": "moonshot_compresscache_surprisecache",
+      "params": 135798,
+      "runtime_sec": 66.56806489999872,
+      "mean_step_sec": 1.1601685400004498,
+      "tokens_per_sec": 1323.9455708731807,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.554454690003783,
+          "token_accuracy": 3.0518043793392844e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7731123831594635,
+          "token_accuracy": 0.1590142671854734
+        },
+        {
+          "step": 10,
+          "loss": 3.143999664841868,
+          "token_accuracy": 0.1863431754024567
+        }
+      ],
+      "best_val_loss": 3.143999664841868,
+      "final_token_accuracy": 0.1863431754024567
+    },
+    {
+      "model": "moonshot_skipsemantic_compresscache",
+      "params": 135798,
+      "runtime_sec": 66.2486968000012,
+      "mean_step_sec": 1.156115810002666,
+      "tokens_per_sec": 1328.5866231657692,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.554465858579964,
+          "token_accuracy": 3.0518043793392844e-05
+        },
+        {
+          "step": 5,
+          "loss": 3.7724930201059186,
+          "token_accuracy": 0.1590142671854734
+        },
+        {
+          "step": 10,
+          "loss": 3.145724435539097,
+          "token_accuracy": 0.18628213931486992
+        }
+      ],
+      "best_val_loss": 3.145724435539097,
+      "final_token_accuracy": 0.18628213931486992
+    }
+  ],
+  "elapsed_sec": 205.3876314999943
+}

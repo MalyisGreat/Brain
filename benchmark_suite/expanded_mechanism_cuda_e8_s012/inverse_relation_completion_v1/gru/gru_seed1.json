@@ -1,0 +1,37 @@
+{
+  "task": "inverse_relation_completion_v1",
+  "model": "gru",
+  "benchmark_name": "inverse_relation_completion_v1",
+  "seed": 1,
+  "params": 6161,
+  "best_epoch": 1,
+  "val_loss": 0.7052202522754669,
+  "val_accuracy": 0.53125,
+  "test_loss": 0.7242829203605652,
+  "test_accuracy": 0.5234375,
+  "runtime_sec": 0.6208355000126176,
+  "manifest_sha256": "e50ae352f4ea48acd2b3d73bd1d9c333deaa37446bef0e719ffdbf489af97d2b",
+  "split_sha256": {
+    "train": "935d99a8dac66cec7ff17003bca81436f6815340f0d5b8efaba932457ab33717",
+    "val": "02ae876738423488583ae8722cd3d6c6f75306837a54e0b5679736963f785281",
+    "test": "3c85f1708b1ce14e0b6f3e1c80c7a64f22d47aca721cec86f57d77f99a6c1c9d"
+  },
+  "aux_metrics": {
+    "precision": 0.5234375,
+    "recall": 1.0,
+    "f1": 0.6871794871794872,
+    "balanced_accuracy": 0.5,
+    "positive_rate": 1.0
+  },
+  "config": {
+    "epochs": 8,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cuda"
+  }
+}

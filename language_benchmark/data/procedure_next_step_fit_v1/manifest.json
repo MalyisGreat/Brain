@@ -1,0 +1,89 @@
+{
+  "spec": {
+    "name": "procedure_next_step_fit_v1",
+    "description": "Choose the correct next step in a procedure.",
+    "genre": "procedure",
+    "context_dim": 16,
+    "max_seq_len": 160,
+    "vocab_size": 512
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\procedure_next_step_fit_v1\\splits\\train.pt",
+      "sha256": "ba10e18fd0c560d2793cc842058444bea5a81c5b60dda6096ef9452d9d888ad7",
+      "size": 80,
+      "source_count": 20,
+      "positive_count": 20,
+      "negative_count": 60,
+      "mean_tokens": 85.925,
+      "mean_oov_tokens": 19.575,
+      "unique_topics": [
+        "assemble a basic green salad",
+        "back up documents to an external drive",
+        "check a kitchen fire extinguisher",
+        "check in for a flight online",
+        "check ladder setup before changing a light bulb",
+        "clean and cover a minor cut",
+        "compress files for a project handoff",
+        "configure a video meeting application before a call",
+        "manage a simple nosebleed",
+        "organize a cluttered Downloads folder",
+        "organize documents for international travel",
+        "pack a carry-on for a weekend trip",
+        "prepare a monthly status report",
+        "prepare a watercolor practice sheet",
+        "roast mixed vegetables on a sheet pan",
+        "set up a printer on a laptop",
+        "start a simple cross-stitch project",
+        "start a simple friendship bracelet",
+        "submit an expense report on time",
+        "tighten a loose cabinet hinge"
+      ]
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\procedure_next_step_fit_v1\\splits\\val.pt",
+      "sha256": "0d41ce3647ddbe809018eb0cdfe195c3dcb8a89632b97335b7f2daf2cb360fa2",
+      "size": 48,
+      "source_count": 12,
+      "positive_count": 12,
+      "negative_count": 36,
+      "mean_tokens": 88.66666666666667,
+      "mean_oov_tokens": 28.333333333333332,
+      "unique_topics": [
+        "batch rename vacation photos",
+        "clone a repository and install Node dependencies",
+        "cool and protect a small kitchen burn",
+        "install adhesive weatherstripping on a drafty window",
+        "make soft scrambled eggs",
+        "patch a small nail hole in drywall",
+        "prepare a road trip day bag",
+        "prepare a simple science lab station",
+        "process incoming office mail",
+        "replace or clean a clogged faucet aerator",
+        "set up a Python project virtual environment",
+        "set up a classroom projector before students arrive"
+      ]
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\procedure_next_step_fit_v1\\splits\\test.pt",
+      "sha256": "31c12a199012ccdbade1413f4e56f2baf463a3b78cd1e873e584cffe9c5572e0",
+      "size": 32,
+      "source_count": 8,
+      "positive_count": 8,
+      "negative_count": 24,
+      "mean_tokens": 88.5,
+      "mean_oov_tokens": 26.875,
+      "unique_topics": [
+        "assemble a handmade paper greeting card",
+        "boil pasta for a simple dinner",
+        "check a home storm kit",
+        "distribute and collect worksheets efficiently",
+        "do a bicycle pre-ride safety check",
+        "give basic care for a mild ankle sprain",
+        "schedule a team meeting with a clear agenda",
+        "start a reading rotation with small groups"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-03-25",
+  "best_variant_name": "moonshot_retnet_chunk",
+  "selection_basis": "best current compute-base variant after the second moonshot pass, beating the prior compute champion moonshot_celllite_delta on the shared verification run with lower FineWeb validation loss and faster runtime",
+  "notes": [
+    "moonshot_retnet_chunk keeps the compact cell-lite delta-write base but changes chunk transport to a RetNet-like decayed chunk summary so the expensive memory path gets reused more efficiently.",
+    "In the shared verification run it beat moonshot_celllite_delta on both validation loss and runtime while holding token accuracy essentially flat.",
+    "The gain is still incremental, not a step change, so moonshot_celllite_delta remains the main compute fallback reference.",
+    "The original language-first champion research_sparse_assoclite is still preserved in current_best_pre_compute_round1_20260325.json.",
+    "Native-task behavior remains mixed, so this promotion is specifically for the compute-base objective rather than a universal relational champion."
+  ],
+  "best_runtime_compare": {
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round2_verify\\summary.json",
+    "best_val_loss": 3.2022035078697875,
+    "final_token_accuracy": 0.1590600442511635,
+    "runtime_sec": 58.56546509999316,
+    "mean_step_sec": 1.0619918599928497
+  },
+  "previous_quality_champion": {
+    "variant_name": "moonshot_celllite_delta",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round2_verify\\summary.json",
+    "best_val_loss": 3.2070918520737304,
+    "final_token_accuracy": 0.1590142671854734,
+    "runtime_sec": 63.755149500007974,
+    "mean_step_sec": 1.1732821899990085
+  },
+  "previous_efficiency_champion": {
+    "variant_name": "compute_combo_fastbase",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round1_verify\\summary.json",
+    "best_val_loss": 3.3522277479724005,
+    "final_token_accuracy": 0.17892729076066224,
+    "runtime_sec": 44.31424179999158,
+    "mean_step_sec": 1.1374768750029034
+  }
+}

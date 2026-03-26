@@ -1,0 +1,14 @@
+{
+  "task": "phase_language",
+  "model": "resonator",
+  "seed": 0,
+  "params": 4105,
+  "best_epoch": 2,
+  "val_loss": 2.509346842765808,
+  "test_loss": 2.52146053314209,
+  "test_accuracy": 0.1591796875,
+  "test_mae": null,
+  "event_rate": 1.0,
+  "active_fraction": 1.0,
+  "runtime_sec": 26.381252300001506
+}

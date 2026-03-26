@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pt
+*.pth
+*.ckpt
+*.tmp
+*.log
+
+# Local benchmark caches and regenerated tensor suites
+fineweb_benchmark/causal_lm_data/
+fineweb_benchmark/diagnostic_causal_lm_data/
+fineweb_benchmark/variant_causal_lm_data/
+fineweb_benchmark/efficiency_causal_lm_data/
+fineweb_benchmark/rhm_scaling_study_20260325/cached_suites/
+

@@ -1,0 +1,18 @@
+{
+  "task": "relational_role_completion_v1",
+  "seed": 0,
+  "params": 109679,
+  "best_epoch": 1,
+  "val_loss": 0.7277495265007019,
+  "val_accuracy": 0.453125,
+  "test_loss": 0.7244687974452972,
+  "test_accuracy": 0.4921875,
+  "event_rate": 0.1537403017282486,
+  "active_fraction": 0.0340023934841156,
+  "coherence": null,
+  "coherence_gate": null,
+  "router_sparsity": null,
+  "workspace_norm": null,
+  "runtime_sec": 11.967105299998366,
+  "manifest_sha256": "f8bbfa7225defc9aa03dc0cfdf615482fb24b5d61fa4d38ba3363def6b1b8667"
+}

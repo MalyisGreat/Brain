@@ -1,0 +1,60 @@
+{
+  "spec": {
+    "name": "async_multimodal_binding_v1",
+    "family": "multimodal_binding",
+    "description": "Bind asynchronous packets across modalities and reject matched-looking distractors.",
+    "seq_len": 112,
+    "input_dim": 8,
+    "context_dim": 4,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 30,
+    "phase_width": 0.42,
+    "preferred_interval": 4,
+    "alt_interval": 8,
+    "wrong_intervals": [
+      3,
+      6,
+      10
+    ],
+    "noise_std": 0.035,
+    "distractors_train": 2,
+    "distractors_test": 5,
+    "num_entities": 8,
+    "tags": [
+      "multimodal",
+      "binding",
+      "asynchronous"
+    ]
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\async_multimodal_binding_v1\\splits\\train.pt",
+      "sha256": "ef30398fdf1993c05f1739480b70838568859715a83c3e628d6d81476313a926",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\async_multimodal_binding_v1\\splits\\val.pt",
+      "sha256": "818515b45b1b934573c497300517fe7524f190d394896dd7802d4fd3f0e41704",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\async_multimodal_binding_v1\\splits\\test.pt",
+      "sha256": "0cf9d604195fdb370f1f67f4605b97636b2d9ec5082e3f8610fd342292c0873d",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

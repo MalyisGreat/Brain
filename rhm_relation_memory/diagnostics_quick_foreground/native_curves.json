@@ -1,0 +1,110 @@
+{
+  "async_bind:full": [
+    {
+      "epoch": 1,
+      "grad_norm": 0.48858689495648244,
+      "loss": 0.6990909179051717,
+      "accuracy": 0.4270833333333333,
+      "coherence": 0.3589109033346176,
+      "active_fraction": 0.2649434506893158
+    },
+    {
+      "epoch": 2,
+      "grad_norm": 0.24713717656427706,
+      "loss": 0.7256355285644531,
+      "accuracy": 0.4270833333333333,
+      "coherence": 0.341362327337265,
+      "active_fraction": 0.2880859524011612
+    }
+  ],
+  "async_bind:no_memory_read": [
+    {
+      "epoch": 1,
+      "grad_norm": 0.5118486058949421,
+      "loss": 0.7000401218732198,
+      "accuracy": 0.4270833333333333,
+      "coherence": 0.3644780069589615,
+      "active_fraction": 0.2309468612074852
+    },
+    {
+      "epoch": 2,
+      "grad_norm": 0.2599958524896366,
+      "loss": 0.7258395552635193,
+      "accuracy": 0.4270833333333333,
+      "coherence": 0.36252520978450775,
+      "active_fraction": 0.2095642164349556
+    }
+  ],
+  "async_bind:few_cells": [
+    {
+      "epoch": 1,
+      "grad_norm": 0.4072755121043721,
+      "loss": 0.7027872204780579,
+      "accuracy": 0.4270833333333333,
+      "coherence": 0.6299984455108643,
+      "active_fraction": 0.1344401091337204
+    },
+    {
+      "epoch": 2,
+      "grad_norm": 0.14423958270835666,
+      "loss": 0.6982652942339579,
+      "accuracy": 0.4270833333333333,
+      "coherence": 0.5840672850608826,
+      "active_fraction": 0.1252848356962204
+    }
+  ],
+  "role_completion:full": [
+    {
+      "epoch": 1,
+      "grad_norm": 0.4645149269461044,
+      "loss": 0.7001601060231527,
+      "accuracy": 0.5416666666666666,
+      "coherence": 0.5618983209133148,
+      "active_fraction": 0.3314209133386612
+    },
+    {
+      "epoch": 2,
+      "grad_norm": 0.4912235301694286,
+      "loss": 0.6853998502095541,
+      "accuracy": 0.5729166666666666,
+      "coherence": 0.5881859660148621,
+      "active_fraction": 0.33513183891773224
+    }
+  ],
+  "role_completion:no_memory_read": [
+    {
+      "epoch": 1,
+      "grad_norm": 0.5032631929497546,
+      "loss": 0.7081475655237833,
+      "accuracy": 0.5,
+      "coherence": 0.5199797749519348,
+      "active_fraction": 0.3194824308156967
+    },
+    {
+      "epoch": 2,
+      "grad_norm": 0.5069516151355632,
+      "loss": 0.6955475807189941,
+      "accuracy": 0.5729166666666666,
+      "coherence": 0.5150210857391357,
+      "active_fraction": 0.3394531309604645
+    }
+  ],
+  "role_completion:few_cells": [
+    {
+      "epoch": 1,
+      "grad_norm": 0.43022598808385903,
+      "loss": 0.686100979646047,
+      "accuracy": 0.5729166666666666,
+      "coherence": 0.5468241572380066,
+      "active_fraction": 0.3368164151906967
+    },
+    {
+      "epoch": 2,
+      "grad_norm": 0.3003902918565136,
+      "loss": 0.6877019008000692,
+      "accuracy": 0.5625,
+      "coherence": 0.539401113986969,
+      "active_fraction": 0.32954102754592896
+    }
+  ]
+}

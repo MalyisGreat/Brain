@@ -1,0 +1,9 @@
+{
+  "source": "wikitext/wikitext-103-raw-v1",
+  "target_words": 750000,
+  "collected_words": 750063,
+  "documents": 6102,
+  "min_doc_words": 40,
+  "output_name": "wikitext103_raw_750k.jsonl",
+  "output_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\raw\\wikitext103_raw_750k.jsonl"
+}

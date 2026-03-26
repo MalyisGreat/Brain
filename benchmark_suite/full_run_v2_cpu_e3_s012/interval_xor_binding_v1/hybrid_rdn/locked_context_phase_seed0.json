@@ -1,0 +1,32 @@
+{
+  "benchmark_name": "interval_xor_binding_v1",
+  "seed": 0,
+  "params": 7033,
+  "best_epoch": 1,
+  "val_loss": 0.7663138806819916,
+  "val_accuracy": 0.515625,
+  "test_loss": 0.9336208701133728,
+  "test_accuracy": 0.3671875,
+  "runtime_sec": 41.748238899999706,
+  "manifest_sha256": "510705d650bf08330bf831896b1517babc673c065859692fc88975fdaffbcfae",
+  "split_sha256": {
+    "train": "d7aa77b626db47e188928f4a725219166e34ef37b57dca4322218b7db8d3eb5a",
+    "val": "80c2e7691d7b2e97450173433507ee661f69faaf5550d5bfb955a1524ecb1d65",
+    "test": "6d26b0be0686e22f1b340688fe01f23de6c9592cdcaea471a3071825be7a53df"
+  },
+  "aux_metrics": {
+    "event_rate": 0.2905173897743225,
+    "active_fraction": 0.1848653107881546
+  },
+  "config": {
+    "epochs": 3,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  }
+}

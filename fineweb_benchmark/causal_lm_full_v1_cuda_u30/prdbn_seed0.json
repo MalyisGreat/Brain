@@ -1,0 +1,75 @@
+{
+  "model": "prdbn",
+  "seed": 0,
+  "params": 39106,
+  "initial_val_loss": 5.576356063540671,
+  "best_val_loss": 3.2374640588075696,
+  "best_val_bits_per_byte": 4.6706733426979365,
+  "best_val_perplexity": 25.469051764870308,
+  "test_loss": 3.2074005824655347,
+  "test_bits_per_byte": 4.6273009144673996,
+  "test_perplexity": 24.714758676667095,
+  "test_token_accuracy": 0.15799191271839474,
+  "best_step": 30,
+  "max_updates": 30,
+  "eval_interval": 10,
+  "batch_size": 32,
+  "seq_len": 64,
+  "total_train_tokens": 61440,
+  "tokens_per_sec": 2880.605066594138,
+  "runtime_sec": 21.32885229999374,
+  "aux_metrics": {
+    "event_rate": 0.9878727306942741,
+    "active_fraction": 0.9876861332446403
+  },
+  "curve": [
+    {
+      "step": 0,
+      "tokens_seen": 0,
+      "train_loss": NaN,
+      "loss": 5.576356063540671,
+      "perplexity": 264.10745940848824,
+      "bits_per_byte": 8.044981239101228,
+      "token_accuracy": 0.002670328831921874,
+      "tokens": 65535.0,
+      "event_rate": 0.9703680601183297,
+      "active_fraction": 0.9714507649180781
+    },
+    {
+      "step": 10,
+      "tokens_seen": 20480,
+      "train_loss": 5.050580739974976,
+      "loss": 4.3134971318368995,
+      "perplexity": 74.70127287629484,
+      "bits_per_byte": 6.223060920989862,
+      "token_accuracy": 0.014785992217898832,
+      "tokens": 65535.0,
+      "event_rate": 0.9831199124465684,
+      "active_fraction": 0.9809875492937934
+    },
+    {
+      "step": 20,
+      "tokens_seen": 40960,
+      "train_loss": 3.753459644317627,
+      "loss": 3.310224261312615,
+      "perplexity": 27.391267584781076,
+      "bits_per_byte": 4.775644126026042,
+      "token_accuracy": 0.09375143053330282,
+      "tokens": 65535.0,
+      "event_rate": 0.9883115122445053,
+      "active_fraction": 0.9844055143184463
+    },
+    {
+      "step": 30,
+      "tokens_seen": 61440,
+      "train_loss": 3.247459888458252,
+      "loss": 3.2374640588075696,
+      "perplexity": 25.469051764870308,
+      "bits_per_byte": 4.6706733426979365,
+      "token_accuracy": 0.15417715724422065,
+      "tokens": 65535.0,
+      "event_rate": 0.9883674270147916,
+      "active_fraction": 0.9880981305611982
+    }
+  ]
+}

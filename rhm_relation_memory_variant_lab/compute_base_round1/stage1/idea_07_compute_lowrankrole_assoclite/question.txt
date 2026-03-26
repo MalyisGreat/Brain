@@ -1,0 +1,3 @@
+Low-rank role scoring
+
+Can the role-address path be compressed enough to cut scoring overhead without changing behavior?

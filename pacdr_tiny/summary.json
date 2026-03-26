@@ -1,0 +1,80 @@
+[
+  {
+    "model": "pgdr",
+    "params": 1145,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "model": "pgdr",
+        "seed": 0,
+        "params": 1145,
+        "best_epoch": 1,
+        "val_loss": 0.7092260718345642,
+        "val_accuracy": 0.390625,
+        "test_loss": 0.6947905123233795,
+        "test_accuracy": 0.515625,
+        "event_rate": 0.42175889015197754,
+        "active_fraction": 0.341064453125,
+        "energy_adjusted_accuracy": 1.5118110236220472,
+        "runtime_sec": 5.487989499997639
+      }
+    ],
+    "mean_val_accuracy": 0.390625,
+    "std_val_accuracy": 0.0,
+    "mean_test_accuracy": 0.515625,
+    "std_test_accuracy": 0.0,
+    "mean_val_loss": 0.7092260718345642,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 0.6947904825210571,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 0.42175889015197754,
+    "std_event_rate": 0.0,
+    "mean_active_fraction": 0.341064453125,
+    "std_active_fraction": 0.0,
+    "mean_energy_adjusted_accuracy": 1.5118110179901123,
+    "std_energy_adjusted_accuracy": 0.0,
+    "mean_runtime_sec": 5.48798942565918,
+    "std_runtime_sec": 0.0
+  },
+  {
+    "model": "pacdr",
+    "params": 60,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "model": "pacdr",
+        "seed": 0,
+        "params": 60,
+        "best_epoch": 1,
+        "val_loss": 0.6984163522720337,
+        "val_accuracy": 0.5,
+        "test_loss": 0.6990860104560852,
+        "test_accuracy": 0.5,
+        "event_rate": 0.053894273936748505,
+        "active_fraction": 0.048583984375,
+        "energy_adjusted_accuracy": 5.0,
+        "runtime_sec": 2.747308599995449
+      }
+    ],
+    "mean_val_accuracy": 0.5,
+    "std_val_accuracy": 0.0,
+    "mean_test_accuracy": 0.5,
+    "std_test_accuracy": 0.0,
+    "mean_val_loss": 0.6984163522720337,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 0.6990860104560852,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 0.053894273936748505,
+    "std_event_rate": 0.0,
+    "mean_active_fraction": 0.048583984375,
+    "std_active_fraction": 0.0,
+    "mean_energy_adjusted_accuracy": 5.0,
+    "std_energy_adjusted_accuracy": 0.0,
+    "mean_runtime_sec": 2.7473084926605225,
+    "std_runtime_sec": 0.0
+  }
+]

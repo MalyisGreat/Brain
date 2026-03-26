@@ -1,0 +1,52 @@
+{
+  "benchmark": "locked_shared",
+  "benchmark_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\shared_benchmark",
+  "adapter_entrypoint": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\cgwp_neuron\\cgwp_benchmark.py",
+  "model_entrypoint": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\cgwp_neuron\\cgwp_model.py",
+  "artifacts": {
+    "commands": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\cgwp_neuron\\shared_benchmark_commands.txt",
+    "base_summary": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\cgwp_neuron\\shared_smoke_base\\summary.json",
+    "delay_summary": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\cgwp_neuron\\shared_smoke_delay\\summary.json",
+    "phase_locked_summary": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\cgwp_neuron\\shared_smoke_phase_locked\\summary.json"
+  },
+  "variants": [
+    {
+      "variant": "base",
+      "params": 111,
+      "best_epoch": 3,
+      "val_accuracy": 0.5546875,
+      "test_accuracy": 0.5234375,
+      "event_rate": 0.0729020219296217,
+      "coincidence_rate": 0.0,
+      "active_fraction": 0.7604166716337204,
+      "runtime_sec": 3.029379899999185
+    },
+    {
+      "variant": "delay_coincidence",
+      "params": 136,
+      "best_epoch": 3,
+      "val_accuracy": 0.546875,
+      "test_accuracy": 0.515625,
+      "event_rate": 0.06888591032475233,
+      "coincidence_rate": 0.007352786255069077,
+      "active_fraction": 0.7473958432674408,
+      "runtime_sec": 5.374448799993843
+    },
+    {
+      "variant": "phase_locked_delay",
+      "params": 143,
+      "best_epoch": 2,
+      "val_accuracy": 0.6171875,
+      "test_accuracy": 0.5703125,
+      "event_rate": 0.0772885624319315,
+      "coincidence_rate": 0.0062973679741844535,
+      "active_fraction": 0.7864583283662796,
+      "runtime_sec": 8.898527299999841
+    }
+  ],
+  "best_variant": {
+    "variant": "phase_locked_delay",
+    "test_accuracy": 0.5703125,
+    "delta_vs_base": 0.046875
+  }
+}

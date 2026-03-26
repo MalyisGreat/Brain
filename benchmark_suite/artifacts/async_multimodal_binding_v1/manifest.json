@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "name": "async_multimodal_binding_v1",
+    "seq_len": 104,
+    "input_dim": 8,
+    "context_dim": 6,
+    "train_size": 1024,
+    "val_size": 256,
+    "test_size": 256,
+    "train_seed": 4201,
+    "val_seed": 4202,
+    "test_seed": 4203,
+    "generator_name": "async_multimodal_binding"
+  },
+  "splits": {
+    "train": {
+      "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\artifacts\\async_multimodal_binding_v1\\splits\\train.pt",
+      "sha256": "10fd057aae3f92ff799c8c0b0c6f7b93f469f29a794109a527a39b1601efe00c",
+      "size": 1024,
+      "seed": 4201
+    },
+    "val": {
+      "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\artifacts\\async_multimodal_binding_v1\\splits\\val.pt",
+      "sha256": "833babfb3a1c2ac99ffa0806fcd81d6cca3a6c2813546a53a3db3c56c18c7734",
+      "size": 256,
+      "seed": 4202
+    },
+    "test": {
+      "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\artifacts\\async_multimodal_binding_v1\\splits\\test.pt",
+      "sha256": "2777ba76dd0c185d1eb4f4a83754e8421e03a8fc31c0ab513a3d7b46c7fd6280",
+      "size": 256,
+      "seed": 4203
+    }
+  },
+  "leak_policy": {
+    "rule": "Architectures may train only on train split; validation and test splits are fixed held-out artifacts for this task.",
+    "train_seed": 4201,
+    "val_seed": 4202,
+    "test_seed": 4203
+  }
+}

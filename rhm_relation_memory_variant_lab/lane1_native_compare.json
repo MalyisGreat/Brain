@@ -1,0 +1,46 @@
+{
+  "adaptive_retention_async_bind": {
+    "task": "async_bind",
+    "curve": [
+      {
+        "epoch": 0,
+        "loss": 0.7044980327288309,
+        "accuracy": 0.4583333333333333
+      },
+      {
+        "epoch": 1,
+        "loss": 0.6903801957766215,
+        "accuracy": 0.5416666666666666
+      },
+      {
+        "epoch": 2,
+        "loss": 0.7106888294219971,
+        "accuracy": 0.4583333333333333
+      }
+    ],
+    "best_val_loss": 0.6903801957766215,
+    "final_accuracy": 0.4583333333333333
+  },
+  "sparse_admission_async_bind": {
+    "task": "async_bind",
+    "curve": [
+      {
+        "epoch": 0,
+        "loss": 0.6939207712809244,
+        "accuracy": 0.5416666666666666
+      },
+      {
+        "epoch": 1,
+        "loss": 0.7047383983929952,
+        "accuracy": 0.4583333333333333
+      },
+      {
+        "epoch": 2,
+        "loss": 0.6999390125274658,
+        "accuracy": 0.4583333333333333
+      }
+    ],
+    "best_val_loss": 0.6999390125274658,
+    "final_accuracy": 0.4583333333333333
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "spec": {
+    "name": "masked_word_fit_v1",
+    "description": "Choose the correct masked content word for a sentence.",
+    "context_dim": 8,
+    "max_seq_len": 192,
+    "vocab_size": 4096
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\masked_word_fit_v1\\splits\\train.pt",
+      "sha256": "3b5615c9064f6910f1e895470e8ef20556c6c8c4a3a28dfb34bdf28ce85721eb",
+      "size": 530,
+      "group_count": 106,
+      "doc_count": 106,
+      "positive_count": 106,
+      "negative_count": 424
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\masked_word_fit_v1\\splits\\val.pt",
+      "sha256": "c336afbfc74206b3e2f5f1dd8f9cddcdd31768effcda88b596bc409026bbf97d",
+      "size": 200,
+      "group_count": 40,
+      "doc_count": 40,
+      "positive_count": 40,
+      "negative_count": 160
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\masked_word_fit_v1\\splits\\test.pt",
+      "sha256": "713e1a2e2a12666a1a5ab503cd96105d2f5277397e4edbebca17b1b309141bcd",
+      "size": 170,
+      "group_count": 34,
+      "doc_count": 34,
+      "positive_count": 34,
+      "negative_count": 136
+    }
+  }
+}

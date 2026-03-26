@@ -1,0 +1,38 @@
+{
+  "suite_name": "finewebedu_small_language_suite_v1",
+  "raw_sample_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\raw\\finewebedu_sample_500k.jsonl",
+  "vocab_size": 4096,
+  "context_dim": 8,
+  "max_seq_len": 192,
+  "max_sources_per_task": 180,
+  "tasks": [
+    {
+      "task": "next_sentence_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_sentence_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_sentence_fit_v1\\manifest.json",
+      "manifest_sha256": "4e2ae2991602634a3529e5f49c5bcc38236cd42a2dea7fd62fd66ff2d9cc523f",
+      "description": "Choose the true next sentence for a natural-text prefix."
+    },
+    {
+      "task": "middle_sentence_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\middle_sentence_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\middle_sentence_fit_v1\\manifest.json",
+      "manifest_sha256": "f41758d22cbe5d575db571d486d0e7986a7c3ebc23e57cf42bbd0c6539233f9f",
+      "description": "Choose the sentence that fits between the surrounding context."
+    },
+    {
+      "task": "next_span_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_span_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_span_fit_v1\\manifest.json",
+      "manifest_sha256": "00b9121647b426b5dcf23576bc9a4bb81158ab96bbe60179efde619107aa8866",
+      "description": "Choose the true next span for a longer passage prefix."
+    },
+    {
+      "task": "masked_word_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\masked_word_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\masked_word_fit_v1\\manifest.json",
+      "manifest_sha256": "3f695d45b6bae1cd31b58b6579c79960e9ab82f2faf21b08da90a9b036b485af",
+      "description": "Choose the correct masked content word for a sentence."
+    }
+  ]
+}

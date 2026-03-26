@@ -1,0 +1,14 @@
+{
+  "task": "phase_language",
+  "model": "gru",
+  "seed": 0,
+  "params": 4102,
+  "best_epoch": 2,
+  "val_loss": 2.472097158432007,
+  "test_loss": 2.489169478416443,
+  "test_accuracy": 0.2457682341337204,
+  "test_mae": null,
+  "event_rate": 1.0,
+  "active_fraction": 1.0,
+  "runtime_sec": 1.1933296999995946
+}

@@ -1,0 +1,60 @@
+{
+  "spec": {
+    "name": "local_motif_control_v1",
+    "family": "control",
+    "description": "Easy sanity-control task with local motif recognition under distractors.",
+    "seq_len": 64,
+    "input_dim": 8,
+    "context_dim": 4,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 20,
+    "phase_width": 0.42,
+    "preferred_interval": 3,
+    "alt_interval": 5,
+    "wrong_intervals": [
+      2,
+      4,
+      6
+    ],
+    "noise_std": 0.02,
+    "distractors_train": 1,
+    "distractors_test": 2,
+    "num_entities": 8,
+    "tags": [
+      "control",
+      "local",
+      "sanity"
+    ]
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\local_motif_control_v1\\splits\\train.pt",
+      "sha256": "03c44b41c0f4bebf400127f53c2f6235f5f2f6d785846343845e0e8711acf0b6",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\local_motif_control_v1\\splits\\val.pt",
+      "sha256": "42ddf481ef9b213b56b22fef1c7b91d8c94ea5f0865431900588b6ae9f75cbcc",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\local_motif_control_v1\\splits\\test.pt",
+      "sha256": "42a2462a1dfafb34c3975491cfab443034d3f5175cccfcee5cb371e713c2a86f",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

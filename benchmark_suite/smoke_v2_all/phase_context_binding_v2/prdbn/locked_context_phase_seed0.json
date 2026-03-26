@@ -1,0 +1,32 @@
+{
+  "benchmark_name": "phase_context_binding_v2",
+  "seed": 0,
+  "params": 501,
+  "best_epoch": 1,
+  "val_loss": 0.6825340390205383,
+  "val_accuracy": 0.578125,
+  "test_loss": 0.7177256941795349,
+  "test_accuracy": 0.40625,
+  "runtime_sec": 0.32716870000149356,
+  "manifest_sha256": "641e9830cee1b887df50f8a7e6b661e7de2922e7a64acf8228bf841fec53562f",
+  "split_sha256": {
+    "train": "49775d8938255a87a54fca7a53d23ca71ffe1bd0240521ef0afcb7a5e4437ea2",
+    "val": "38f207752b38d470b3ed3af09367113749f62eca8f1d49c30f097abd73abb59f",
+    "test": "92ef92a1ae68344dc9b5794a498f0fd09ade684e75d3bf31fdffbfab12d15779"
+  },
+  "aux_metrics": {
+    "event_rate": 0.03149877488613129,
+    "active_fraction": 0.0260416679084301
+  },
+  "config": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": 1,
+    "max_eval_batches": 1,
+    "device": "cpu"
+  }
+}

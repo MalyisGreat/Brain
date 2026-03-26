@@ -1,0 +1,15 @@
+{
+  "task": "role_completion",
+  "seed": 0,
+  "params": 8922,
+  "best_epoch": 1,
+  "val_loss": 0.7296401659647623,
+  "val_accuracy": 0.4583333333333333,
+  "test_loss": 0.6244065562884012,
+  "test_accuracy": 0.7291666666666666,
+  "event_rate": 0.4379340410232544,
+  "active_fraction": 0.3610568443934123,
+  "phase_alignment": -0.12232760339975357,
+  "router_sparsity": 0.040798346201578774,
+  "runtime_sec": 11.060568900000362
+}

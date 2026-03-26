@@ -1,0 +1,37 @@
+{
+  "benchmark_name": "phase_context_binding_v2",
+  "seed": 1,
+  "params": 362,
+  "best_epoch": 1,
+  "val_loss": 0.6964949667453766,
+  "val_accuracy": 0.546875,
+  "test_loss": 0.7447441518306732,
+  "test_accuracy": 0.4375,
+  "runtime_sec": 93.02518550000968,
+  "manifest_sha256": "f7f1c5693e7663241681a11bdcce59b41bdc7762b5b4d66aad70c10b438b6c4d",
+  "split_sha256": {
+    "train": "49775d8938255a87a54fca7a53d23ca71ffe1bd0240521ef0afcb7a5e4437ea2",
+    "val": "38f207752b38d470b3ed3af09367113749f62eca8f1d49c30f097abd73abb59f",
+    "test": "92ef92a1ae68344dc9b5794a498f0fd09ade684e75d3bf31fdffbfab12d15779"
+  },
+  "aux_metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "positive_rate": 0.0,
+    "event_rate": 0.010303636081516743,
+    "active_fraction": 0.0
+  },
+  "config": {
+    "epochs": 8,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cuda"
+  }
+}

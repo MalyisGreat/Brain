@@ -1,0 +1,340 @@
+{
+  "suite_name": "resonant_moonshot_suite_v2_mechanism_only",
+  "source_summary": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\full_run_v2_cpu_e3_s012\\summary.json",
+  "excluded_tasks": [
+    "local_motif_control_v1"
+  ],
+  "aggregates": [
+    {
+      "model": "rhm",
+      "runs": 15,
+      "mean_test_accuracy": 0.590625,
+      "mean_val_accuracy": 0.6130208333333333,
+      "mean_runtime_sec": 22.46083691333333,
+      "mean_params": 34485.0
+    },
+    {
+      "model": "prdbn",
+      "runs": 15,
+      "mean_test_accuracy": 0.5697916666666667,
+      "mean_val_accuracy": 0.5994791666666667,
+      "mean_runtime_sec": 12.453048253333447,
+      "mean_params": 501.0
+    },
+    {
+      "model": "cgwp",
+      "runs": 15,
+      "mean_test_accuracy": 0.5442708333333334,
+      "mean_val_accuracy": 0.6171875,
+      "mean_runtime_sec": 5.19872445333361,
+      "mean_params": 475.0
+    },
+    {
+      "model": "polaris",
+      "runs": 15,
+      "mean_test_accuracy": 0.5348958333333333,
+      "mean_val_accuracy": 0.6203125,
+      "mean_runtime_sec": 36.41056865333521,
+      "mean_params": 18426.0
+    },
+    {
+      "model": "mosaic_pacer",
+      "runs": 15,
+      "mean_test_accuracy": 0.5328125,
+      "mean_val_accuracy": 0.6161458333333333,
+      "mean_runtime_sec": 119.10760749333421,
+      "mean_params": 41431.0
+    },
+    {
+      "model": "pacdr",
+      "runs": 15,
+      "mean_test_accuracy": 0.5291666666666667,
+      "mean_val_accuracy": 0.559375,
+      "mean_runtime_sec": 11.07701542666764,
+      "mean_params": 360.0
+    },
+    {
+      "model": "hybrid_rdn",
+      "runs": 15,
+      "mean_test_accuracy": 0.5140625,
+      "mean_val_accuracy": 0.5453125,
+      "mean_runtime_sec": 40.09903714666773,
+      "mean_params": 7033.0
+    },
+    {
+      "model": "gru",
+      "runs": 15,
+      "mean_test_accuracy": 0.4921875,
+      "mean_val_accuracy": 0.5395833333333333,
+      "mean_runtime_sec": 2.242363333332469,
+      "mean_params": 6161.0
+    }
+  ],
+  "task_rankings": [
+    {
+      "task": "async_multimodal_binding_v1",
+      "winner": "rhm",
+      "rankings": [
+        {
+          "model": "rhm",
+          "mean_test_accuracy": 0.5286458333333334
+        },
+        {
+          "model": "cgwp",
+          "mean_test_accuracy": 0.5104166666666666
+        },
+        {
+          "model": "hybrid_rdn",
+          "mean_test_accuracy": 0.5078125
+        },
+        {
+          "model": "prdbn",
+          "mean_test_accuracy": 0.5026041666666666
+        },
+        {
+          "model": "mosaic_pacer",
+          "mean_test_accuracy": 0.5
+        },
+        {
+          "model": "polaris",
+          "mean_test_accuracy": 0.4765625
+        },
+        {
+          "model": "gru",
+          "mean_test_accuracy": 0.46875
+        },
+        {
+          "model": "pacdr",
+          "mean_test_accuracy": 0.4609375
+        }
+      ]
+    },
+    {
+      "task": "interval_xor_binding_v1",
+      "winner": "rhm",
+      "rankings": [
+        {
+          "model": "rhm",
+          "mean_test_accuracy": 1.0
+        },
+        {
+          "model": "prdbn",
+          "mean_test_accuracy": 0.8880208333333334
+        },
+        {
+          "model": "polaris",
+          "mean_test_accuracy": 0.7994791666666666
+        },
+        {
+          "model": "cgwp",
+          "mean_test_accuracy": 0.7369791666666666
+        },
+        {
+          "model": "pacdr",
+          "mean_test_accuracy": 0.6770833333333334
+        },
+        {
+          "model": "mosaic_pacer",
+          "mean_test_accuracy": 0.6640625
+        },
+        {
+          "model": "hybrid_rdn",
+          "mean_test_accuracy": 0.5546875
+        },
+        {
+          "model": "gru",
+          "mean_test_accuracy": 0.5130208333333334
+        }
+      ]
+    },
+    {
+      "task": "inverse_relation_completion_v1",
+      "winner": "cgwp",
+      "rankings": [
+        {
+          "model": "cgwp",
+          "mean_test_accuracy": 0.5364583333333334
+        },
+        {
+          "model": "pacdr",
+          "mean_test_accuracy": 0.5234375
+        },
+        {
+          "model": "prdbn",
+          "mean_test_accuracy": 0.5234375
+        },
+        {
+          "model": "mosaic_pacer",
+          "mean_test_accuracy": 0.5208333333333334
+        },
+        {
+          "model": "rhm",
+          "mean_test_accuracy": 0.5182291666666666
+        },
+        {
+          "model": "hybrid_rdn",
+          "mean_test_accuracy": 0.5078125
+        },
+        {
+          "model": "polaris",
+          "mean_test_accuracy": 0.5052083333333334
+        },
+        {
+          "model": "gru",
+          "mean_test_accuracy": 0.5
+        }
+      ]
+    },
+    {
+      "task": "phase_context_binding_v2",
+      "winner": "pacdr",
+      "rankings": [
+        {
+          "model": "pacdr",
+          "mean_test_accuracy": 0.5208333333333334
+        },
+        {
+          "model": "hybrid_rdn",
+          "mean_test_accuracy": 0.4973958333333333
+        },
+        {
+          "model": "mosaic_pacer",
+          "mean_test_accuracy": 0.4817708333333333
+        },
+        {
+          "model": "cgwp",
+          "mean_test_accuracy": 0.46875
+        },
+        {
+          "model": "prdbn",
+          "mean_test_accuracy": 0.4583333333333333
+        },
+        {
+          "model": "gru",
+          "mean_test_accuracy": 0.4427083333333333
+        },
+        {
+          "model": "polaris",
+          "mean_test_accuracy": 0.4401041666666667
+        },
+        {
+          "model": "rhm",
+          "mean_test_accuracy": 0.4270833333333333
+        }
+      ]
+    },
+    {
+      "task": "relational_role_completion_v1",
+      "winner": "gru",
+      "rankings": [
+        {
+          "model": "gru",
+          "mean_test_accuracy": 0.5364583333333334
+        },
+        {
+          "model": "hybrid_rdn",
+          "mean_test_accuracy": 0.5026041666666666
+        },
+        {
+          "model": "mosaic_pacer",
+          "mean_test_accuracy": 0.4973958333333333
+        },
+        {
+          "model": "rhm",
+          "mean_test_accuracy": 0.4791666666666667
+        },
+        {
+          "model": "prdbn",
+          "mean_test_accuracy": 0.4765625
+        },
+        {
+          "model": "cgwp",
+          "mean_test_accuracy": 0.46875
+        },
+        {
+          "model": "pacdr",
+          "mean_test_accuracy": 0.4635416666666667
+        },
+        {
+          "model": "polaris",
+          "mean_test_accuracy": 0.453125
+        }
+      ]
+    }
+  ],
+  "control_probe_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\control_probe_v3\\summary.json",
+  "control_probe_rankings": [
+    {
+      "model": "prdbn",
+      "runs": 3,
+      "mean_test_accuracy": 0.53125,
+      "std_test_accuracy": 0.0,
+      "mean_val_accuracy": 0.5,
+      "mean_runtime_sec": 7.544036865234375,
+      "mean_params": 501.0
+    },
+    {
+      "model": "gru",
+      "runs": 3,
+      "mean_test_accuracy": 0.5260416865348816,
+      "std_test_accuracy": 0.04480377584695816,
+      "mean_val_accuracy": 0.5052083134651184,
+      "mean_runtime_sec": 1.2045985460281372,
+      "mean_params": 6161.0
+    },
+    {
+      "model": "mosaic_pacer",
+      "runs": 3,
+      "mean_test_accuracy": 0.5104166865348816,
+      "std_test_accuracy": 0.02946278266608715,
+      "mean_val_accuracy": 0.5,
+      "mean_runtime_sec": 70.50635528564453,
+      "mean_params": 41431.0
+    },
+    {
+      "model": "rhm",
+      "runs": 3,
+      "mean_test_accuracy": 0.5104166865348816,
+      "std_test_accuracy": 0.02946278266608715,
+      "mean_val_accuracy": 0.5,
+      "mean_runtime_sec": 13.651822090148926,
+      "mean_params": 34485.0
+    },
+    {
+      "model": "cgwp",
+      "runs": 3,
+      "mean_test_accuracy": 0.5,
+      "std_test_accuracy": 0.04419417306780815,
+      "mean_val_accuracy": 0.7135416865348816,
+      "mean_runtime_sec": 3.262751579284668,
+      "mean_params": 475.0
+    },
+    {
+      "model": "hybrid_rdn",
+      "runs": 3,
+      "mean_test_accuracy": 0.4895833432674408,
+      "std_test_accuracy": 0.02946278266608715,
+      "mean_val_accuracy": 0.5026041865348816,
+      "mean_runtime_sec": 24.09142303466797,
+      "mean_params": 7033.0
+    },
+    {
+      "model": "polaris",
+      "runs": 3,
+      "mean_test_accuracy": 0.4895833432674408,
+      "std_test_accuracy": 0.02946278266608715,
+      "mean_val_accuracy": 0.7526041865348816,
+      "mean_runtime_sec": 21.976991653442383,
+      "mean_params": 18426.0
+    },
+    {
+      "model": "pacdr",
+      "runs": 3,
+      "mean_test_accuracy": 0.4791666567325592,
+      "std_test_accuracy": 0.014731391333043575,
+      "mean_val_accuracy": 0.5104166865348816,
+      "mean_runtime_sec": 6.58922815322876,
+      "mean_params": 360.0
+    }
+  ]
+}

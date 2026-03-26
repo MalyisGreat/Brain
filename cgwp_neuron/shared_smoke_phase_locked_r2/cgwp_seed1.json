@@ -1,0 +1,18 @@
+{
+  "model": "cgwp",
+  "dataset": "locked_shared",
+  "variant": "phase_locked_delay",
+  "seed": 1,
+  "params": 143,
+  "best_epoch": 2,
+  "val_loss": 0.689179077744484,
+  "val_accuracy": 0.6015625,
+  "test_loss": 0.691277801990509,
+  "test_accuracy": 0.53125,
+  "event_rate": 0.07141185738146305,
+  "coincidence_rate": 0.005292377783916891,
+  "active_fraction": 0.8893229067325592,
+  "mask_sparsity": 0.4166666567325592,
+  "effective_weight_sparsity": 0.4583333432674408,
+  "runtime_sec": 4.490055900001607
+}

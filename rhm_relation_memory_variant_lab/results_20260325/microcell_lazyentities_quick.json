@@ -1,0 +1,71 @@
+{
+  "gru": {
+    "runtime_sec": 0.5319551000138745,
+    "params": 76993,
+    "curve": [
+      {
+        "step": 0,
+        "loss": 5.587127979638293,
+        "token_accuracy": 0.0007324330510414282
+      },
+      {
+        "step": 5,
+        "loss": 4.193728197245774,
+        "token_accuracy": 0.15465018692301824
+      },
+      {
+        "step": 10,
+        "loss": 3.2617732840507685,
+        "token_accuracy": 0.16383611810482948
+      }
+    ],
+    "best_val_loss": 3.2617732840507685,
+    "final_token_accuracy": 0.16383611810482948
+  },
+  "surprise_role_gate_microcells_stride3": {
+    "runtime_sec": 70.50539659999777,
+    "params": 124824,
+    "curve": [
+      {
+        "step": 0,
+        "loss": 5.591097636974821,
+        "token_accuracy": 0.0007171740291447319
+      },
+      {
+        "step": 5,
+        "loss": 3.966885026823495,
+        "token_accuracy": 0.15977721828030822
+      },
+      {
+        "step": 10,
+        "loss": 3.2024925087649154,
+        "token_accuracy": 0.15992980849927518
+      }
+    ],
+    "best_val_loss": 3.2024925087649154,
+    "final_token_accuracy": 0.15992980849927518
+  },
+  "surprise_role_gate_microcells_stride3_lazyentities": {
+    "runtime_sec": 66.04179550000117,
+    "params": 124824,
+    "curve": [
+      {
+        "step": 0,
+        "loss": 5.58854458709144,
+        "token_accuracy": 0.0019684138246738384
+      },
+      {
+        "step": 5,
+        "loss": 3.9947649638367397,
+        "token_accuracy": 0.159487296864271
+      },
+      {
+        "step": 10,
+        "loss": 3.2022974890575555,
+        "token_accuracy": 0.1598229953459983
+      }
+    ],
+    "best_val_loss": 3.2022974890575555,
+    "final_token_accuracy": 0.1598229953459983
+  }
+}

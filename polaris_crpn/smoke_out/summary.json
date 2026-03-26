@@ -1,0 +1,47 @@
+[
+  {
+    "task": "phase_context",
+    "seed": 0,
+    "params": 8922,
+    "best_epoch": 1,
+    "val_loss": 0.69870658715566,
+    "val_accuracy": 0.5,
+    "test_loss": 0.7092792987823486,
+    "test_accuracy": 0.4166666666666667,
+    "event_rate": 0.4254677991072337,
+    "active_fraction": 0.42324942350387573,
+    "phase_alignment": -0.12656406809886298,
+    "router_sparsity": 0.016721725463867188,
+    "runtime_sec": 12.775407499997527
+  },
+  {
+    "task": "async_multimodal",
+    "seed": 0,
+    "params": 8922,
+    "best_epoch": 1,
+    "val_loss": 0.6934457818667094,
+    "val_accuracy": 0.5208333333333334,
+    "test_loss": 0.6786480943361918,
+    "test_accuracy": 0.6458333333333334,
+    "event_rate": 0.3578559060891469,
+    "active_fraction": 0.31972654660542804,
+    "phase_alignment": -0.18245341380437216,
+    "router_sparsity": 0.011145174503326416,
+    "runtime_sec": 11.6620574999979
+  },
+  {
+    "task": "role_completion",
+    "seed": 0,
+    "params": 8922,
+    "best_epoch": 1,
+    "val_loss": 0.7296401659647623,
+    "val_accuracy": 0.4583333333333333,
+    "test_loss": 0.6244065562884012,
+    "test_accuracy": 0.7291666666666666,
+    "event_rate": 0.4379340410232544,
+    "active_fraction": 0.3610568443934123,
+    "phase_alignment": -0.12232760339975357,
+    "router_sparsity": 0.040798346201578774,
+    "runtime_sec": 11.060568900000362
+  }
+]

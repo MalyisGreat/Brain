@@ -1,0 +1,28 @@
+{
+  "model": "research_sparse_assoclite_chunkresid",
+  "params": 137014,
+  "runtime_sec": 60.16279990001931,
+  "mean_step_sec": 1.156245116663437,
+  "train_tokens_per_sec": 1328.4380429924902,
+  "forward_tokens_per_sec": 3650.8348664278556,
+  "peak_memory_mb": 40.267578125,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.611840743870123,
+      "token_accuracy": 4.5777065690089265e-05
+    },
+    {
+      "step": 3,
+      "loss": 4.806927634999036,
+      "token_accuracy": 0.15933470664530403
+    },
+    {
+      "step": 6,
+      "loss": 3.9317982772635935,
+      "token_accuracy": 0.15886167696650644
+    }
+  ],
+  "best_val_loss": 3.9317982772635935,
+  "final_token_accuracy": 0.15886167696650644
+}

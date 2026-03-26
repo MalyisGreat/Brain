@@ -1,0 +1,15 @@
+{
+  "task": "phase_context",
+  "seed": 0,
+  "params": 8922,
+  "best_epoch": 1,
+  "val_loss": 0.69870658715566,
+  "val_accuracy": 0.5,
+  "test_loss": 0.7092792987823486,
+  "test_accuracy": 0.4166666666666667,
+  "event_rate": 0.4254677991072337,
+  "active_fraction": 0.42324942350387573,
+  "phase_alignment": -0.12656406809886298,
+  "router_sparsity": 0.016721725463867188,
+  "runtime_sec": 12.775407499997527
+}

@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "name": "async_multimodal_binding_v1",
+    "seq_len": 96,
+    "input_dim": 4,
+    "context_dim": 3,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 32,
+    "phase_width": 0.42,
+    "preferred_interval": 3,
+    "wrong_intervals": [
+      5,
+      7,
+      9
+    ],
+    "noise_std": 0.035
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\async_multimodal_binding_v1\\splits\\train.pt",
+      "sha256": "38bf3b6a4c2e80af8105c142389cbe51b349292d82da040fbd9fbaac5a46155b",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\async_multimodal_binding_v1\\splits\\val.pt",
+      "sha256": "fd4f9a4425d8fba0efd73eb65fd3246c354418d30da92533e22ead63e03fd1c6",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\tasks\\async_multimodal_binding_v1\\splits\\test.pt",
+      "sha256": "034f7aedb797eb13ad76c060d05cd88dd3f1051009e9c08a34989545d893d60c",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

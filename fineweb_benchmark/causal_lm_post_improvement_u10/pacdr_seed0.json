@@ -1,0 +1,63 @@
+{
+  "model": "pacdr",
+  "seed": 0,
+  "params": 34281,
+  "initial_val_loss": 5.62377667427063,
+  "best_val_loss": 4.695294618606567,
+  "best_val_bits_per_byte": 6.773878261776332,
+  "best_val_perplexity": 109.43104431475632,
+  "test_loss": 4.6720404624938965,
+  "test_bits_per_byte": 6.740329606072524,
+  "test_perplexity": 106.91567744256066,
+  "test_token_accuracy": 0.0732421875,
+  "best_step": 10,
+  "max_updates": 10,
+  "eval_interval": 5,
+  "batch_size": 32,
+  "seq_len": 64,
+  "total_train_tokens": 20480,
+  "tokens_per_sec": 3402.2713583532886,
+  "runtime_sec": 6.0195080999983475,
+  "aux_metrics": {
+    "event_rate": 0.03151489607989788,
+    "active_fraction": 0.007080078125
+  },
+  "curve": [
+    {
+      "step": 0,
+      "tokens_seen": 0,
+      "train_loss": NaN,
+      "loss": 5.62377667427063,
+      "perplexity": 276.9332975914286,
+      "bits_per_byte": 8.113394719037265,
+      "token_accuracy": 0.001708984375,
+      "tokens": 8192.0,
+      "event_rate": 0.18409573286771774,
+      "active_fraction": 0.1683349609375
+    },
+    {
+      "step": 5,
+      "tokens_seen": 10240,
+      "train_loss": 5.458548736572266,
+      "loss": 5.211988925933838,
+      "perplexity": 183.45858109875516,
+      "bits_per_byte": 7.519310576612943,
+      "token_accuracy": 0.0386962890625,
+      "tokens": 8192.0,
+      "event_rate": 0.08767057210206985,
+      "active_fraction": 0.0599365234375
+    },
+    {
+      "step": 10,
+      "tokens_seen": 20480,
+      "train_loss": 5.014097404479981,
+      "loss": 4.695294618606567,
+      "perplexity": 109.43104431475632,
+      "bits_per_byte": 6.773878261776332,
+      "token_accuracy": 0.0560302734375,
+      "tokens": 8192.0,
+      "event_rate": 0.03436209075152874,
+      "active_fraction": 0.0111083984375
+    }
+  ]
+}

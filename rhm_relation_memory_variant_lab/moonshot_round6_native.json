@@ -1,0 +1,114 @@
+{
+  "moonshot_relboost_skipsemantic": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6973544756571451,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 1,
+          "loss": 0.6903479297955831,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 2,
+          "loss": 0.6989553372065226,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7099277575810751,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.6903479297955831,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.7047544320424398,
+          "accuracy": 0.4791666666666667
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7055214047431946,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.739185094833374,
+          "accuracy": 0.4791666666666667
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7508364319801331,
+          "accuracy": 0.40625
+        }
+      ],
+      "best_val_loss": 0.7055214047431946,
+      "final_accuracy": 0.40625
+    }
+  },
+  "moonshot_skipsemantic_persistent_corrective": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6974185307820638,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 1,
+          "loss": 0.6902312636375427,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 2,
+          "loss": 0.704264501730601,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 3,
+          "loss": 0.7080266873041788,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.6902312636375427,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.7048691113789877,
+          "accuracy": 0.4791666666666667
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7058871785799662,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7391195694605509,
+          "accuracy": 0.4791666666666667
+        },
+        {
+          "epoch": 3,
+          "loss": 0.751238226890564,
+          "accuracy": 0.40625
+        }
+      ],
+      "best_val_loss": 0.7058871785799662,
+      "final_accuracy": 0.40625
+    }
+  }
+}

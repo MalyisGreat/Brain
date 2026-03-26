@@ -1,0 +1,109 @@
+{
+  "models": [
+    {
+      "model": "moonshot_compresscache_factorutility_rolequery_patch",
+      "params": 136134,
+      "runtime_sec": 65.29489019999164,
+      "mean_step_sec": 1.1376578800030983,
+      "tokens_per_sec": 1350.1422765127043,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.525020811819163,
+          "token_accuracy": 0.0033722438391699094
+        },
+        {
+          "step": 5,
+          "loss": 3.9273783463202836,
+          "token_accuracy": 0.15893797207598992
+        },
+        {
+          "step": 10,
+          "loss": 3.132390986309632,
+          "token_accuracy": 0.20410467689021133
+        }
+      ],
+      "best_val_loss": 3.132390986309632,
+      "final_token_accuracy": 0.20410467689021133
+    },
+    {
+      "model": "moonshot_compresscache_factorutility_rolequery_bridge",
+      "params": 136134,
+      "runtime_sec": 64.10525689998758,
+      "mean_step_sec": 1.1233241099951556,
+      "tokens_per_sec": 1367.370277494199,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.525087777633475,
+          "token_accuracy": 0.0033722438391699094
+        },
+        {
+          "step": 5,
+          "loss": 3.928225882120497,
+          "token_accuracy": 0.15893797207598992
+        },
+        {
+          "step": 10,
+          "loss": 3.132911252036851,
+          "token_accuracy": 0.20399786373693446
+        }
+      ],
+      "best_val_loss": 3.132911252036851,
+      "final_token_accuracy": 0.20399786373693446
+    },
+    {
+      "model": "moonshot_compresscache_factorutility",
+      "params": 136134,
+      "runtime_sec": 61.32612060001702,
+      "mean_step_sec": 1.0637912699981826,
+      "tokens_per_sec": 1443.892277855057,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.525333205489606,
+          "token_accuracy": 0.0027008468757152666
+        },
+        {
+          "step": 5,
+          "loss": 3.934614151941336,
+          "token_accuracy": 0.15893797207598992
+        },
+        {
+          "step": 10,
+          "loss": 3.13386466862763,
+          "token_accuracy": 0.20448615243762874
+        }
+      ],
+      "best_val_loss": 3.13386466862763,
+      "final_token_accuracy": 0.20448615243762874
+    },
+    {
+      "model": "moonshot_skipsemantic_compresscache",
+      "params": 136134,
+      "runtime_sec": 66.27625389999594,
+      "mean_step_sec": 1.155939029995352,
+      "tokens_per_sec": 1328.7898065057775,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.558457732184252,
+          "token_accuracy": 0.0008087281605249104
+        },
+        {
+          "step": 5,
+          "loss": 3.92740208048874,
+          "token_accuracy": 0.15878538185702296
+        },
+        {
+          "step": 10,
+          "loss": 3.1609392228348083,
+          "token_accuracy": 0.20195315480277715
+        }
+      ],
+      "best_val_loss": 3.1609392228348083,
+      "final_token_accuracy": 0.20195315480277715
+    }
+  ],
+  "elapsed_sec": 263.9043294999865
+}

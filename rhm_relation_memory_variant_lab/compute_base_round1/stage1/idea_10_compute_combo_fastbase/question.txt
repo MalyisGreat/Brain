@@ -1,0 +1,3 @@
+Fused fast-base synthesis
+
+Can chunk residuals, conditional skipping, and a fused projection combine into a better compute base?

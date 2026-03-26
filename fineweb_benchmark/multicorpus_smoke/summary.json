@@ -1,0 +1,131 @@
+{
+  "suite_name": "multicorpus_byte_causal_lm_v1",
+  "corpora": [
+    "fineweb_edu"
+  ],
+  "models": [
+    "gru",
+    "rhm",
+    "polaris"
+  ],
+  "rows": [
+    {
+      "corpus": "fineweb_edu",
+      "model": "gru",
+      "seed": 0,
+      "params": 141473,
+      "initial_val_loss": 5.531324581790284,
+      "best_val_loss": 4.736428729785925,
+      "best_val_bits_per_byte": 6.833222239986166,
+      "test_loss": 4.732335006893934,
+      "test_bits_per_byte": 6.827316246271118,
+      "test_perplexity": 113.56041736660441,
+      "test_token_accuracy": 0.16308718175645262,
+      "best_step": 2,
+      "total_train_tokens": 4096,
+      "tokens_per_sec": 8234.690281200646,
+      "runtime_sec": 0.4974079000094207,
+      "event_rate": 1.0,
+      "active_fraction": 1.0
+    },
+    {
+      "corpus": "fineweb_edu",
+      "model": "rhm",
+      "seed": 0,
+      "params": 209360,
+      "initial_val_loss": 5.562782056613344,
+      "best_val_loss": 4.798509907398145,
+      "best_val_bits_per_byte": 6.922786447059863,
+      "test_loss": 4.790466427807587,
+      "test_bits_per_byte": 6.911182158943073,
+      "test_perplexity": 120.35749365496167,
+      "test_token_accuracy": 0.20069275430873343,
+      "best_step": 2,
+      "total_train_tokens": 4096,
+      "tokens_per_sec": 70.02109443592605,
+      "runtime_sec": 58.49665780000214,
+      "event_rate": 0.5060899817435435,
+      "active_fraction": 0.31174945351809563
+    },
+    {
+      "corpus": "fineweb_edu",
+      "model": "polaris",
+      "seed": 0,
+      "params": 155640,
+      "initial_val_loss": 5.5053616115951245,
+      "best_val_loss": 4.815709660310478,
+      "best_val_bits_per_byte": 6.947600445291002,
+      "test_loss": 4.814372265622025,
+      "test_bits_per_byte": 6.945670992606259,
+      "test_perplexity": 123.26940757302687,
+      "test_token_accuracy": 0.09771040123291956,
+      "best_step": 2,
+      "total_train_tokens": 4096,
+      "tokens_per_sec": 47.75474897631629,
+      "runtime_sec": 85.7715743000008,
+      "event_rate": 0.5128825671197824,
+      "active_fraction": 0.5092621071964336
+    }
+  ],
+  "aggregates": [
+    {
+      "model": "gru",
+      "corpora": [
+        "fineweb_edu"
+      ],
+      "mean_test_loss": 4.732335006893934,
+      "mean_test_token_accuracy": 0.16308718175645262,
+      "mean_tokens_per_sec": 8234.690281200646,
+      "mean_params": 141473.0
+    },
+    {
+      "model": "rhm",
+      "corpora": [
+        "fineweb_edu"
+      ],
+      "mean_test_loss": 4.790466427807587,
+      "mean_test_token_accuracy": 0.20069275430873343,
+      "mean_tokens_per_sec": 70.02109443592605,
+      "mean_params": 209360.0
+    },
+    {
+      "model": "polaris",
+      "corpora": [
+        "fineweb_edu"
+      ],
+      "mean_test_loss": 4.814372265622025,
+      "mean_test_token_accuracy": 0.09771040123291956,
+      "mean_tokens_per_sec": 47.75474897631629,
+      "mean_params": 155640.0
+    }
+  ],
+  "by_corpus": [
+    {
+      "corpus": "fineweb_edu",
+      "winner": "gru",
+      "rankings": [
+        {
+          "model": "gru",
+          "test_loss": 4.732335006893934,
+          "test_token_accuracy": 0.16308718175645262,
+          "tokens_per_sec": 8234.690281200646,
+          "params": 141473
+        },
+        {
+          "model": "rhm",
+          "test_loss": 4.790466427807587,
+          "test_token_accuracy": 0.20069275430873343,
+          "tokens_per_sec": 70.02109443592605,
+          "params": 209360
+        },
+        {
+          "model": "polaris",
+          "test_loss": 4.814372265622025,
+          "test_token_accuracy": 0.09771040123291956,
+          "tokens_per_sec": 47.75474897631629,
+          "params": 155640
+        }
+      ]
+    }
+  ]
+}

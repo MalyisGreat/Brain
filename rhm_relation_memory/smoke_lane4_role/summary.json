@@ -1,0 +1,20 @@
+[
+  {
+    "task": "role_completion",
+    "model": "rhm",
+    "seed": 0,
+    "params": 14665,
+    "best_epoch": 1,
+    "val_loss": 0.6943256258964539,
+    "val_accuracy": 0.5,
+    "test_loss": 0.6966593265533447,
+    "test_accuracy": 0.4453125,
+    "runtime_sec": 2.4318865000095684,
+    "aux_metrics": {
+      "event_rate": 0.6555260717868805,
+      "active_fraction": 0.32744137942790985,
+      "coherence": 0.53133225440979,
+      "router_sparsity": 0.14544585347175598
+    }
+  }
+]

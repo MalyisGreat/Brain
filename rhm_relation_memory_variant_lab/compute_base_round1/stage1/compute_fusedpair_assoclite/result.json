@@ -1,0 +1,28 @@
+{
+  "model": "compute_fusedpair_assoclite",
+  "params": 137014,
+  "runtime_sec": 68.66549129999476,
+  "mean_step_sec": 1.31997796666595,
+  "train_tokens_per_sec": 1163.655787285364,
+  "forward_tokens_per_sec": 3282.96093581081,
+  "peak_memory_mb": 42.220703125,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.605187330357295,
+      "token_accuracy": 9.155413138017853e-05
+    },
+    {
+      "step": 3,
+      "loss": 4.790705836809699,
+      "token_accuracy": 0.15892271305409322
+    },
+    {
+      "step": 6,
+      "loss": 3.9073090154264087,
+      "token_accuracy": 0.15924315251392385
+    }
+  ],
+  "best_val_loss": 3.9073090154264087,
+  "final_token_accuracy": 0.15924315251392385
+}

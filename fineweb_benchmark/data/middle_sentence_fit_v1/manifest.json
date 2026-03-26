@@ -1,0 +1,39 @@
+{
+  "spec": {
+    "name": "middle_sentence_fit_v1",
+    "description": "Choose the sentence that fits between the surrounding context.",
+    "context_dim": 8,
+    "max_seq_len": 192,
+    "vocab_size": 4096
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\middle_sentence_fit_v1\\splits\\train.pt",
+      "sha256": "f473dffdb9c861b7956f03044a42fab214043e9c613abb32fed8be0ecebcf101",
+      "size": 432,
+      "group_count": 108,
+      "doc_count": 108,
+      "positive_count": 108,
+      "negative_count": 324
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\middle_sentence_fit_v1\\splits\\val.pt",
+      "sha256": "b9d28842a1eb3066e6bdb5184dd4cda530efee1553522bcfc8ca7de5bf822f7a",
+      "size": 156,
+      "group_count": 39,
+      "doc_count": 39,
+      "positive_count": 39,
+      "negative_count": 117
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\middle_sentence_fit_v1\\splits\\test.pt",
+      "sha256": "ecad1e2dd58d83b1b59bf3e84c2fac4fa238fa3d9b8958a12ae1c6d405a3a3db",
+      "size": 132,
+      "group_count": 33,
+      "doc_count": 33,
+      "positive_count": 33,
+      "negative_count": 99
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "completion",
+  "variant": "conservative",
+  "seed": 0,
+  "params": 50097,
+  "best_epoch": 1,
+  "val_loss": 0.732598602771759,
+  "val_accuracy": 0.40625,
+  "test_loss": 0.7216930687427521,
+  "test_accuracy": 0.4375,
+  "event_rate": 0.4699033200740814,
+  "active_fraction": 0.0,
+  "mask_sparsity": 0.52299964427948,
+  "runtime_sec": 1.9223486999981105
+}

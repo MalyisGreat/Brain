@@ -1,0 +1,3 @@
+Fused input-delta projection
+
+Can one shared projection replace the separate input and delta matmuls without hurting learning?

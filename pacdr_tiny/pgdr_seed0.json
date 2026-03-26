@@ -1,0 +1,14 @@
+{
+  "model": "pgdr",
+  "seed": 0,
+  "params": 1145,
+  "best_epoch": 1,
+  "val_loss": 0.7092260718345642,
+  "val_accuracy": 0.390625,
+  "test_loss": 0.6947905123233795,
+  "test_accuracy": 0.515625,
+  "event_rate": 0.42175889015197754,
+  "active_fraction": 0.341064453125,
+  "energy_adjusted_accuracy": 1.5118110236220472,
+  "runtime_sec": 5.487989499997639
+}

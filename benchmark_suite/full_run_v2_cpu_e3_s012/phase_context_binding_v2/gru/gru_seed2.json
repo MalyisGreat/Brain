@@ -1,0 +1,31 @@
+{
+  "task": "phase_context_binding_v2",
+  "model": "gru",
+  "benchmark_name": "phase_context_binding_v2",
+  "seed": 2,
+  "params": 6161,
+  "best_epoch": 1,
+  "val_loss": 0.6925866901874542,
+  "val_accuracy": 0.546875,
+  "test_loss": 0.7585402131080627,
+  "test_accuracy": 0.4375,
+  "runtime_sec": 1.8345210000043153,
+  "manifest_sha256": "641e9830cee1b887df50f8a7e6b661e7de2922e7a64acf8228bf841fec53562f",
+  "split_sha256": {
+    "train": "49775d8938255a87a54fca7a53d23ca71ffe1bd0240521ef0afcb7a5e4437ea2",
+    "val": "38f207752b38d470b3ed3af09367113749f62eca8f1d49c30f097abd73abb59f",
+    "test": "92ef92a1ae68344dc9b5794a498f0fd09ade684e75d3bf31fdffbfab12d15779"
+  },
+  "aux_metrics": {},
+  "config": {
+    "epochs": 3,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  }
+}

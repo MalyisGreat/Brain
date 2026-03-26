@@ -1,0 +1,54 @@
+[
+  {
+    "model": "cgwp",
+    "dataset": "locked_shared",
+    "variant": "phase_locked_delay",
+    "params": 154,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "model": "cgwp",
+        "dataset": "locked_shared",
+        "variant": "phase_locked_delay",
+        "seed": 0,
+        "params": 154,
+        "best_epoch": 1,
+        "val_loss": 0.716715008020401,
+        "val_accuracy": 0.625,
+        "test_loss": 0.7866011559963226,
+        "test_accuracy": 0.5625,
+        "event_rate": 0.011846070643514395,
+        "coincidence_rate": 0.01722807716578245,
+        "active_fraction": 0.0,
+        "coherence": 0.2919059991836548,
+        "mask_sparsity": 0.4166666567325592,
+        "effective_weight_sparsity": 0.4583333432674408,
+        "runtime_sec": 0.38484660000540316
+      }
+    ],
+    "mean_val_accuracy": 0.625,
+    "std_val_accuracy": 0.0,
+    "mean_test_accuracy": 0.5625,
+    "std_test_accuracy": 0.0,
+    "mean_val_loss": 0.7167149782180786,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 0.786601185798645,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 0.011846071109175682,
+    "std_event_rate": 0.0,
+    "mean_coincidence_rate": 0.017228078097105026,
+    "std_coincidence_rate": 0.0,
+    "mean_active_fraction": 0.0,
+    "std_active_fraction": 0.0,
+    "mean_coherence": 0.2919059991836548,
+    "std_coherence": 0.0,
+    "mean_mask_sparsity": 0.4166666567325592,
+    "std_mask_sparsity": 0.0,
+    "mean_effective_weight_sparsity": 0.4583333432674408,
+    "std_effective_weight_sparsity": 0.0,
+    "mean_runtime_sec": 0.38484659790992737,
+    "std_runtime_sec": 0.0
+  }
+]

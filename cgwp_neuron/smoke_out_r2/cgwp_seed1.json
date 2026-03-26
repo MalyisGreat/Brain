@@ -1,0 +1,15 @@
+{
+  "model": "cgwp",
+  "seed": 1,
+  "params": 75,
+  "best_epoch": 2,
+  "val_loss": 0.67742058634758,
+  "val_accuracy": 0.5625,
+  "test_loss": 0.6896613538265228,
+  "test_accuracy": 0.5625,
+  "event_rate": 0.10405807197093964,
+  "active_fraction": 0.9765625,
+  "mask_sparsity": 0.6666666865348816,
+  "effective_weight_sparsity": 0.7083333134651184,
+  "runtime_sec": 0.8857467999987421
+}

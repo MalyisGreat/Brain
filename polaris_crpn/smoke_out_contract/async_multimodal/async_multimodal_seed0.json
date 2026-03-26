@@ -1,0 +1,15 @@
+{
+  "task": "async_multimodal",
+  "seed": 0,
+  "params": 6522,
+  "best_epoch": 1,
+  "val_loss": 0.6813710729281107,
+  "val_accuracy": 0.5416666666666666,
+  "test_loss": 0.6470002134641012,
+  "test_accuracy": 0.7083333333333334,
+  "event_rate": 0.44978297750155133,
+  "active_fraction": 0.3767361243565877,
+  "phase_alignment": -0.04483692844708761,
+  "router_sparsity": 0.010114749272664389,
+  "runtime_sec": 4.020076099994185
+}

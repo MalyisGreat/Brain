@@ -1,0 +1,34 @@
+{
+  "date": "2026-03-25",
+  "best_variant_name": "research_sparse_assoclite",
+  "selection_basis": "lowest reproducible quick FineWeb validation loss among current chunked RHM variants, confirmed in a direct rerun against the strongest sparse challengers",
+  "notes": [
+    "Sparse assoc-lite is the best current language-learning variant on the shared quick FineWeb benchmark, beating research_sparse_admission in two direct LM reruns while also running slightly faster.",
+    "The gain over research_sparse_admission is small, so this is an incremental promotion rather than a step change.",
+    "Async binding and role-completion losses did not improve in this round, so research_sparse_assoclite is a language-first champion, not an across-the-board relational champion.",
+    "The older microcells stride-3 lazy-entity line remains the safer efficiency fallback until a new variant wins on both loss and runtime by a wider margin."
+  ],
+  "best_runtime_compare": {
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\runtime_results_round4_verify_top3\\summary.json",
+    "best_val_loss": 3.572009453650169,
+    "final_token_accuracy": 0.16137941557946137,
+    "runtime_sec": 68.20569380000234,
+    "tokens_per_sec": 1154.263915527425
+  },
+  "previous_quality_champion": {
+    "variant_name": "research_sparse_admission",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\runtime_results_round4_verify_top3\\summary.json",
+    "best_val_loss": 3.5728720907380254,
+    "final_token_accuracy": 0.16137941557946137,
+    "runtime_sec": 68.46481199999107,
+    "tokens_per_sec": 1146.5286791525148
+  },
+  "previous_efficiency_champion": {
+    "variant_name": "surprise_role_gate_microcells_stride3_lazyentities",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\runtime_results_combo\\summary.json",
+    "best_val_loss": 3.697364961628948,
+    "final_token_accuracy": 0.16011291676203554,
+    "runtime_sec": 61.86097350000637,
+    "tokens_per_sec": 1248.9182411167083
+  }
+}

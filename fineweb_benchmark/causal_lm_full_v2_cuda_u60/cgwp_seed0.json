@@ -1,0 +1,111 @@
+{
+  "model": "cgwp",
+  "seed": 0,
+  "params": 34362,
+  "initial_val_loss": 5.572601109441616,
+  "best_val_loss": 3.1834909631247887,
+  "best_val_bits_per_byte": 4.592806625214963,
+  "best_val_perplexity": 24.130846579412175,
+  "test_loss": 3.164539345958608,
+  "test_bits_per_byte": 4.565465221112488,
+  "test_perplexity": 23.677834230172135,
+  "test_token_accuracy": 0.15797665369649805,
+  "best_step": 60,
+  "max_updates": 60,
+  "eval_interval": 10,
+  "batch_size": 32,
+  "seq_len": 64,
+  "total_train_tokens": 122880,
+  "tokens_per_sec": 6533.603861822302,
+  "runtime_sec": 18.807384500003536,
+  "aux_metrics": {
+    "event_rate": 0.2512162589432037,
+    "active_fraction": 0.9616698734454872
+  },
+  "curve": [
+    {
+      "step": 0,
+      "tokens_seen": 0,
+      "train_loss": NaN,
+      "loss": 5.572601109441616,
+      "perplexity": 263.1176076082779,
+      "bits_per_byte": 8.039563985443756,
+      "token_accuracy": 4.5777065690089265e-05,
+      "tokens": 65535.0,
+      "event_rate": 0.1429169722399941,
+      "active_fraction": 0.9816892333295186
+    },
+    {
+      "step": 10,
+      "tokens_seen": 20480,
+      "train_loss": 5.259066724777222,
+      "loss": 4.8144100860135275,
+      "perplexity": 123.2740697584438,
+      "bits_per_byte": 6.945725555897524,
+      "token_accuracy": 0.06613260090028229,
+      "tokens": 65535.0,
+      "event_rate": 0.22341561000002616,
+      "active_fraction": 0.9624021276798658
+    },
+    {
+      "step": 20,
+      "tokens_seen": 40960,
+      "train_loss": 4.333387041091919,
+      "loss": 3.7793502123812255,
+      "perplexity": 43.787579862238374,
+      "bits_per_byte": 5.452449809185045,
+      "token_accuracy": 0.0626993209735256,
+      "tokens": 65535.0,
+      "event_rate": 0.25255670615789444,
+      "active_fraction": 0.7976073138399329
+    },
+    {
+      "step": 30,
+      "tokens_seen": 61440,
+      "train_loss": 3.455099081993103,
+      "loss": 3.2804368584309014,
+      "perplexity": 26.587385086535445,
+      "bits_per_byte": 4.732669987607632,
+      "token_accuracy": 0.15417715724422065,
+      "tokens": 65535.0,
+      "event_rate": 0.2549243885109988,
+      "active_fraction": 0.7785645909628442
+    },
+    {
+      "step": 40,
+      "tokens_seen": 81920,
+      "train_loss": 3.249359917640686,
+      "loss": 3.246496407944032,
+      "perplexity": 25.70013919267838,
+      "bits_per_byte": 4.683704268004688,
+      "token_accuracy": 0.15417715724422065,
+      "tokens": 65535.0,
+      "event_rate": 0.24541802650377662,
+      "active_fraction": 0.87304708361944
+    },
+    {
+      "step": 50,
+      "tokens_seen": 102400,
+      "train_loss": 3.207440710067749,
+      "loss": 3.20050670342632,
+      "perplexity": 24.544964064091996,
+      "bits_per_byte": 4.617355149365037,
+      "token_accuracy": 0.15417715724422065,
+      "tokens": 65535.0,
+      "event_rate": 0.24763036953158715,
+      "active_fraction": 0.9223631098840315
+    },
+    {
+      "step": 60,
+      "tokens_seen": 122880,
+      "train_loss": 3.2118982315063476,
+      "loss": 3.1834909631247887,
+      "perplexity": 24.130846579412175,
+      "bits_per_byte": 4.592806625214963,
+      "token_accuracy": 0.15413138017853056,
+      "tokens": 65535.0,
+      "event_rate": 0.2513685672367939,
+      "active_fraction": 0.9719238169489586
+    }
+  ]
+}

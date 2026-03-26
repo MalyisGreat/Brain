@@ -1,0 +1,3 @@
+Mild chunk skipping
+
+Can a very light skip policy reduce useless chunk updates without changing learning behavior?

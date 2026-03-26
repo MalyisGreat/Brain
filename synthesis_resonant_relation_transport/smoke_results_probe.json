@@ -1,0 +1,55 @@
+{
+  "steps": 48,
+  "train_samples": 384,
+  "val_samples": 128,
+  "seq_len": 48,
+  "batch_size": 32,
+  "seed": 1,
+  "device": "cpu",
+  "results": [
+    {
+      "variant": "full",
+      "initial_loss": 3.0472728610038757,
+      "final_loss": 0.8138332068920135,
+      "loss_drop": 2.233439654111862,
+      "final_accuracy": 0.6482747395833334,
+      "write_rate": 0.28663524985313416,
+      "active_fraction": 0.9589436650276184,
+      "router_sparsity": 0.11857452802360058,
+      "read_strength": 0.33190087229013443
+    },
+    {
+      "variant": "no_memory",
+      "initial_loss": 3.049424409866333,
+      "final_loss": 0.8135794252157211,
+      "loss_drop": 2.235844984650612,
+      "final_accuracy": 0.6487630208333334,
+      "write_rate": 0.0,
+      "active_fraction": 0.0,
+      "router_sparsity": 0.12077023833990097,
+      "read_strength": 0.0
+    },
+    {
+      "variant": "no_resonance",
+      "initial_loss": 3.058327615261078,
+      "final_loss": 0.8741885870695114,
+      "loss_drop": 2.1841390281915665,
+      "final_accuracy": 0.6067708333333334,
+      "write_rate": 0.3922794386744499,
+      "active_fraction": 0.9635416865348816,
+      "router_sparsity": 0.0,
+      "read_strength": 0.4460747763514519
+    },
+    {
+      "variant": "no_homeostasis",
+      "initial_loss": 3.046887993812561,
+      "final_loss": 0.8140982240438461,
+      "loss_drop": 2.232789769768715,
+      "final_accuracy": 0.64892578125,
+      "write_rate": 0.3249576687812805,
+      "active_fraction": 0.9583333134651184,
+      "router_sparsity": 0.12008017860352993,
+      "read_strength": 0.3941085785627365
+    }
+  ]
+}

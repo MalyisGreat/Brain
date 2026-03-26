@@ -1,0 +1,36 @@
+{
+  "date": "2026-03-25",
+  "best_variant_name": "moonshot_relboost_skipsemantic",
+  "selection_basis": "best current overall RHM variant after the fifth moonshot pass, beating moonshot_retnet_relboost on the shared verification run with lower FineWeb validation loss, faster runtime, and higher token accuracy while keeping short native-task losses essentially flat",
+  "notes": [
+    "moonshot_relboost_skipsemantic keeps the relboost core but adds lightweight semantic-trace rehearsal across skipped chunks so information from cheap-path chunks is not discarded before the next memory update.",
+    "In the shared verification run it beat moonshot_retnet_relboost on validation loss and token accuracy while also running about 6.93% faster.",
+    "The native-task picture stayed essentially flat: async_bind was slightly worse, role_completion was effectively unchanged, and neither probe collapsed.",
+    "moonshot_retnet_chunk remains the main compute-base fallback reference when pure runtime is the top priority.",
+    "The original language-first champion research_sparse_assoclite is still preserved in current_best_pre_compute_round1_20260325.json.",
+    "This promotion is for the current best overall architecture, not the absolute fastest compute base."
+  ],
+  "best_runtime_compare": {
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round5_verify\\summary.json",
+    "best_val_loss": 3.148431598002372,
+    "final_token_accuracy": 0.18622110322728314,
+    "runtime_sec": 61.790138300013496,
+    "mean_step_sec": 1.110079849997419
+  },
+  "previous_quality_champion": {
+    "variant_name": "moonshot_retnet_relboost",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round5_verify\\summary.json",
+    "best_val_loss": 3.1546783746202904,
+    "final_token_accuracy": 0.18368810559243154,
+    "runtime_sec": 66.39141859998927,
+    "mean_step_sec": 1.2005994999897667
+  },
+  "previous_efficiency_champion": {
+    "variant_name": "moonshot_retnet_chunk",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\moonshot_round3_verify\\summary.json",
+    "best_val_loss": 3.2022035078697875,
+    "final_token_accuracy": 0.1590600442511635,
+    "runtime_sec": 59.635433199990075,
+    "mean_step_sec": 1.0856178599991835
+  }
+}

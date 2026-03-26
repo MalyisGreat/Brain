@@ -1,0 +1,71 @@
+{
+  "spec": {
+    "name": "dialogue_response_fit_v1",
+    "description": "Choose the coherent next response in a dialogue.",
+    "genre": "dialogue",
+    "context_dim": 16,
+    "max_seq_len": 160,
+    "vocab_size": 512
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\dialogue_response_fit_v1\\splits\\train.pt",
+      "sha256": "8f1463e892abe257cb40b53deb9b792718bd41ecb5d9160a8fb8659a98d42a8c",
+      "size": 145,
+      "source_count": 29,
+      "positive_count": 29,
+      "negative_count": 116,
+      "mean_tokens": 113.8,
+      "mean_oov_tokens": 20.744827586206895,
+      "unique_topics": [
+        "casual chat",
+        "customer support",
+        "disagreement",
+        "emotional support",
+        "negotiation",
+        "planning",
+        "troubleshooting",
+        "tutoring",
+        "workplace"
+      ]
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\dialogue_response_fit_v1\\splits\\val.pt",
+      "sha256": "563b02ccbd4cc7adfe271deb23d43e7425421122563f7b1b4b7d2f41082895ac",
+      "size": 30,
+      "source_count": 6,
+      "positive_count": 6,
+      "negative_count": 24,
+      "mean_tokens": 118.46666666666667,
+      "mean_oov_tokens": 35.166666666666664,
+      "unique_topics": [
+        "casual planning",
+        "emotional support",
+        "negotiation",
+        "planning",
+        "workplace"
+      ]
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\dialogue_response_fit_v1\\splits\\test.pt",
+      "sha256": "30528c13767f199b3dd1461249c56f0f23f42b8877184e96bc0cab64b30391db",
+      "size": 50,
+      "source_count": 10,
+      "positive_count": 10,
+      "negative_count": 40,
+      "mean_tokens": 117.08,
+      "mean_oov_tokens": 32.84,
+      "unique_topics": [
+        "casual chat",
+        "casual planning",
+        "customer support",
+        "emotional support",
+        "planning",
+        "roommates",
+        "troubleshooting",
+        "tutoring"
+      ]
+    }
+  }
+}

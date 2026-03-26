@@ -1,0 +1,81 @@
+{
+  "task": "fact_claim_fit_v1",
+  "model": "hybrid_rdn",
+  "benchmark_name": "fact_claim_fit_v1",
+  "seed": 1,
+  "params": 37849,
+  "best_epoch": 1,
+  "val_loss": 0.6399732232093811,
+  "val_accuracy": 0.6666666666666666,
+  "test_loss": 0.6448033452033997,
+  "test_accuracy": 0.6666666666666666,
+  "runtime_sec": 32.12626959999761,
+  "manifest_sha256": "2eeef1d83420246d7b4ea0b52e8ffb5d71ec51061694426445d973e295254b81",
+  "split_sha256": {
+    "train": "58ff3b8c397f01ff0484cabe517186f3aad86b9ac7c240edfaa2d54aac37a5ee",
+    "val": "eb778e6bc075186b3d7cc3f42cd9a31e243196d2b68533e3ef1fb03cff12a203",
+    "test": "1bbe2ebb64ccdb5933e14579aa8e341efbe81ee05dbe50ac78a678a0eb380296"
+  },
+  "aux_metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "positive_rate": 0.0,
+    "event_rate": 0.2834280729293823,
+    "active_fraction": 0.16387805342674255
+  },
+  "config": {
+    "epochs": 8,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_balanced_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  },
+  "val_group_metrics": {
+    "group_hit_at_1": 0.375,
+    "group_mrr": 0.6458333333333334,
+    "group_margin": -0.012086175382137299,
+    "group_count": 8.0
+  },
+  "test_group_metrics": {
+    "group_hit_at_1": 0.25,
+    "group_mrr": 0.5833333333333334,
+    "group_margin": -0.03806894272565842,
+    "group_count": 8.0
+  },
+  "row": {
+    "task": "fact_claim_fit_v1",
+    "model": "hybrid_rdn",
+    "seed": 1,
+    "total_params": 37849,
+    "core_params": 13177,
+    "embedding_params": 24576,
+    "best_epoch": 1,
+    "val_loss": 0.6399732232093811,
+    "val_accuracy": 0.6666666666666666,
+    "test_loss": 0.6448033452033997,
+    "test_accuracy": 0.6666666666666666,
+    "test_balanced_accuracy": 0.5,
+    "test_precision": 0.0,
+    "test_recall": 0.0,
+    "test_f1": 0.0,
+    "test_positive_rate": 0.0,
+    "val_group_hit_at_1": 0.375,
+    "val_group_mrr": 0.6458333333333334,
+    "val_group_margin": -0.012086175382137299,
+    "test_group_hit_at_1": 0.25,
+    "test_group_mrr": 0.5833333333333334,
+    "test_group_margin": -0.03806894272565842,
+    "test_group_count": 8.0,
+    "generalization_gap": 0.0,
+    "event_rate": 0.2834280729293823,
+    "active_fraction": 0.16387805342674255,
+    "runtime_sec": 32.12626959999761,
+    "manifest_sha256": "2eeef1d83420246d7b4ea0b52e8ffb5d71ec51061694426445d973e295254b81"
+  }
+}

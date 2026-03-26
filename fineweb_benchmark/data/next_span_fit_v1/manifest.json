@@ -1,0 +1,39 @@
+{
+  "spec": {
+    "name": "next_span_fit_v1",
+    "description": "Choose the true next span for a longer passage prefix.",
+    "context_dim": 8,
+    "max_seq_len": 192,
+    "vocab_size": 4096
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_span_fit_v1\\splits\\train.pt",
+      "sha256": "ef7164a89f3b3b1ef2a9ab7bfe781017cbaa6a44b568f2ca92776a5ebf291319",
+      "size": 428,
+      "group_count": 107,
+      "doc_count": 107,
+      "positive_count": 107,
+      "negative_count": 321
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_span_fit_v1\\splits\\val.pt",
+      "sha256": "f9a94b6d70082b66bcad9a9029ab04b7dd2121248460bf9acf84971f4f27e2dc",
+      "size": 168,
+      "group_count": 42,
+      "doc_count": 42,
+      "positive_count": 42,
+      "negative_count": 126
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_span_fit_v1\\splits\\test.pt",
+      "sha256": "13c7aba561642f08f58ad73bc2a111df371ebe96daeb1d526f28fdf88c88b2b5",
+      "size": 124,
+      "group_count": 31,
+      "doc_count": 31,
+      "positive_count": 31,
+      "negative_count": 93
+    }
+  }
+}

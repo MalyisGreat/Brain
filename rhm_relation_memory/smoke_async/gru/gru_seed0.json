@@ -1,0 +1,16 @@
+{
+  "task": "async_bind",
+  "model": "gru",
+  "seed": 0,
+  "params": 4153,
+  "best_epoch": 1,
+  "val_loss": 0.6906242966651917,
+  "val_accuracy": 0.53125,
+  "test_loss": 0.6961248815059662,
+  "test_accuracy": 0.453125,
+  "runtime_sec": 2.1194952000005287,
+  "aux_metrics": {
+    "event_rate": 0.0,
+    "active_fraction": 0.0
+  }
+}

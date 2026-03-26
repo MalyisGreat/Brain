@@ -1,0 +1,110 @@
+[
+  {
+    "task": "phase_language",
+    "model": "gru",
+    "params": 4102,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "task": "phase_language",
+        "model": "gru",
+        "seed": 0,
+        "params": 4102,
+        "best_epoch": 2,
+        "val_loss": 2.472097158432007,
+        "test_loss": 2.489169478416443,
+        "test_accuracy": 0.2457682341337204,
+        "test_mae": null,
+        "event_rate": 1.0,
+        "active_fraction": 1.0,
+        "runtime_sec": 1.1933296999995946
+      }
+    ],
+    "mean_val_loss": 2.472097158432007,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 2.4891695976257324,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 1.0,
+    "std_event_rate": 0.0,
+    "mean_active_fraction": 1.0,
+    "std_active_fraction": 0.0,
+    "mean_runtime_sec": 1.1933296918869019,
+    "std_runtime_sec": 0.0,
+    "mean_test_accuracy": 0.2457682341337204,
+    "std_test_accuracy": 0.0
+  },
+  {
+    "task": "phase_language",
+    "model": "resonator",
+    "params": 4105,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "task": "phase_language",
+        "model": "resonator",
+        "seed": 0,
+        "params": 4105,
+        "best_epoch": 2,
+        "val_loss": 2.509346842765808,
+        "test_loss": 2.52146053314209,
+        "test_accuracy": 0.1591796875,
+        "test_mae": null,
+        "event_rate": 1.0,
+        "active_fraction": 1.0,
+        "runtime_sec": 26.381252300001506
+      }
+    ],
+    "mean_val_loss": 2.5093469619750977,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 2.52146053314209,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 1.0,
+    "std_event_rate": 0.0,
+    "mean_active_fraction": 1.0,
+    "std_active_fraction": 0.0,
+    "mean_runtime_sec": 26.38125228881836,
+    "std_runtime_sec": 0.0,
+    "mean_test_accuracy": 0.1591796875,
+    "std_test_accuracy": 0.0
+  },
+  {
+    "task": "phase_language",
+    "model": "hybrid_rdn",
+    "params": 4105,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "task": "phase_language",
+        "model": "hybrid_rdn",
+        "seed": 0,
+        "params": 4105,
+        "best_epoch": 2,
+        "val_loss": 2.4880120754241943,
+        "test_loss": 2.5031007528305054,
+        "test_accuracy": 0.1897786483168602,
+        "test_mae": null,
+        "event_rate": 0.3727753311395645,
+        "active_fraction": 0.27191300690174103,
+        "runtime_sec": 25.970772200002102
+      }
+    ],
+    "mean_val_loss": 2.4880120754241943,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 2.503100872039795,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 0.3727753162384033,
+    "std_event_rate": 0.0,
+    "mean_active_fraction": 0.27191299200057983,
+    "std_active_fraction": 0.0,
+    "mean_runtime_sec": 25.97077178955078,
+    "std_runtime_sec": 0.0,
+    "mean_test_accuracy": 0.1897786557674408,
+    "std_test_accuracy": 0.0
+  }
+]

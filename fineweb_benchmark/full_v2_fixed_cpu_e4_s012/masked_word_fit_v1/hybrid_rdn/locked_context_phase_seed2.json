@@ -1,0 +1,37 @@
+{
+  "benchmark_name": "masked_word_fit_v1",
+  "seed": 2,
+  "params": 208345,
+  "best_epoch": 1,
+  "val_loss": 1.058095440864563,
+  "val_accuracy": 0.2,
+  "test_loss": 1.0602528053171494,
+  "test_accuracy": 0.2,
+  "runtime_sec": 105.32789129999583,
+  "manifest_sha256": "3f695d45b6bae1cd31b58b6579c79960e9ab82f2faf21b08da90a9b036b485af",
+  "split_sha256": {
+    "train": "3b5615c9064f6910f1e895470e8ef20556c6c8c4a3a28dfb34bdf28ce85721eb",
+    "val": "c336afbfc74206b3e2f5f1dd8f9cddcdd31768effcda88b596bc409026bbf97d",
+    "test": "713e1a2e2a12666a1a5ab503cd96105d2f5277397e4edbebca17b1b309141bcd"
+  },
+  "aux_metrics": {
+    "precision": 0.2,
+    "recall": 1.0,
+    "f1": 0.33333333333333337,
+    "balanced_accuracy": 0.5,
+    "positive_rate": 1.0,
+    "event_rate": 0.19815877658479353,
+    "active_fraction": 0.09915524756207186
+  },
+  "config": {
+    "epochs": 4,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_balanced_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  }
+}

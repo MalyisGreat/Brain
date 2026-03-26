@@ -1,0 +1,2 @@
+dataset,variant,seed,params,best_epoch,val_loss,val_accuracy,test_loss,test_accuracy,event_rate,active_fraction,mask_sparsity,runtime_sec
+completion,synthesis,0,50097,2,0.7006872147321701,0.46875,0.6999052166938782,0.4765625,0.17509517446160316,0.0,0.4986995756626129,9.902857599998242

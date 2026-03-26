@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "name": "relation_mask_completion_v1",
+    "seq_len": 84,
+    "input_dim": 8,
+    "context_dim": 6,
+    "train_size": 960,
+    "val_size": 240,
+    "test_size": 240,
+    "train_seed": 4301,
+    "val_seed": 4302,
+    "test_seed": 4303,
+    "generator_name": "relation_mask_completion"
+  },
+  "splits": {
+    "train": {
+      "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\artifacts\\relation_mask_completion_v1\\splits\\train.pt",
+      "sha256": "f560c88f4898fd53ff33b80763e3eb2e7e31e6e2f5f3737ae0d03725d560bc4a",
+      "size": 960,
+      "seed": 4301
+    },
+    "val": {
+      "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\artifacts\\relation_mask_completion_v1\\splits\\val.pt",
+      "sha256": "533da0156740dc7c50862ff301fa0dedc712bf6fd896d872e5303419fe232e16",
+      "size": 240,
+      "seed": 4302
+    },
+    "test": {
+      "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\artifacts\\relation_mask_completion_v1\\splits\\test.pt",
+      "sha256": "554f89978ccd2d5372ddf1e3e76daa620cc77f9199bb1e537ed649292cc030e5",
+      "size": 240,
+      "seed": 4303
+    }
+  },
+  "leak_policy": {
+    "rule": "Architectures may train only on train split; validation and test splits are fixed held-out artifacts for this task.",
+    "train_seed": 4301,
+    "val_seed": 4302,
+    "test_seed": 4303
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "benchmark_name": "relational_role_completion_v1",
+  "seed": 1,
+  "params": 41431,
+  "best_epoch": 1,
+  "val_loss": 0.6917563080787659,
+  "val_accuracy": 0.5234375,
+  "test_loss": 0.6932540535926819,
+  "test_accuracy": 0.515625,
+  "runtime_sec": 123.2357486999972,
+  "manifest_sha256": "bb0cbef4a095e7313a65a94c7a9915a8f8e47e65f4718fc8c7327f8288a9059b",
+  "split_sha256": {
+    "train": "1eae00c14d955e1ef00e271f636742bf512290a8b15f4b68f4c5b2345c2c51e5",
+    "val": "b82a25ed157f81e2796b89f045844a45610708c62f9d313438ddf87237a2ec09",
+    "test": "7c650d1222356754e56c5e32773c492469233651f1aa87c6f6a215d21f071d1a"
+  },
+  "aux_metrics": {
+    "event_rate": 0.1713751032948494,
+    "active_fraction": 0.0850442610681057
+  },
+  "config": {
+    "epochs": 3,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  }
+}

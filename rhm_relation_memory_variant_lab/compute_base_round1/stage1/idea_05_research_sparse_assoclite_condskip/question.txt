@@ -1,0 +1,3 @@
+Conditional relation skipping
+
+Can stronger relation-on-demand gating improve loss while suppressing unnecessary relation activity?

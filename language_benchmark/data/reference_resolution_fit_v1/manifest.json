@@ -1,0 +1,79 @@
+{
+  "spec": {
+    "name": "reference_resolution_fit_v1",
+    "description": "Resolve a textual reference from context.",
+    "genre": "reasoning",
+    "context_dim": 16,
+    "max_seq_len": 160,
+    "vocab_size": 512
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reference_resolution_fit_v1\\splits\\train.pt",
+      "sha256": "2d29a77fe192229cc1b98b203af753d5d5ee9ec2360bba89760b31b4989b903e",
+      "size": 72,
+      "source_count": 18,
+      "positive_count": 18,
+      "negative_count": 54,
+      "mean_tokens": 67.18055555555556,
+      "mean_oov_tokens": 10.430555555555555,
+      "unique_topics": [
+        "because clause reference",
+        "charity boxes",
+        "classroom supplies",
+        "delivery route",
+        "directions in town",
+        "doubling a recipe",
+        "height comparison",
+        "inventory count",
+        "meeting room change",
+        "package recipient",
+        "repair responsibility",
+        "rescheduled meeting",
+        "seating arrangement",
+        "shelf location",
+        "sibling visit",
+        "title disambiguation",
+        "tool reference",
+        "travel connection"
+      ]
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reference_resolution_fit_v1\\splits\\val.pt",
+      "sha256": "5604b3bc78be51930119ce6b19a27dc8110eff8ebc422137d87f361198f429f2",
+      "size": 28,
+      "source_count": 7,
+      "positive_count": 7,
+      "negative_count": 21,
+      "mean_tokens": 68.67857142857143,
+      "mean_oov_tokens": 16.464285714285715,
+      "unique_topics": [
+        "age comparison",
+        "appointment timing",
+        "club membership",
+        "league standings",
+        "ownership transfer",
+        "rain plan",
+        "wet floor clue"
+      ]
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reference_resolution_fit_v1\\splits\\test.pt",
+      "sha256": "db68935988f07e3447c2c891324e3907923bafa3de759e382055b641cfd59ced",
+      "size": 20,
+      "source_count": 5,
+      "positive_count": 5,
+      "negative_count": 15,
+      "mean_tokens": 66.75,
+      "mean_oov_tokens": 15.5,
+      "unique_topics": [
+        "early deadline",
+        "hospital shift coverage",
+        "lab safety rule",
+        "line at the theater",
+        "project assignment"
+      ]
+    }
+  }
+}

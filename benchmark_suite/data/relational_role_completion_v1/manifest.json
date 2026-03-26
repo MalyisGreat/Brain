@@ -1,0 +1,60 @@
+{
+  "spec": {
+    "name": "relational_role_completion_v1",
+    "family": "relational_roles",
+    "description": "Complete the missing role in a ternary relation with overlapping distractor entities.",
+    "seq_len": 112,
+    "input_dim": 8,
+    "context_dim": 4,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 34,
+    "phase_width": 0.42,
+    "preferred_interval": 4,
+    "alt_interval": 7,
+    "wrong_intervals": [
+      3,
+      6,
+      10
+    ],
+    "noise_std": 0.025,
+    "distractors_train": 1,
+    "distractors_test": 3,
+    "num_entities": 8,
+    "tags": [
+      "relation",
+      "role_completion",
+      "ternary"
+    ]
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\relational_role_completion_v1\\splits\\train.pt",
+      "sha256": "1eae00c14d955e1ef00e271f636742bf512290a8b15f4b68f4c5b2345c2c51e5",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\relational_role_completion_v1\\splits\\val.pt",
+      "sha256": "b82a25ed157f81e2796b89f045844a45610708c62f9d313438ddf87237a2ec09",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\relational_role_completion_v1\\splits\\test.pt",
+      "sha256": "7c650d1222356754e56c5e32773c492469233651f1aa87c6f6a215d21f071d1a",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

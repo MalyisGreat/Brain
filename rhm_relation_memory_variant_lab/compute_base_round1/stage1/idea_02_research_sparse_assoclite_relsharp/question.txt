@@ -1,0 +1,3 @@
+Sharper relation read
+
+Can a more selective relation gate reduce wasted read work while preserving quality?

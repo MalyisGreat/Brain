@@ -1,0 +1,32 @@
+{
+  "benchmark_name": "async_multimodal_binding_v1",
+  "seed": 0,
+  "params": 34245,
+  "best_epoch": 1,
+  "val_loss": 0.6834088563919067,
+  "val_accuracy": 0.5625,
+  "test_loss": 0.7162773013114929,
+  "test_accuracy": 0.390625,
+  "runtime_sec": 1.0479257999977563,
+  "manifest_sha256": "b6a14f4b3b71ab1aa54cf6d9fffd84c543b964f5e79db6f6d7cd95a263a5071b",
+  "split_sha256": {
+    "train": "38bf3b6a4c2e80af8105c142389cbe51b349292d82da040fbd9fbaac5a46155b",
+    "val": "fd4f9a4425d8fba0efd73eb65fd3246c354418d30da92533e22ead63e03fd1c6",
+    "test": "034f7aedb797eb13ad76c060d05cd88dd3f1051009e9c08a34989545d893d60c"
+  },
+  "aux_metrics": {
+    "event_rate": 0.5321257710456848,
+    "active_fraction": 0.02412923239171505
+  },
+  "config": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": 1,
+    "max_eval_batches": 1,
+    "device": "cpu"
+  }
+}

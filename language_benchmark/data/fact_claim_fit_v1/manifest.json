@@ -1,0 +1,89 @@
+{
+  "spec": {
+    "name": "fact_claim_fit_v1",
+    "description": "Decide whether a claim is supported by the passage.",
+    "genre": "fact",
+    "context_dim": 16,
+    "max_seq_len": 160,
+    "vocab_size": 512
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\fact_claim_fit_v1\\splits\\train.pt",
+      "sha256": "58ff3b8c397f01ff0484cabe517186f3aad86b9ac7c240edfaa2d54aac37a5ee",
+      "size": 72,
+      "source_count": 24,
+      "positive_count": 24,
+      "negative_count": 48,
+      "mean_tokens": 54.861111111111114,
+      "mean_oov_tokens": 12.597222222222221,
+      "unique_topics": [
+        "apollo_11",
+        "bill_becomes_law",
+        "credit_card_balance",
+        "diversification",
+        "gps",
+        "gutenberg_press",
+        "industrial_revolution_britain",
+        "insulin",
+        "invasive_species",
+        "milky_way",
+        "moon_phases",
+        "mount_everest",
+        "nile_river",
+        "panama_canal",
+        "photosynthesis",
+        "plate_tectonics",
+        "sahara_desert",
+        "salt_on_ice",
+        "soap_and_oil",
+        "solar_panels",
+        "stars_and_fusion",
+        "us_three_branches",
+        "vaccines",
+        "wetlands"
+      ]
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\fact_claim_fit_v1\\splits\\val.pt",
+      "sha256": "eb778e6bc075186b3d7cc3f42cd9a31e243196d2b68533e3ef1fb03cff12a203",
+      "size": 24,
+      "source_count": 8,
+      "positive_count": 8,
+      "negative_count": 16,
+      "mean_tokens": 51.958333333333336,
+      "mean_oov_tokens": 18.0,
+      "unique_topics": [
+        "compound_interest",
+        "inflation",
+        "internet_packets",
+        "magna_carta",
+        "pollinators",
+        "relational_databases",
+        "seasons",
+        "sleep_and_memory"
+      ]
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\fact_claim_fit_v1\\splits\\test.pt",
+      "sha256": "1bbe2ebb64ccdb5933e14579aa8e341efbe81ee05dbe50ac78a678a0eb380296",
+      "size": 24,
+      "source_count": 8,
+      "positive_count": 8,
+      "negative_count": 16,
+      "mean_tokens": 54.083333333333336,
+      "mean_oov_tokens": 18.5,
+      "unique_topics": [
+        "antibiotics",
+        "elements_and_isotopes",
+        "federalism",
+        "producers_in_food_webs",
+        "rust",
+        "sixth_amendment",
+        "water_cycle",
+        "yeast_in_bread"
+      ]
+    }
+  }
+}

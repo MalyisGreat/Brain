@@ -1,0 +1,44 @@
+[
+  {
+    "model": "cgwp",
+    "params": 75,
+    "seeds": [
+      0
+    ],
+    "runs": [
+      {
+        "model": "cgwp",
+        "seed": 0,
+        "params": 75,
+        "best_epoch": 2,
+        "val_loss": 0.7197316884994507,
+        "val_accuracy": 0.359375,
+        "test_loss": 0.7750633358955383,
+        "test_accuracy": 0.25,
+        "event_rate": 0.10973435267806053,
+        "active_fraction": 1.0,
+        "mask_sparsity": 0.6666666865348816,
+        "effective_weight_sparsity": 0.6666666865348816,
+        "runtime_sec": 1.5933677000066382
+      }
+    ],
+    "mean_val_accuracy": 0.359375,
+    "std_val_accuracy": 0.0,
+    "mean_test_accuracy": 0.25,
+    "std_test_accuracy": 0.0,
+    "mean_val_loss": 0.7197316884994507,
+    "std_val_loss": 0.0,
+    "mean_test_loss": 0.7750633358955383,
+    "std_test_loss": 0.0,
+    "mean_event_rate": 0.10973435640335083,
+    "std_event_rate": 0.0,
+    "mean_active_fraction": 1.0,
+    "std_active_fraction": 0.0,
+    "mean_mask_sparsity": 0.6666666865348816,
+    "std_mask_sparsity": 0.0,
+    "mean_effective_weight_sparsity": 0.6666666865348816,
+    "std_effective_weight_sparsity": 0.0,
+    "mean_runtime_sec": 1.5933676958084106,
+    "std_runtime_sec": 0.0
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "model": "compute_entitylite_chunkresid",
+  "params": 135749,
+  "runtime_sec": 60.01708960000542,
+  "mean_step_sec": 1.150316583327367,
+  "train_tokens_per_sec": 1335.2845836204658,
+  "forward_tokens_per_sec": 3732.84985150405,
+  "peak_memory_mb": 39.80810546875,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.652426998979251,
+      "token_accuracy": 0.00019836728465705348
+    },
+    {
+      "step": 3,
+      "loss": 4.9094083057385225,
+      "token_accuracy": 0.1573357747768368
+    },
+    {
+      "step": 6,
+      "loss": 4.046959942324152,
+      "token_accuracy": 0.15970092317082474
+    }
+  ],
+  "best_val_loss": 4.046959942324152,
+  "final_token_accuracy": 0.15970092317082474
+}

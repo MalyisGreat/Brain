@@ -1,0 +1,275 @@
+{
+  "suite_name": "resonant_moonshot_suite_v2",
+  "tasks": [
+    {
+      "task": "local_motif_control_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\local_motif_control_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\local_motif_control_v1\\manifest.json",
+      "manifest_sha256": "2e19b93088b14ed9fd5cb85447222c6aa6151c8d60807be99dc13b0bef85c94c",
+      "family": "control",
+      "tags": [
+        "control",
+        "local",
+        "sanity"
+      ],
+      "description": "Easy sanity-control task with local motif recognition under distractors.",
+      "spec": {
+        "name": "local_motif_control_v1",
+        "family": "control",
+        "description": "Easy sanity-control task with local motif recognition under distractors.",
+        "seq_len": 64,
+        "input_dim": 8,
+        "context_dim": 4,
+        "train_seed": 31415,
+        "val_seed": 27182,
+        "test_seed": 16180,
+        "train_size": 512,
+        "val_size": 128,
+        "test_size": 128,
+        "slow_period": 20,
+        "phase_width": 0.42,
+        "preferred_interval": 3,
+        "alt_interval": 5,
+        "wrong_intervals": [
+          2,
+          4,
+          6
+        ],
+        "noise_std": 0.02,
+        "distractors_train": 1,
+        "distractors_test": 2,
+        "num_entities": 8,
+        "tags": [
+          "control",
+          "local",
+          "sanity"
+        ]
+      }
+    },
+    {
+      "task": "phase_context_binding_v2",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\phase_context_binding_v2",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\phase_context_binding_v2\\manifest.json",
+      "manifest_sha256": "f7f1c5693e7663241681a11bdcce59b41bdc7762b5b4d66aad70c10b438b6c4d",
+      "family": "temporal_phase",
+      "tags": [
+        "phase",
+        "temporal",
+        "gating"
+      ],
+      "description": "Detect the correct interval only when it lands in the context-selected phase window.",
+      "spec": {
+        "name": "phase_context_binding_v2",
+        "family": "temporal_phase",
+        "description": "Detect the correct interval only when it lands in the context-selected phase window.",
+        "seq_len": 96,
+        "input_dim": 8,
+        "context_dim": 4,
+        "train_seed": 31415,
+        "val_seed": 27182,
+        "test_seed": 16180,
+        "train_size": 512,
+        "val_size": 128,
+        "test_size": 128,
+        "slow_period": 28,
+        "phase_width": 0.42,
+        "preferred_interval": 4,
+        "alt_interval": 6,
+        "wrong_intervals": [
+          2,
+          7,
+          9
+        ],
+        "noise_std": 0.03,
+        "distractors_train": 2,
+        "distractors_test": 4,
+        "num_entities": 8,
+        "tags": [
+          "phase",
+          "temporal",
+          "gating"
+        ]
+      }
+    },
+    {
+      "task": "interval_xor_binding_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\interval_xor_binding_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\interval_xor_binding_v1\\manifest.json",
+      "manifest_sha256": "c963bd6fcb0f724684964ca7b4034390ce95970c0b458965ecab44b5bbc8f11b",
+      "family": "temporal_resonance",
+      "tags": [
+        "temporal",
+        "resonance",
+        "multi_timescale"
+      ],
+      "description": "Classify the XOR of a fast and slow interval class under timing jitter and distractors.",
+      "spec": {
+        "name": "interval_xor_binding_v1",
+        "family": "temporal_resonance",
+        "description": "Classify the XOR of a fast and slow interval class under timing jitter and distractors.",
+        "seq_len": 112,
+        "input_dim": 8,
+        "context_dim": 4,
+        "train_seed": 31415,
+        "val_seed": 27182,
+        "test_seed": 16180,
+        "train_size": 512,
+        "val_size": 128,
+        "test_size": 128,
+        "slow_period": 36,
+        "phase_width": 0.42,
+        "preferred_interval": 3,
+        "alt_interval": 5,
+        "wrong_intervals": [
+          6,
+          9,
+          13
+        ],
+        "noise_std": 0.03,
+        "distractors_train": 2,
+        "distractors_test": 4,
+        "num_entities": 8,
+        "tags": [
+          "temporal",
+          "resonance",
+          "multi_timescale"
+        ]
+      }
+    },
+    {
+      "task": "async_multimodal_binding_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\async_multimodal_binding_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\async_multimodal_binding_v1\\manifest.json",
+      "manifest_sha256": "7f10188162cd42e89ad5c8b1d7e341559220261a60dca466988dae9bbd7690aa",
+      "family": "multimodal_binding",
+      "tags": [
+        "multimodal",
+        "binding",
+        "asynchronous"
+      ],
+      "description": "Bind asynchronous packets across modalities and reject matched-looking distractors.",
+      "spec": {
+        "name": "async_multimodal_binding_v1",
+        "family": "multimodal_binding",
+        "description": "Bind asynchronous packets across modalities and reject matched-looking distractors.",
+        "seq_len": 112,
+        "input_dim": 8,
+        "context_dim": 4,
+        "train_seed": 31415,
+        "val_seed": 27182,
+        "test_seed": 16180,
+        "train_size": 512,
+        "val_size": 128,
+        "test_size": 128,
+        "slow_period": 30,
+        "phase_width": 0.42,
+        "preferred_interval": 4,
+        "alt_interval": 8,
+        "wrong_intervals": [
+          3,
+          6,
+          10
+        ],
+        "noise_std": 0.035,
+        "distractors_train": 2,
+        "distractors_test": 5,
+        "num_entities": 8,
+        "tags": [
+          "multimodal",
+          "binding",
+          "asynchronous"
+        ]
+      }
+    },
+    {
+      "task": "inverse_relation_completion_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\inverse_relation_completion_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\inverse_relation_completion_v1\\manifest.json",
+      "manifest_sha256": "e50ae352f4ea48acd2b3d73bd1d9c333deaa37446bef0e719ffdbf489af97d2b",
+      "family": "relational_inverse",
+      "tags": [
+        "relation",
+        "inverse",
+        "reversal"
+      ],
+      "description": "Complete the missing endpoint of a binary relation in either query direction.",
+      "spec": {
+        "name": "inverse_relation_completion_v1",
+        "family": "relational_inverse",
+        "description": "Complete the missing endpoint of a binary relation in either query direction.",
+        "seq_len": 104,
+        "input_dim": 8,
+        "context_dim": 4,
+        "train_seed": 31415,
+        "val_seed": 27182,
+        "test_seed": 16180,
+        "train_size": 512,
+        "val_size": 128,
+        "test_size": 128,
+        "slow_period": 30,
+        "phase_width": 0.42,
+        "preferred_interval": 4,
+        "alt_interval": 6,
+        "wrong_intervals": [
+          3,
+          7,
+          10
+        ],
+        "noise_std": 0.025,
+        "distractors_train": 1,
+        "distractors_test": 3,
+        "num_entities": 8,
+        "tags": [
+          "relation",
+          "inverse",
+          "reversal"
+        ]
+      }
+    },
+    {
+      "task": "relational_role_completion_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\relational_role_completion_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\relational_role_completion_v1\\manifest.json",
+      "manifest_sha256": "d5c76d8cd95c9af032d3d1980638e8f32db1ca2fe2b3cc97b7a51dc6e43defcf",
+      "family": "relational_roles",
+      "tags": [
+        "relation",
+        "role_completion",
+        "ternary"
+      ],
+      "description": "Complete the missing role in a ternary relation with overlapping distractor entities.",
+      "spec": {
+        "name": "relational_role_completion_v1",
+        "family": "relational_roles",
+        "description": "Complete the missing role in a ternary relation with overlapping distractor entities.",
+        "seq_len": 112,
+        "input_dim": 8,
+        "context_dim": 4,
+        "train_seed": 31415,
+        "val_seed": 27182,
+        "test_seed": 16180,
+        "train_size": 512,
+        "val_size": 128,
+        "test_size": 128,
+        "slow_period": 34,
+        "phase_width": 0.42,
+        "preferred_interval": 4,
+        "alt_interval": 7,
+        "wrong_intervals": [
+          3,
+          6,
+          10
+        ],
+        "noise_std": 0.025,
+        "distractors_train": 1,
+        "distractors_test": 3,
+        "num_entities": 8,
+        "tags": [
+          "relation",
+          "role_completion",
+          "ternary"
+        ]
+      }
+    }
+  ]
+}

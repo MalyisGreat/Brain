@@ -1,0 +1,157 @@
+{
+  "suite_name": "finewebedu_byte_causal_lm_v1",
+  "manifest": {
+    "spec": {
+      "name": "finewebedu_byte_causal_lm_v1",
+      "seq_len": 128,
+      "train_stride": 128,
+      "eval_stride": 128,
+      "context_dim": 4,
+      "max_train_bytes": null,
+      "max_eval_bytes": 131072,
+      "raw_sample_relative_path": "raw/ultrachat_200k_750k.jsonl"
+    },
+    "vocab_size": 257,
+    "pad_id": 0,
+    "byte_offset": 1,
+    "raw_sample_path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\raw\\ultrachat_200k_750k.jsonl",
+    "raw_sample_sha256": "e832145df48b2014b242d0a849c50ba0dd1f2513d3075af5ec9d655253d2a637",
+    "splits": {
+      "train": {
+        "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\causal_lm_data\\train.pt",
+        "sha256": "8d91396ad0385f390324436134c6df8ba907079f6fe4c045d23bdbaa403b7fa2",
+        "windows": 21586,
+        "tokens": 2762905,
+        "bytes": 2762906
+      },
+      "val": {
+        "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\causal_lm_data\\val.pt",
+        "sha256": "1bf4bcdc06ca7a1fdef0ebfc2e25f8a985abfb6815f107884a0567f3c14129b2",
+        "windows": 1024,
+        "tokens": 131071,
+        "bytes": 131072
+      },
+      "test": {
+        "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\causal_lm_data\\test.pt",
+        "sha256": "bab6e9fe26d1e62f9f3dae63ae4d1e94c7127b3112610d747bbba835ad11adc1",
+        "windows": 1024,
+        "tokens": 131071,
+        "bytes": 131072
+      }
+    }
+  },
+  "models": [
+    "gru",
+    "rhm",
+    "polaris"
+  ],
+  "seeds": [
+    0
+  ],
+  "rows": [
+    {
+      "model": "gru",
+      "seed": 0,
+      "params": 141473,
+      "initial_val_loss": 5.529698653814526,
+      "best_val_loss": 2.181047073700875,
+      "best_val_bits_per_byte": 3.146585797173638,
+      "test_loss": 2.20813179682778,
+      "test_bits_per_byte": 3.1856607929126746,
+      "test_perplexity": 9.098702280615703,
+      "test_token_accuracy": 0.3709287332819617,
+      "best_step": 100,
+      "total_train_tokens": 204800,
+      "tokens_per_sec": 165869.76825866048,
+      "runtime_sec": 1.234703599999193,
+      "event_rate": 1.0,
+      "active_fraction": 1.0
+    },
+    {
+      "model": "rhm",
+      "seed": 0,
+      "params": 209360,
+      "initial_val_loss": 5.5645431755905514,
+      "best_val_loss": 2.2829180123865647,
+      "best_val_bits_per_byte": 3.293554495226186,
+      "test_loss": 2.299010194479078,
+      "test_bits_per_byte": 3.3167706065281375,
+      "test_perplexity": 9.964314838270552,
+      "test_token_accuracy": 0.33980819555813263,
+      "best_step": 100,
+      "total_train_tokens": 204800,
+      "tokens_per_sec": 730.5549521610529,
+      "runtime_sec": 280.33483229999547,
+      "event_rate": 0.3405993214868822,
+      "active_fraction": 0.04350278576990648
+    },
+    {
+      "model": "polaris",
+      "seed": 0,
+      "params": 155640,
+      "initial_val_loss": 5.503354419705749,
+      "best_val_loss": 2.4362911872010438,
+      "best_val_bits_per_byte": 3.5148252139364313,
+      "test_loss": 2.4708596067836557,
+      "test_bits_per_byte": 3.564696901439634,
+      "test_perplexity": 11.832613876355095,
+      "test_token_accuracy": 0.30723806181382607,
+      "best_step": 100,
+      "total_train_tokens": 204800,
+      "tokens_per_sec": 465.7026202658002,
+      "runtime_sec": 439.76561670000956,
+      "event_rate": 0.42726168987413055,
+      "active_fraction": 0.505989107827443
+    }
+  ],
+  "aggregates": [
+    {
+      "model": "gru",
+      "runs": 1,
+      "mean_params": 141473.0,
+      "mean_initial_val_loss": 5.529698653814526,
+      "mean_best_val_loss": 2.181047073700875,
+      "mean_best_val_bits_per_byte": 3.146585797173638,
+      "mean_test_loss": 2.20813179682778,
+      "mean_test_bits_per_byte": 3.1856607929126746,
+      "mean_test_perplexity": 9.098702280615703,
+      "mean_test_token_accuracy": 0.3709287332819617,
+      "mean_best_step": 100.0,
+      "mean_tokens_per_sec": 165869.76825866048,
+      "mean_runtime_sec": 1.234703599999193,
+      "mean_loss_drop": 3.3486515801136507
+    },
+    {
+      "model": "rhm",
+      "runs": 1,
+      "mean_params": 209360.0,
+      "mean_initial_val_loss": 5.5645431755905514,
+      "mean_best_val_loss": 2.2829180123865647,
+      "mean_best_val_bits_per_byte": 3.293554495226186,
+      "mean_test_loss": 2.299010194479078,
+      "mean_test_bits_per_byte": 3.3167706065281375,
+      "mean_test_perplexity": 9.964314838270552,
+      "mean_test_token_accuracy": 0.33980819555813263,
+      "mean_best_step": 100.0,
+      "mean_tokens_per_sec": 730.5549521610529,
+      "mean_runtime_sec": 280.33483229999547,
+      "mean_loss_drop": 3.281625163203987
+    },
+    {
+      "model": "polaris",
+      "runs": 1,
+      "mean_params": 155640.0,
+      "mean_initial_val_loss": 5.503354419705749,
+      "mean_best_val_loss": 2.4362911872010438,
+      "mean_best_val_bits_per_byte": 3.5148252139364313,
+      "mean_test_loss": 2.4708596067836557,
+      "mean_test_bits_per_byte": 3.564696901439634,
+      "mean_test_perplexity": 11.832613876355095,
+      "mean_test_token_accuracy": 0.30723806181382607,
+      "mean_best_step": 100.0,
+      "mean_tokens_per_sec": 465.7026202658002,
+      "mean_runtime_sec": 439.76561670000956,
+      "mean_loss_drop": 3.0670632325047054
+    }
+  ]
+}

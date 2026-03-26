@@ -1,0 +1,39 @@
+{
+  "spec": {
+    "name": "next_sentence_fit_v1",
+    "description": "Choose the true next sentence for a natural-text prefix.",
+    "context_dim": 8,
+    "max_seq_len": 192,
+    "vocab_size": 4096
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_sentence_fit_v1\\splits\\train.pt",
+      "sha256": "de3f24fddabea9c09edd65cf31a57ba0644fb1f452771e2e270ee46c6b221003",
+      "size": 428,
+      "group_count": 107,
+      "doc_count": 107,
+      "positive_count": 107,
+      "negative_count": 321
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_sentence_fit_v1\\splits\\val.pt",
+      "sha256": "2d3592a53aafda236da4d19354721377cca0046f00dcf384164d1de8283892f7",
+      "size": 160,
+      "group_count": 40,
+      "doc_count": 40,
+      "positive_count": 40,
+      "negative_count": 120
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\data\\next_sentence_fit_v1\\splits\\test.pt",
+      "sha256": "f283f1e215407bbaaf21efb087011029f4afddbeece5a8462dbe6be263c0a34b",
+      "size": 132,
+      "group_count": 33,
+      "doc_count": 33,
+      "positive_count": 33,
+      "negative_count": 99
+    }
+  }
+}

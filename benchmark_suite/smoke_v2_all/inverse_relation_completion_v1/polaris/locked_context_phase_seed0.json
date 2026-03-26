@@ -1,0 +1,32 @@
+{
+  "benchmark_name": "inverse_relation_completion_v1",
+  "seed": 0,
+  "params": 18426,
+  "best_epoch": 1,
+  "val_loss": 0.6852538585662842,
+  "val_accuracy": 0.609375,
+  "test_loss": 0.6854748129844666,
+  "test_accuracy": 0.5625,
+  "runtime_sec": 1.2835123999975622,
+  "manifest_sha256": "6664bdca1f1c1074365e4c3c94ea39968927db700208c618126aa60fef64fcc8",
+  "split_sha256": {
+    "train": "935d99a8dac66cec7ff17003bca81436f6815340f0d5b8efaba932457ab33717",
+    "val": "02ae876738423488583ae8722cd3d6c6f75306837a54e0b5679736963f785281",
+    "test": "3c85f1708b1ce14e0b6f3e1c80c7a64f22d47aca721cec86f57d77f99a6c1c9d"
+  },
+  "aux_metrics": {
+    "event_rate": 0.5680463910102844,
+    "active_fraction": 0.6013246178627014
+  },
+  "config": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": 1,
+    "max_eval_batches": 1,
+    "device": "cpu"
+  }
+}

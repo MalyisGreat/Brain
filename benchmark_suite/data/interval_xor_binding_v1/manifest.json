@@ -1,0 +1,60 @@
+{
+  "spec": {
+    "name": "interval_xor_binding_v1",
+    "family": "temporal_resonance",
+    "description": "Classify the XOR of a fast and slow interval class under timing jitter and distractors.",
+    "seq_len": 112,
+    "input_dim": 8,
+    "context_dim": 4,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128,
+    "slow_period": 36,
+    "phase_width": 0.42,
+    "preferred_interval": 3,
+    "alt_interval": 5,
+    "wrong_intervals": [
+      6,
+      9,
+      13
+    ],
+    "noise_std": 0.03,
+    "distractors_train": 2,
+    "distractors_test": 4,
+    "num_entities": 8,
+    "tags": [
+      "temporal",
+      "resonance",
+      "multi_timescale"
+    ]
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\interval_xor_binding_v1\\splits\\train.pt",
+      "sha256": "d7aa77b626db47e188928f4a725219166e34ef37b57dca4322218b7db8d3eb5a",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\interval_xor_binding_v1\\splits\\val.pt",
+      "sha256": "80c2e7691d7b2e97450173433507ee661f69faaf5550d5bfb955a1524ecb1d65",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\benchmark_suite\\data\\interval_xor_binding_v1\\splits\\test.pt",
+      "sha256": "6d26b0be0686e22f1b340688fe01f23de6c9592cdcaea471a3071825be7a53df",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "rule": "Train only on train split; use val for selection and test for held-out reporting.",
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180
+  }
+}

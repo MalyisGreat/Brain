@@ -1,0 +1,28 @@
+{
+  "model": "compute_combo_fastbase",
+  "params": 137014,
+  "runtime_sec": 64.53807539999252,
+  "mean_step_sec": 1.1411660199984908,
+  "train_tokens_per_sec": 1345.9917076763568,
+  "forward_tokens_per_sec": 3767.1495898160892,
+  "peak_memory_mb": 40.6884765625,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.602101591987287,
+      "token_accuracy": 7.629510948348211e-05
+    },
+    {
+      "step": 5,
+      "loss": 4.194715560887765,
+      "token_accuracy": 0.15898374914168
+    },
+    {
+      "step": 10,
+      "loss": 3.3092638051108763,
+      "token_accuracy": 0.18098725871671625
+    }
+  ],
+  "best_val_loss": 3.3092638051108763,
+  "final_token_accuracy": 0.18098725871671625
+}

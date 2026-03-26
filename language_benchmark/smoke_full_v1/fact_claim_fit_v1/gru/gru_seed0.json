@@ -1,0 +1,60 @@
+{
+  "task": "fact_claim_fit_v1",
+  "model": "gru",
+  "benchmark_name": "fact_claim_fit_v1",
+  "seed": 0,
+  "params": 36409,
+  "best_epoch": 1,
+  "val_loss": 0.6376381516456604,
+  "val_accuracy": 0.6666666666666666,
+  "test_loss": 0.6367890238761902,
+  "test_accuracy": 0.6666666666666666,
+  "runtime_sec": 0.1052406999951927,
+  "manifest_sha256": "2eeef1d83420246d7b4ea0b52e8ffb5d71ec51061694426445d973e295254b81",
+  "split_sha256": {
+    "train": "58ff3b8c397f01ff0484cabe517186f3aad86b9ac7c240edfaa2d54aac37a5ee",
+    "val": "eb778e6bc075186b3d7cc3f42cd9a31e243196d2b68533e3ef1fb03cff12a203",
+    "test": "1bbe2ebb64ccdb5933e14579aa8e341efbe81ee05dbe50ac78a678a0eb380296"
+  },
+  "aux_metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "positive_rate": 0.0
+  },
+  "config": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_balanced_accuracy",
+    "max_train_batches": 1,
+    "max_eval_batches": 1,
+    "device": "cpu"
+  },
+  "row": {
+    "task": "fact_claim_fit_v1",
+    "model": "gru",
+    "seed": 0,
+    "total_params": 36409,
+    "core_params": 11737,
+    "embedding_params": 24576,
+    "best_epoch": 1,
+    "val_loss": 0.6376381516456604,
+    "val_accuracy": 0.6666666666666666,
+    "test_loss": 0.6367890238761902,
+    "test_accuracy": 0.6666666666666666,
+    "test_balanced_accuracy": 0.5,
+    "test_precision": 0.0,
+    "test_recall": 0.0,
+    "test_f1": 0.0,
+    "test_positive_rate": 0.0,
+    "generalization_gap": 0.0,
+    "event_rate": null,
+    "active_fraction": null,
+    "runtime_sec": 0.1052406999951927,
+    "manifest_sha256": "2eeef1d83420246d7b4ea0b52e8ffb5d71ec51061694426445d973e295254b81"
+  }
+}

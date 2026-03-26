@@ -1,0 +1,62 @@
+{
+  "task": "dialogue_response_fit_v1",
+  "model": "rhm",
+  "benchmark_name": "dialogue_response_fit_v1",
+  "seed": 0,
+  "params": 61653,
+  "best_epoch": 7,
+  "val_loss": 0.577571451663971,
+  "val_accuracy": 0.6666666666666666,
+  "test_loss": 0.5628082752227783,
+  "test_accuracy": 0.66,
+  "runtime_sec": 31.7188055000006,
+  "manifest_sha256": "225d3a5774b279edf215b9428ed7a1f40112e23529ab3fe1e81099076b5df85a",
+  "split_sha256": {
+    "train": "8f1463e892abe257cb40b53deb9b792718bd41ecb5d9160a8fb8659a98d42a8c",
+    "val": "563b02ccbd4cc7adfe271deb23d43e7425421122563f7b1b4b7d2f41082895ac",
+    "test": "30528c13767f199b3dd1461249c56f0f23f42b8877184e96bc0cab64b30391db"
+  },
+  "aux_metrics": {
+    "precision": 0.23076923076923078,
+    "recall": 0.3,
+    "f1": 0.2608695652173913,
+    "balanced_accuracy": 0.525,
+    "positive_rate": 0.26,
+    "event_rate": 0.5626004934310913,
+    "active_fraction": 0.04414844512939453
+  },
+  "config": {
+    "epochs": 8,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_balanced_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  },
+  "row": {
+    "task": "dialogue_response_fit_v1",
+    "model": "rhm",
+    "seed": 0,
+    "total_params": 61653,
+    "core_params": 36981,
+    "embedding_params": 24576,
+    "best_epoch": 7,
+    "val_loss": 0.577571451663971,
+    "val_accuracy": 0.6666666666666666,
+    "test_loss": 0.5628082752227783,
+    "test_accuracy": 0.66,
+    "test_balanced_accuracy": 0.525,
+    "test_precision": 0.23076923076923078,
+    "test_recall": 0.3,
+    "test_f1": 0.2608695652173913,
+    "test_positive_rate": 0.26,
+    "generalization_gap": 0.006666666666666599,
+    "event_rate": 0.5626004934310913,
+    "active_fraction": 0.04414844512939453,
+    "runtime_sec": 31.7188055000006,
+    "manifest_sha256": "225d3a5774b279edf215b9428ed7a1f40112e23529ab3fe1e81099076b5df85a"
+  }
+}

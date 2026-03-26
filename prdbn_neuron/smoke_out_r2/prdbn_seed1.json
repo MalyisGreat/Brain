@@ -1,0 +1,10 @@
+{
+  "model": "prdbn",
+  "seed": 1,
+  "params": 198,
+  "best_epoch": 1,
+  "val_accuracy": 0.515625,
+  "test_accuracy": 0.5625,
+  "event_rate": 0.9757564663887024,
+  "active_fraction": 0.97607421875
+}

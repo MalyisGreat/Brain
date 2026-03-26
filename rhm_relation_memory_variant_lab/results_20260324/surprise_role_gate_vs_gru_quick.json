@@ -1,0 +1,48 @@
+{
+  "gru": {
+    "runtime_sec": 1.6029701999941608,
+    "params": 76993,
+    "curve": [
+      {
+        "step": 0,
+        "loss": 5.587127979638293,
+        "token_accuracy": 0.0007324330510414282
+      },
+      {
+        "step": 5,
+        "loss": 4.193728197245774,
+        "token_accuracy": 0.15465018692301824
+      },
+      {
+        "step": 10,
+        "loss": 3.2617732840507685,
+        "token_accuracy": 0.16383611810482948
+      }
+    ],
+    "best_val_loss": 3.2617732840507685,
+    "final_token_accuracy": 0.16383611810482948
+  },
+  "surprise_role_gate": {
+    "runtime_sec": 202.485815299995,
+    "params": 147196,
+    "curve": [
+      {
+        "step": 0,
+        "loss": 5.500453649557109,
+        "token_accuracy": 0.000503547722590982
+      },
+      {
+        "step": 5,
+        "loss": 3.839564909425309,
+        "token_accuracy": 0.10478370336461433
+      },
+      {
+        "step": 10,
+        "loss": 3.170328031270557,
+        "token_accuracy": 0.15912108033875028
+      }
+    ],
+    "best_val_loss": 3.170328031270557,
+    "final_token_accuracy": 0.15912108033875028
+  }
+}

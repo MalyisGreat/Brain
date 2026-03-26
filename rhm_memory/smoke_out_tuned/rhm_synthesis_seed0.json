@@ -1,0 +1,15 @@
+{
+  "dataset": "completion",
+  "variant": "synthesis",
+  "seed": 0,
+  "params": 50097,
+  "best_epoch": 2,
+  "val_loss": 0.7006872147321701,
+  "val_accuracy": 0.46875,
+  "test_loss": 0.6999052166938782,
+  "test_accuracy": 0.4765625,
+  "event_rate": 0.17509517446160316,
+  "active_fraction": 0.0,
+  "mask_sparsity": 0.4986995756626129,
+  "runtime_sec": 9.902857599998242
+}

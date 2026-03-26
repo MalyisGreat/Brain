@@ -1,0 +1,71 @@
+{
+  "suite_name": "handwritten_language_suite_v1",
+  "vocab_size": 512,
+  "context_dim": 16,
+  "max_seq_len": 160,
+  "tasks": [
+    {
+      "task": "dialogue_response_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\dialogue_response_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\dialogue_response_fit_v1\\manifest.json",
+      "manifest_sha256": "225d3a5774b279edf215b9428ed7a1f40112e23529ab3fe1e81099076b5df85a",
+      "description": "Choose the coherent next response in a dialogue.",
+      "genre": "dialogue"
+    },
+    {
+      "task": "fact_claim_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\fact_claim_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\fact_claim_fit_v1\\manifest.json",
+      "manifest_sha256": "2eeef1d83420246d7b4ea0b52e8ffb5d71ec51061694426445d973e295254b81",
+      "description": "Decide whether a claim is supported by the passage.",
+      "genre": "fact"
+    },
+    {
+      "task": "fact_qa_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\fact_qa_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\fact_qa_fit_v1\\manifest.json",
+      "manifest_sha256": "544fa2c40a69fa9f1dbf1ae0e713f89f069ccd6896b6ea2af6c90fcdb9755f1d",
+      "description": "Decide whether an answer fits a grounded factual question.",
+      "genre": "fact"
+    },
+    {
+      "task": "procedure_next_step_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\procedure_next_step_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\procedure_next_step_fit_v1\\manifest.json",
+      "manifest_sha256": "f3310069fe0ffe4b40ae6bd04c014a0cb66be2249c49f53c94526c6b2a2b1848",
+      "description": "Choose the correct next step in a procedure.",
+      "genre": "procedure"
+    },
+    {
+      "task": "story_continuation_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\story_continuation_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\story_continuation_fit_v1\\manifest.json",
+      "manifest_sha256": "5b98cafb06202cef8a946a695c1ea3479617757e4e2ff0494aac0608e7b559c5",
+      "description": "Choose the coherent continuation of a short story.",
+      "genre": "story"
+    },
+    {
+      "task": "reasoning_answer_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reasoning_answer_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reasoning_answer_fit_v1\\manifest.json",
+      "manifest_sha256": "a46935c962190d587aea170f526904ddbd204954922e20f634ccdc2366cb2fae",
+      "description": "Choose the correct answer to a language-based reasoning question.",
+      "genre": "reasoning"
+    },
+    {
+      "task": "reference_resolution_fit_v1",
+      "task_root": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reference_resolution_fit_v1",
+      "manifest_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\reference_resolution_fit_v1\\manifest.json",
+      "manifest_sha256": "e4cfa1d4e7fc8bbb8c0aa5a13763fcdf1fdc8ef7061f8eea577921e2e360de8b",
+      "description": "Resolve a textual reference from context.",
+      "genre": "reasoning"
+    }
+  ],
+  "required_shards": [
+    "dialogues.jsonl",
+    "facts.jsonl",
+    "procedures.jsonl",
+    "stories.jsonl",
+    "reasoning.jsonl"
+  ]
+}

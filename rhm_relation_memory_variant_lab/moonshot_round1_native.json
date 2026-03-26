@@ -1,0 +1,140 @@
+{
+  "compute_celllite_condskip": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.690628707408905,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7007437547047933,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7032852371533712,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.7007437547047933,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.7184889515240988,
+          "accuracy": 0.46875
+        },
+        {
+          "epoch": 1,
+          "loss": 0.717876672744751,
+          "accuracy": 0.3958333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7349834442138672,
+          "accuracy": 0.4479166666666667
+        }
+      ],
+      "best_val_loss": 0.717876672744751,
+      "final_accuracy": 0.4479166666666667
+    }
+  },
+  "moonshot_celllite_delta": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6908666888872782,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7055729627609253,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.700829823811849,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.700829823811849,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.7186376055081686,
+          "accuracy": 0.46875
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7179919083913168,
+          "accuracy": 0.3958333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7351272503534952,
+          "accuracy": 0.4479166666666667
+        }
+      ],
+      "best_val_loss": 0.7179919083913168,
+      "final_accuracy": 0.4479166666666667
+    }
+  },
+  "moonshot_celllite_refine": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6905868848164877,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7000678380330404,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7036128044128418,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.7000678380330404,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.7185065547625223,
+          "accuracy": 0.46875
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7179681857426962,
+          "accuracy": 0.3958333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7349684635798136,
+          "accuracy": 0.4479166666666667
+        }
+      ],
+      "best_val_loss": 0.7179681857426962,
+      "final_accuracy": 0.4479166666666667
+    }
+  }
+}

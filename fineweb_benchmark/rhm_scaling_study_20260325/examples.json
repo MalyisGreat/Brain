@@ -1,0 +1,130 @@
+[
+  {
+    "corpus": "fineweb_edu",
+    "model": "gru",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they are",
+    "generated": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they are s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s s"
+  },
+  {
+    "corpus": "fineweb_edu",
+    "model": "transformer",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they are",
+    "generated": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they aren oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo"
+  },
+  {
+    "corpus": "fineweb_edu",
+    "model": "rhm_base",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they are",
+    "generated": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they are                                                                                "
+  },
+  {
+    "corpus": "fineweb_edu",
+    "model": "rhm_best",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they are",
+    "generated": "The Independent Jane\nFor all the love, romance and scandal in Jane Austen\u2019s books, what they are                                                                                "
+  },
+  {
+    "corpus": "tinystories",
+    "model": "gru",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play ",
+    "generated": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play  a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a"
+  },
+  {
+    "corpus": "tinystories",
+    "model": "transformer",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play ",
+    "generated": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play                                                                                 "
+  },
+  {
+    "corpus": "tinystories",
+    "model": "rhm_base",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play ",
+    "generated": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play                                                                                 "
+  },
+  {
+    "corpus": "tinystories",
+    "model": "rhm_best",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play ",
+    "generated": "One day, a little girl named Lily found a needle in her room. She knew it was difficult to play                                                                                 "
+  },
+  {
+    "corpus": "wikitext",
+    "model": "gru",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat",
+    "generated": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat                                                                                "
+  },
+  {
+    "corpus": "wikitext",
+    "model": "transformer",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat",
+    "generated": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat                                                                                "
+  },
+  {
+    "corpus": "wikitext",
+    "model": "rhm_base",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat",
+    "generated": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat                                                                                "
+  },
+  {
+    "corpus": "wikitext",
+    "model": "rhm_best",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat",
+    "generated": "Senj\u014d no Valkyria 3 : Unrecorded Chronicles ( Japanese : \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a23 , lit . Valkyria of the Bat                                                                                "
+  },
+  {
+    "corpus": "ultrachat",
+    "model": "gru",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3",
+    "generated": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3s s  s s  s s  s s  s s  s s  s s  s s  s s  s s  s s  s s  s s  s s  s s  s s  "
+  },
+  {
+    "corpus": "ultrachat",
+    "model": "transformer",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3",
+    "generated": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3n t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t t "
+  },
+  {
+    "corpus": "ultrachat",
+    "model": "rhm_base",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3",
+    "generated": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3                                                                                "
+  },
+  {
+    "corpus": "ultrachat",
+    "model": "rhm_best",
+    "width_scale": 1.0,
+    "train_bytes": 600000,
+    "prompt": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3",
+    "generated": "user: These instructions apply to section-based themes (Responsive 6.0+, Retina 4.0+, Parallax 3                                                                                "
+  }
+]

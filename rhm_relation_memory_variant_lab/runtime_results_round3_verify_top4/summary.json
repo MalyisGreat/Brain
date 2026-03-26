@@ -1,0 +1,109 @@
+{
+  "models": [
+    {
+      "model": "research_sparse_admission",
+      "params": 124630,
+      "runtime_sec": 69.21974059997592,
+      "mean_step_sec": 1.3768004833351977,
+      "tokens_per_sec": 1115.6300557646182,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.538381027602363,
+          "token_accuracy": 0.0003509575036240177
+        },
+        {
+          "step": 3,
+          "loss": 4.5642359849271035,
+          "token_accuracy": 0.15895323109788662
+        },
+        {
+          "step": 6,
+          "loss": 3.5728720907380254,
+          "token_accuracy": 0.16137941557946137
+        }
+      ],
+      "best_val_loss": 3.5728720907380254,
+      "final_token_accuracy": 0.16137941557946137
+    },
+    {
+      "model": "research_deep_synthesis",
+      "params": 124630,
+      "runtime_sec": 77.09440079997876,
+      "mean_step_sec": 1.4623134833333704,
+      "tokens_per_sec": 1050.3903694429869,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.539691015991365,
+          "token_accuracy": 0.0002746623941405356
+        },
+        {
+          "step": 3,
+          "loss": 4.573124672232026,
+          "token_accuracy": 0.15786984054322117
+        },
+        {
+          "step": 6,
+          "loss": 3.5811617573602543,
+          "token_accuracy": 0.16012817578393224
+        }
+      ],
+      "best_val_loss": 3.5811617573602543,
+      "final_token_accuracy": 0.16012817578393224
+    },
+    {
+      "model": "research_conditional_relation",
+      "params": 124727,
+      "runtime_sec": 70.06880269999965,
+      "mean_step_sec": 1.3605966666703655,
+      "tokens_per_sec": 1128.9164802666166,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.549479501911529,
+          "token_accuracy": 0.008453498130769817
+        },
+        {
+          "step": 3,
+          "loss": 4.449346065302958,
+          "token_accuracy": 0.15878538185702296
+        },
+        {
+          "step": 6,
+          "loss": 3.62101600361678,
+          "token_accuracy": 0.15878538185702296
+        }
+      ],
+      "best_val_loss": 3.62101600361678,
+      "final_token_accuracy": 0.15878538185702296
+    },
+    {
+      "model": "research_adaptive_retention",
+      "params": 124824,
+      "runtime_sec": 70.30305190000217,
+      "mean_step_sec": 1.3769230833325612,
+      "tokens_per_sec": 1115.5307210642627,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.589830356431133,
+          "token_accuracy": 0.0013885709925993744
+        },
+        {
+          "step": 3,
+          "loss": 4.6820378504565605,
+          "token_accuracy": 0.16055542839703976
+        },
+        {
+          "step": 6,
+          "loss": 3.683036654861548,
+          "token_accuracy": 0.16028076600289923
+        }
+      ],
+      "best_val_loss": 3.683036654861548,
+      "final_token_accuracy": 0.16028076600289923
+    }
+  ],
+  "elapsed_sec": 294.3526200999913
+}

@@ -1,0 +1,28 @@
+{
+  "model": "research_sparse_assoclite_assocfallback",
+  "params": 136917,
+  "runtime_sec": 68.85360420000507,
+  "mean_step_sec": 1.3691625000016454,
+  "train_tokens_per_sec": 1121.8536879283167,
+  "forward_tokens_per_sec": 3275.1709387087108,
+  "peak_memory_mb": 41.64111328125,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.542480595266282,
+      "token_accuracy": 0.00627145799954223
+    },
+    {
+      "step": 3,
+      "loss": 4.522471305592214,
+      "token_accuracy": 0.14862287327382315
+    },
+    {
+      "step": 6,
+      "loss": 3.603626065386272,
+      "token_accuracy": 0.11604486152437629
+    }
+  ],
+  "best_val_loss": 3.603626065386272,
+  "final_token_accuracy": 0.11604486152437629
+}

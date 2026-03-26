@@ -1,0 +1,34 @@
+{
+  "task": "local_motif_control_v1",
+  "model": "mosaic_pacer",
+  "benchmark_name": "local_motif_control_v1",
+  "seed": 0,
+  "params": 41431,
+  "best_epoch": 1,
+  "val_loss": 0.7044326066970825,
+  "val_accuracy": 0.453125,
+  "test_loss": 0.6985694169998169,
+  "test_accuracy": 0.4375,
+  "runtime_sec": 2.416191100004653,
+  "manifest_sha256": "053dc7c02ede6480a517c5476e67228bd9ffcc7bee424eaebc1a55d18888ee57",
+  "split_sha256": {
+    "train": "033c2d3c09d1d498a6590ce6081780603d9331ccedeeca6764ab90c90902d471",
+    "val": "723cb4cd1a6e43aba5439dafd511c2b086eab0996f915183ea5027018f677dfb",
+    "test": "6524378e085e96a9ed5e546dbbf6115c7512bed87e6dcd604390b68be98897c6"
+  },
+  "aux_metrics": {
+    "event_rate": 0.120252825319767,
+    "active_fraction": 0.007437246851623058
+  },
+  "config": {
+    "epochs": 1,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": 1,
+    "max_eval_batches": 1,
+    "device": "cpu"
+  }
+}

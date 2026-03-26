@@ -1,0 +1,140 @@
+{
+  "research_sparse_assoclite": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6940117478370667,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 1,
+          "loss": 0.7045556306838989,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.700569748878479,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.700569748878479,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6965705752372742,
+          "accuracy": 0.4895833333333333
+        },
+        {
+          "epoch": 1,
+          "loss": 0.6935463945070902,
+          "accuracy": 0.4895833333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7136614123980204,
+          "accuracy": 0.5104166666666666
+        }
+      ],
+      "best_val_loss": 0.6935463945070902,
+      "final_accuracy": 0.5104166666666666
+    }
+  },
+  "research_sparse_assoclite_chunkresid": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.69664599498113,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 1,
+          "loss": 0.703617254892985,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7019013365109762,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.7019013365109762,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6954174041748047,
+          "accuracy": 0.5
+        },
+        {
+          "epoch": 1,
+          "loss": 0.694402813911438,
+          "accuracy": 0.4791666666666667
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7156936724980673,
+          "accuracy": 0.5104166666666666
+        }
+      ],
+      "best_val_loss": 0.694402813911438,
+      "final_accuracy": 0.5104166666666666
+    }
+  },
+  "research_sparse_assoclite_condskip": {
+    "async_bind": {
+      "task": "async_bind",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6970959703127543,
+          "accuracy": 0.5416666666666666
+        },
+        {
+          "epoch": 1,
+          "loss": 0.704653282960256,
+          "accuracy": 0.4583333333333333
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7010218103726705,
+          "accuracy": 0.4583333333333333
+        }
+      ],
+      "best_val_loss": 0.7010218103726705,
+      "final_accuracy": 0.4583333333333333
+    },
+    "role_completion": {
+      "task": "role_completion",
+      "curve": [
+        {
+          "epoch": 0,
+          "loss": 0.6952882210413615,
+          "accuracy": 0.53125
+        },
+        {
+          "epoch": 1,
+          "loss": 0.6938527425130209,
+          "accuracy": 0.5104166666666666
+        },
+        {
+          "epoch": 2,
+          "loss": 0.7162225246429443,
+          "accuracy": 0.5104166666666666
+        }
+      ],
+      "best_val_loss": 0.6938527425130209,
+      "final_accuracy": 0.5104166666666666
+    }
+  }
+}

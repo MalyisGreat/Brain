@@ -1,0 +1,83 @@
+{
+  "models": [
+    {
+      "model": "research_deep_synthesis",
+      "params": 124630,
+      "runtime_sec": 86.52555819999543,
+      "mean_step_sec": 1.667778649997975,
+      "tokens_per_sec": 920.9855276669149,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.539691015991365,
+          "token_accuracy": 0.0002746623941405356
+        },
+        {
+          "step": 3,
+          "loss": 4.573124672232026,
+          "token_accuracy": 0.15786984054322117
+        },
+        {
+          "step": 6,
+          "loss": 3.5811617573602543,
+          "token_accuracy": 0.16012817578393224
+        }
+      ],
+      "best_val_loss": 3.5811617573602543,
+      "final_token_accuracy": 0.16012817578393224
+    },
+    {
+      "model": "research_conditional_relation",
+      "params": 124727,
+      "runtime_sec": 72.43171480001183,
+      "mean_step_sec": 1.3412384333350929,
+      "tokens_per_sec": 1145.2102488448809,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.549479501911529,
+          "token_accuracy": 0.008453498130769817
+        },
+        {
+          "step": 3,
+          "loss": 4.449346065302958,
+          "token_accuracy": 0.15878538185702296
+        },
+        {
+          "step": 6,
+          "loss": 3.62101600361678,
+          "token_accuracy": 0.15878538185702296
+        }
+      ],
+      "best_val_loss": 3.62101600361678,
+      "final_token_accuracy": 0.15878538185702296
+    },
+    {
+      "model": "research_hierarchical_query",
+      "params": 124824,
+      "runtime_sec": 73.96001640000031,
+      "mean_step_sec": 1.3707873666717205,
+      "tokens_per_sec": 1120.5238954962188,
+      "curve": [
+        {
+          "step": 0,
+          "loss": 5.589016543048065,
+          "token_accuracy": 0.0014496070801861601
+        },
+        {
+          "step": 3,
+          "loss": 4.6813286419181095,
+          "token_accuracy": 0.16052491035324637
+        },
+        {
+          "step": 6,
+          "loss": 3.6786418020493326,
+          "token_accuracy": 0.16018921187151905
+        }
+      ],
+      "best_val_loss": 3.6786418020493326,
+      "final_token_accuracy": 0.16018921187151905
+    }
+  ],
+  "elapsed_sec": 238.93120630001067
+}

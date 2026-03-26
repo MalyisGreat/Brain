@@ -1,0 +1,34 @@
+{
+  "task": "local_motif_control_v1",
+  "model": "hybrid_rdn",
+  "benchmark_name": "local_motif_control_v1",
+  "seed": 2,
+  "params": 7033,
+  "best_epoch": 1,
+  "val_loss": 0.8431631028652191,
+  "val_accuracy": 0.5,
+  "test_loss": 0.8439166843891144,
+  "test_accuracy": 0.53125,
+  "runtime_sec": 24.321984399997746,
+  "manifest_sha256": "f4456d396764f76093a235f1868c9d24e6542e31329469239b50592e818883ae",
+  "split_sha256": {
+    "train": "03c44b41c0f4bebf400127f53c2f6235f5f2f6d785846343845e0e8711acf0b6",
+    "val": "42ddf481ef9b213b56b22fef1c7b91d8c94ea5f0865431900588b6ae9f75cbcc",
+    "test": "42a2462a1dfafb34c3975491cfab443034d3f5175cccfcee5cb371e713c2a86f"
+  },
+  "aux_metrics": {
+    "event_rate": 0.34756962954998016,
+    "active_fraction": 0.24133047461509705
+  },
+  "config": {
+    "epochs": 3,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  }
+}

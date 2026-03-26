@@ -1,0 +1,60 @@
+{
+  "task": "reasoning_answer_fit_v1",
+  "model": "gru",
+  "benchmark_name": "reasoning_answer_fit_v1",
+  "seed": 0,
+  "params": 36409,
+  "best_epoch": 1,
+  "val_loss": 0.6340933442115784,
+  "val_accuracy": 0.75,
+  "test_loss": 0.6338154077529907,
+  "test_accuracy": 0.75,
+  "runtime_sec": 1.4107631000006222,
+  "manifest_sha256": "a46935c962190d587aea170f526904ddbd204954922e20f634ccdc2366cb2fae",
+  "split_sha256": {
+    "train": "ea7b242cf3e2904ff0ad57a6c637352f6fa6d10670312cff5e2e0a582481068e",
+    "val": "0361b5ab6131a8f1887088ece38389fe0fb53bda50db406d3990fed6fb2e0dfd",
+    "test": "c9d6893adc5b85937a3e37272f4c7730c612fad70d6665f75c99f42ae7475e2c"
+  },
+  "aux_metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "balanced_accuracy": 0.5,
+    "positive_rate": 0.0
+  },
+  "config": {
+    "epochs": 8,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_balanced_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  },
+  "row": {
+    "task": "reasoning_answer_fit_v1",
+    "model": "gru",
+    "seed": 0,
+    "total_params": 36409,
+    "core_params": 11737,
+    "embedding_params": 24576,
+    "best_epoch": 1,
+    "val_loss": 0.6340933442115784,
+    "val_accuracy": 0.75,
+    "test_loss": 0.6338154077529907,
+    "test_accuracy": 0.75,
+    "test_balanced_accuracy": 0.5,
+    "test_precision": 0.0,
+    "test_recall": 0.0,
+    "test_f1": 0.0,
+    "test_positive_rate": 0.0,
+    "generalization_gap": 0.0,
+    "event_rate": null,
+    "active_fraction": null,
+    "runtime_sec": 1.4107631000006222,
+    "manifest_sha256": "a46935c962190d587aea170f526904ddbd204954922e20f634ccdc2366cb2fae"
+  }
+}

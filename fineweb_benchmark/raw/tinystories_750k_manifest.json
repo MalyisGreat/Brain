@@ -1,0 +1,9 @@
+{
+  "source": "roneneldan/TinyStories",
+  "target_words": 750000,
+  "collected_words": 750066,
+  "documents": 4530,
+  "min_doc_words": 80,
+  "output_name": "tinystories_750k.jsonl",
+  "output_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\raw\\tinystories_750k.jsonl"
+}

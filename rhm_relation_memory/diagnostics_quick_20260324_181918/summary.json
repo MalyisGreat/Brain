@@ -1,0 +1,98 @@
+{
+  "domain_fit": [
+    {
+      "corpus": "fineweb_edu",
+      "best_val_loss": 3.544704979348439,
+      "final_val_loss": 3.544704979348439,
+      "final_token_accuracy": 0.18324559395742732,
+      "params": 107898,
+      "runtime_sec": 83.83464319999621
+    },
+    {
+      "corpus": "tinystories",
+      "best_val_loss": 3.473005788826675,
+      "final_val_loss": 3.473005788826675,
+      "final_token_accuracy": 0.21852445258258946,
+      "params": 107898,
+      "runtime_sec": 131.1087356999924
+    }
+  ],
+  "fineweb_ablation": [
+    {
+      "config": "full",
+      "params": 107898,
+      "best_val_loss": 3.141439574434381,
+      "final_val_loss": 3.141439574434381,
+      "final_token_accuracy": 0.1766079194323644,
+      "runtime_sec": 152.4921217999945
+    },
+    {
+      "config": "no_memory_read",
+      "params": 107898,
+      "best_val_loss": 3.1934687010017897,
+      "final_val_loss": 3.1934687010017897,
+      "final_token_accuracy": 0.18341344319829098,
+      "runtime_sec": 97.82199569999648
+    },
+    {
+      "config": "few_cells",
+      "params": 107122,
+      "best_val_loss": 3.1512807013759843,
+      "final_val_loss": 3.1512807013759843,
+      "final_token_accuracy": 0.18756389715419242,
+      "runtime_sec": 92.62789999999222
+    },
+    {
+      "config": "few_bands",
+      "params": 107592,
+      "best_val_loss": 3.0881202251476236,
+      "final_val_loss": 3.0881202251476236,
+      "final_token_accuracy": 0.22104219119554436,
+      "runtime_sec": 93.9270211999974
+    }
+  ],
+  "native_ablation": [
+    {
+      "task": "async_bind",
+      "config": "full",
+      "params": 51597,
+      "final_val_loss": 0.7256355285644531,
+      "final_val_accuracy": 0.4270833333333333
+    },
+    {
+      "task": "async_bind",
+      "config": "no_memory_read",
+      "params": 51597,
+      "final_val_loss": 0.7258395552635193,
+      "final_val_accuracy": 0.4270833333333333
+    },
+    {
+      "task": "async_bind",
+      "config": "few_cells",
+      "params": 50821,
+      "final_val_loss": 0.6982652942339579,
+      "final_val_accuracy": 0.4270833333333333
+    },
+    {
+      "task": "role_completion",
+      "config": "full",
+      "params": 52857,
+      "final_val_loss": 0.6853998502095541,
+      "final_val_accuracy": 0.5729166666666666
+    },
+    {
+      "task": "role_completion",
+      "config": "no_memory_read",
+      "params": 52857,
+      "final_val_loss": 0.6955475807189941,
+      "final_val_accuracy": 0.5729166666666666
+    },
+    {
+      "task": "role_completion",
+      "config": "few_cells",
+      "params": 52081,
+      "final_val_loss": 0.6877019008000692,
+      "final_val_accuracy": 0.5625
+    }
+  ]
+}

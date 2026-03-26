@@ -1,0 +1,286 @@
+{
+  "models": [
+    {
+      "model": "research_adaptive_retention",
+      "async_bind": {
+        "task": "async_bind",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.7044980327288309,
+            "accuracy": 0.4583333333333333
+          },
+          {
+            "epoch": 1,
+            "loss": 0.6903801957766215,
+            "accuracy": 0.5416666666666666
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7106888294219971,
+            "accuracy": 0.4583333333333333
+          }
+        ],
+        "best_val_loss": 0.6903801957766215,
+        "final_accuracy": 0.4583333333333333
+      },
+      "role_completion": {
+        "task": "role_completion",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.6915580034255981,
+            "accuracy": 0.5520833333333334
+          },
+          {
+            "epoch": 1,
+            "loss": 0.7069943348566691,
+            "accuracy": 0.5104166666666666
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7124792734781901,
+            "accuracy": 0.46875
+          }
+        ],
+        "best_val_loss": 0.7069943348566691,
+        "final_accuracy": 0.46875
+      }
+    },
+    {
+      "model": "research_sparse_admission",
+      "async_bind": {
+        "task": "async_bind",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.6939207712809244,
+            "accuracy": 0.5416666666666666
+          },
+          {
+            "epoch": 1,
+            "loss": 0.7047383983929952,
+            "accuracy": 0.4583333333333333
+          },
+          {
+            "epoch": 2,
+            "loss": 0.6999390125274658,
+            "accuracy": 0.4583333333333333
+          }
+        ],
+        "best_val_loss": 0.6999390125274658,
+        "final_accuracy": 0.4583333333333333
+      },
+      "role_completion": {
+        "task": "role_completion",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.6965024272600809,
+            "accuracy": 0.4895833333333333
+          },
+          {
+            "epoch": 1,
+            "loss": 0.6935320695241293,
+            "accuracy": 0.4895833333333333
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7137422959009806,
+            "accuracy": 0.5104166666666666
+          }
+        ],
+        "best_val_loss": 0.6935320695241293,
+        "final_accuracy": 0.5104166666666666
+      }
+    },
+    {
+      "model": "research_hierarchical_query",
+      "async_bind": {
+        "task": "async_bind",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.7050486207008362,
+            "accuracy": 0.4583333333333333
+          },
+          {
+            "epoch": 1,
+            "loss": 0.6904383699099222,
+            "accuracy": 0.5416666666666666
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7093281149864197,
+            "accuracy": 0.4583333333333333
+          }
+        ],
+        "best_val_loss": 0.6904383699099222,
+        "final_accuracy": 0.4583333333333333
+      },
+      "role_completion": {
+        "task": "role_completion",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.6912849942843119,
+            "accuracy": 0.5729166666666666
+          },
+          {
+            "epoch": 1,
+            "loss": 0.706479032834371,
+            "accuracy": 0.5104166666666666
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7146106561024984,
+            "accuracy": 0.46875
+          }
+        ],
+        "best_val_loss": 0.706479032834371,
+        "final_accuracy": 0.46875
+      }
+    },
+    {
+      "model": "research_conditional_relation",
+      "async_bind": {
+        "task": "async_bind",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.7007676362991333,
+            "accuracy": 0.4583333333333333
+          },
+          {
+            "epoch": 1,
+            "loss": 0.6899009545644125,
+            "accuracy": 0.5416666666666666
+          },
+          {
+            "epoch": 2,
+            "loss": 0.6949271957079569,
+            "accuracy": 0.4583333333333333
+          }
+        ],
+        "best_val_loss": 0.6899009545644125,
+        "final_accuracy": 0.4583333333333333
+      },
+      "role_completion": {
+        "task": "role_completion",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.7164452075958252,
+            "accuracy": 0.3958333333333333
+          },
+          {
+            "epoch": 1,
+            "loss": 0.7127824028333029,
+            "accuracy": 0.4270833333333333
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7521901925404867,
+            "accuracy": 0.4375
+          }
+        ],
+        "best_val_loss": 0.7127824028333029,
+        "final_accuracy": 0.4375
+      }
+    },
+    {
+      "model": "research_deep_synthesis",
+      "async_bind": {
+        "task": "async_bind",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.6940356492996216,
+            "accuracy": 0.5416666666666666
+          },
+          {
+            "epoch": 1,
+            "loss": 0.703138550122579,
+            "accuracy": 0.4583333333333333
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7022171417872111,
+            "accuracy": 0.4583333333333333
+          }
+        ],
+        "best_val_loss": 0.7022171417872111,
+        "final_accuracy": 0.4583333333333333
+      },
+      "role_completion": {
+        "task": "role_completion",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.6957786877950033,
+            "accuracy": 0.5104166666666666
+          },
+          {
+            "epoch": 1,
+            "loss": 0.6936440865198771,
+            "accuracy": 0.46875
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7152909835179647,
+            "accuracy": 0.5104166666666666
+          }
+        ],
+        "best_val_loss": 0.6936440865198771,
+        "final_accuracy": 0.5104166666666666
+      }
+    },
+    {
+      "model": "research_transport_delta",
+      "async_bind": {
+        "task": "async_bind",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.704756498336792,
+            "accuracy": 0.4583333333333333
+          },
+          {
+            "epoch": 1,
+            "loss": 0.690729022026062,
+            "accuracy": 0.5416666666666666
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7094132304191589,
+            "accuracy": 0.4583333333333333
+          }
+        ],
+        "best_val_loss": 0.690729022026062,
+        "final_accuracy": 0.4583333333333333
+      },
+      "role_completion": {
+        "task": "role_completion",
+        "curve": [
+          {
+            "epoch": 0,
+            "loss": 0.6914926171302795,
+            "accuracy": 0.5520833333333334
+          },
+          {
+            "epoch": 1,
+            "loss": 0.7058840394020081,
+            "accuracy": 0.5104166666666666
+          },
+          {
+            "epoch": 2,
+            "loss": 0.7118385235468546,
+            "accuracy": 0.46875
+          }
+        ],
+        "best_val_loss": 0.7058840394020081,
+        "final_accuracy": 0.46875
+      }
+    }
+  ]
+}

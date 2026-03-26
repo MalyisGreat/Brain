@@ -1,0 +1,3 @@
+Chunk residual summary
+
+Can a stronger chunk summary let the model update memory less often and still keep loss stable?

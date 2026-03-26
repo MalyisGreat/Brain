@@ -1,0 +1,86 @@
+{
+  "suite_name": "finewebedu_byte_causal_lm_v1",
+  "manifest": {
+    "spec": {
+      "name": "finewebedu_byte_causal_lm_v1",
+      "seq_len": 64,
+      "train_stride": 128,
+      "eval_stride": 64,
+      "context_dim": 4,
+      "max_train_bytes": null,
+      "max_eval_bytes": 32768
+    },
+    "vocab_size": 257,
+    "pad_id": 0,
+    "byte_offset": 1,
+    "raw_sample_path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\raw\\finewebedu_sample_500k.jsonl",
+    "raw_sample_sha256": "fbad6dec4c5b918723f483ab7e709904a12f53c09d8d45646b509c73150bfdb1",
+    "splits": {
+      "train": {
+        "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\causal_lm_data\\train.pt",
+        "sha256": "09fd7aa0cb4b06aba811af5d41f1f20bdb5f54f8913c376da73a1eb455bbc13d",
+        "windows": 14328,
+        "tokens": 916932,
+        "bytes": 1833861
+      },
+      "val": {
+        "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\causal_lm_data\\val.pt",
+        "sha256": "0bf4c493654cd72dd7e9a763971eb8d8a2ec71b5c8ad8a2370f613ccc6adae52",
+        "windows": 512,
+        "tokens": 32767,
+        "bytes": 32768
+      },
+      "test": {
+        "path": "E:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\fineweb_benchmark\\causal_lm_data\\test.pt",
+        "sha256": "bc1dd7102aa2d9571d66cc434c24c4379cf00c808f128fc2f9a0064a88163eff",
+        "windows": 512,
+        "tokens": 32767,
+        "bytes": 32768
+      }
+    }
+  },
+  "models": [
+    "cgwp"
+  ],
+  "seeds": [
+    0
+  ],
+  "rows": [
+    {
+      "model": "cgwp",
+      "seed": 0,
+      "params": 34371,
+      "initial_val_loss": 5.594756126403809,
+      "best_val_loss": 5.439366817474365,
+      "best_val_bits_per_byte": 7.847347533146251,
+      "test_loss": 5.439279079437256,
+      "test_bits_per_byte": 7.847220953915215,
+      "test_perplexity": 230.27611282112372,
+      "test_token_accuracy": 0.005859375,
+      "best_step": 2,
+      "total_train_tokens": 2048,
+      "tokens_per_sec": 7771.113390314028,
+      "runtime_sec": 0.2635401000006823,
+      "event_rate": 0.012541456148028374,
+      "active_fraction": 0.03125
+    }
+  ],
+  "aggregates": [
+    {
+      "model": "cgwp",
+      "runs": 1,
+      "mean_params": 34371.0,
+      "mean_initial_val_loss": 5.594756126403809,
+      "mean_best_val_loss": 5.439366817474365,
+      "mean_best_val_bits_per_byte": 7.847347533146251,
+      "mean_test_loss": 5.439279079437256,
+      "mean_test_bits_per_byte": 7.847220953915215,
+      "mean_test_perplexity": 230.27611282112372,
+      "mean_test_token_accuracy": 0.005859375,
+      "mean_best_step": 2.0,
+      "mean_tokens_per_sec": 7771.113390314028,
+      "mean_runtime_sec": 0.2635401000006823,
+      "mean_loss_drop": 0.15538930892944336
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "tasks": {
+    "phase_context": {
+      "mean_test_accuracy": 0.4166666666666667,
+      "runs": 1
+    },
+    "async_multimodal": {
+      "mean_test_accuracy": 0.6458333333333334,
+      "runs": 1
+    },
+    "role_completion": {
+      "mean_test_accuracy": 0.7291666666666666,
+      "runs": 1
+    }
+  },
+  "mean_test_accuracy": 0.5972222222222222
+}

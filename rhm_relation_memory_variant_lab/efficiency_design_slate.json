@@ -1,0 +1,192 @@
+{
+  "objective": "orders_of_magnitude_efficiency_search",
+  "date": "2026-03-25",
+  "notes": [
+    "These are proposed design families for efficiency-first RHM research.",
+    "They are not all implemented yet.",
+    "The goal is to maximize sample efficiency and compute-efficiency proxy without silently dropping structured-memory behavior."
+  ],
+  "designs": [
+    {
+      "id": "E01",
+      "name": "retention_transport_rhm",
+      "family": "conservative",
+      "status": "proposed",
+      "hypothesis": "Replace the current token transport with a retention-style linear recurrent path while keeping the RHM side memory sparse.",
+      "expected_gain": "runtime, long-context efficiency",
+      "risk": "memory side path may become irrelevant"
+    },
+    {
+      "id": "E02",
+      "name": "selective_ssm_rhm",
+      "family": "structural",
+      "status": "proposed",
+      "hypothesis": "Use a selective state-space transport path and let relation memory only handle rare structured events.",
+      "expected_gain": "tokens per second, parameter efficiency",
+      "risk": "implementation complexity, transport-memory coupling"
+    },
+    {
+      "id": "E03",
+      "name": "skip_compute_rhm",
+      "family": "conservative",
+      "status": "proposed",
+      "hypothesis": "Route most tokens through a cheap path and run expensive memory logic only for high-surprise chunks.",
+      "expected_gain": "per-watt proxy, runtime",
+      "risk": "skip controller may underfire or overfire"
+    },
+    {
+      "id": "E04",
+      "name": "multiscale_chunk_halting",
+      "family": "local-mutation",
+      "status": "proposed",
+      "hypothesis": "Add chunk-level adaptive halting over skipped memory updates and chunk summaries.",
+      "expected_gain": "runtime, data efficiency",
+      "risk": "weak chunk scores"
+    },
+    {
+      "id": "E05",
+      "name": "compressive_recent_detail",
+      "family": "conservative",
+      "status": "proposed",
+      "hypothesis": "Keep full-detail recent cache, compress older traces aggressively, and use role-aware lookup only on demand.",
+      "expected_gain": "runtime, memory footprint",
+      "risk": "compression may erase useful structure"
+    },
+    {
+      "id": "E06",
+      "name": "utility_budgeted_memory",
+      "family": "local-mutation",
+      "status": "proposed",
+      "hypothesis": "Track estimated future utility and spend write budget only on high-utility chunks.",
+      "expected_gain": "sample efficiency, memory efficiency",
+      "risk": "utility estimate may collapse to recency"
+    },
+    {
+      "id": "E07",
+      "name": "factorized_cache_plus_role_branch",
+      "family": "structural",
+      "status": "proposed",
+      "hypothesis": "Factorize the generic cache path while adding a separate explicit role-memory branch to preserve structured behavior.",
+      "expected_gain": "runtime plus role retention",
+      "risk": "two-path integration complexity"
+    },
+    {
+      "id": "E08",
+      "name": "low_rank_associative_trace",
+      "family": "local-mutation",
+      "status": "proposed",
+      "hypothesis": "Attach a very small low-rank associative fast-weight trace to the cheap transport path.",
+      "expected_gain": "early sample efficiency",
+      "risk": "trace underused or bypassed"
+    },
+    {
+      "id": "E09",
+      "name": "delta_rewrite_memory",
+      "family": "structural",
+      "status": "proposed",
+      "hypothesis": "Store deltas and repair edits instead of overwriting memory cells.",
+      "expected_gain": "memory usefulness, continual adaptation",
+      "risk": "more control logic than benefit"
+    },
+    {
+      "id": "E10",
+      "name": "conflict_cleanup_trace",
+      "family": "contrarian",
+      "status": "proposed",
+      "hypothesis": "Maintain an anti-trace that suppresses stale or contradictory memory content.",
+      "expected_gain": "robustness, cleaner memory contents",
+      "risk": "extra path may only add noise"
+    },
+    {
+      "id": "E11",
+      "name": "recent_retrieval_shortlist",
+      "family": "conservative",
+      "status": "proposed",
+      "hypothesis": "Use a tiny recent shortlist before expensive full memory scoring.",
+      "expected_gain": "runtime",
+      "risk": "misses long-range events"
+    },
+    {
+      "id": "E12",
+      "name": "role_trace_query_memory",
+      "family": "moonshot",
+      "status": "proposed",
+      "hypothesis": "Let persistent role traces alter the query itself, not just the post-read state.",
+      "expected_gain": "structured role behavior",
+      "risk": "high complexity, weak robustness"
+    },
+    {
+      "id": "E13",
+      "name": "semantic_skip_rehearsal",
+      "family": "conservative",
+      "status": "proposed",
+      "hypothesis": "Skipped chunks should leave behind a lightweight semantic rehearsal trace.",
+      "expected_gain": "runtime with minimal quality loss",
+      "risk": "trace too weak to matter"
+    },
+    {
+      "id": "E14",
+      "name": "checkpoint_bridge_memory",
+      "family": "local-mutation",
+      "status": "proposed",
+      "hypothesis": "Use sparse bridge checkpoints between compressed long-range state and recent detailed cache.",
+      "expected_gain": "cheap long-range reuse",
+      "risk": "bridge logic may only duplicate cache"
+    },
+    {
+      "id": "E15",
+      "name": "proto_chunk_editor",
+      "family": "contrarian",
+      "status": "proposed",
+      "hypothesis": "Accumulate proto-edits at the chunk level and only materialize them if they survive utility filtering.",
+      "expected_gain": "fewer unnecessary writes",
+      "risk": "proto path may add delay without benefit"
+    },
+    {
+      "id": "E16",
+      "name": "dual_store_semantic_episodic",
+      "family": "moonshot",
+      "status": "proposed",
+      "hypothesis": "Keep a very cheap semantic compressed store and a tiny episodic detail store with separate budgets.",
+      "expected_gain": "sample efficiency, long-range reuse",
+      "risk": "coordination overhead"
+    },
+    {
+      "id": "E17",
+      "name": "microcell_memory_world",
+      "family": "local-mutation",
+      "status": "proposed",
+      "hypothesis": "Shrink the expensive memory world and rely on better routing rather than more cells.",
+      "expected_gain": "runtime, memory footprint",
+      "risk": "capacity collapse"
+    },
+    {
+      "id": "E18",
+      "name": "quantized_memory_bank",
+      "family": "moonshot",
+      "status": "proposed",
+      "hypothesis": "Quantize stored memory banks aggressively while keeping transport state higher precision.",
+      "expected_gain": "memory bandwidth, per-watt proxy",
+      "risk": "quality loss, training instability"
+    },
+    {
+      "id": "E19",
+      "name": "teacher_student_sparse_memory",
+      "family": "moonshot",
+      "status": "proposed",
+      "hypothesis": "Train a richer memory model, then distill into a cheaper sparse-memory student.",
+      "expected_gain": "sample efficiency in deployment model",
+      "risk": "two-stage training cost"
+    },
+    {
+      "id": "E20",
+      "name": "retrieval_eviction_rhm",
+      "family": "structural",
+      "status": "proposed",
+      "hypothesis": "Make cell retention and eviction explicitly learned from future usefulness and retrieval frequency.",
+      "expected_gain": "memory efficiency, robustness",
+      "risk": "eviction policy may learn trivial recency"
+    }
+  ]
+}
+

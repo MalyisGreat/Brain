@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "name": "locked_context_phase_window_v1",
+    "seq_len": 64,
+    "input_dim": 4,
+    "context_dim": 3,
+    "slow_period": 32,
+    "preferred_interval": 4,
+    "wrong_intervals": [
+      2,
+      7,
+      9
+    ],
+    "phase_width": 0.42,
+    "good_amplitude": 0.62,
+    "bad_amplitudes": [
+      0.25,
+      1.2
+    ],
+    "noise_std": 0.035,
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "train_size": 512,
+    "val_size": 128,
+    "test_size": 128
+  },
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\shared_benchmark\\splits\\train.pt",
+      "sha256": "0e14a5a92db7dc1d83fdbbeb59d497c4ad7b06233cf44ed160ab738ee5f8af47",
+      "size": 512,
+      "seed": 31415
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\shared_benchmark\\splits\\val.pt",
+      "sha256": "6f4865d70449b6ea31ce97f31818f3e6bfa1b983fabab8b13af8d1c979243858",
+      "size": 128,
+      "seed": 27182
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\shared_benchmark\\splits\\test.pt",
+      "sha256": "92f8a14a60b18460ec4716eb7f117374b0d02f023a8e0ee9a17b64a947f97cc4",
+      "size": 128,
+      "seed": 16180
+    }
+  },
+  "leak_policy": {
+    "train_seed": 31415,
+    "val_seed": 27182,
+    "test_seed": 16180,
+    "rule": "Architectures may train only on train split; val/test are fixed held-out artifacts."
+  }
+}

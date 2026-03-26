@@ -1,0 +1,28 @@
+{
+  "model": "compute_celllite_condskip",
+  "params": 135701,
+  "runtime_sec": 58.89352990000043,
+  "mean_step_sec": 1.1396220166643616,
+  "train_tokens_per_sec": 1347.8153085317047,
+  "forward_tokens_per_sec": 3793.913905075455,
+  "peak_memory_mb": 39.681640625,
+  "curve": [
+    {
+      "step": 0,
+      "loss": 5.633190363073927,
+      "token_accuracy": 0.019043259327077136
+    },
+    {
+      "step": 3,
+      "loss": 4.699181183221057,
+      "token_accuracy": 0.10872053101396201
+    },
+    {
+      "step": 6,
+      "loss": 3.763013052236409,
+      "token_accuracy": 0.15106431677729457
+    }
+  ],
+  "best_val_loss": 3.763013052236409,
+  "final_token_accuracy": 0.15106431677729457
+}

@@ -1,0 +1,79 @@
+{
+  "spec": {
+    "name": "story_continuation_fit_v1",
+    "description": "Choose the coherent continuation of a short story.",
+    "genre": "story",
+    "context_dim": 16,
+    "max_seq_len": 160,
+    "vocab_size": 512
+  },
+  "vocab_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\vocab.json",
+  "splits": {
+    "train": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\story_continuation_fit_v1\\splits\\train.pt",
+      "sha256": "9522db433bd723f028cce04be4c193160549fe25baf60b02e298deb6ed055199",
+      "size": 80,
+      "source_count": 20,
+      "positive_count": 20,
+      "negative_count": 60,
+      "mean_tokens": 92.325,
+      "mean_oov_tokens": 30.125,
+      "unique_topics": [
+        "apartment leak",
+        "bakery delivery",
+        "dance recital",
+        "debate finals",
+        "election canvassing",
+        "ferry engine delay",
+        "fishing dock repair",
+        "flood volunteers",
+        "hiking storm",
+        "jazz rehearsal",
+        "mountain lodge kitchen",
+        "museum shipment",
+        "night shift in a clinic",
+        "orchard frost",
+        "pottery kiln",
+        "robotics club",
+        "soccer semifinal",
+        "startup demo",
+        "train station reunion",
+        "wedding rehearsal"
+      ]
+    },
+    "val": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\story_continuation_fit_v1\\splits\\val.pt",
+      "sha256": "dbdf84f48985bca21fc14e96f59f1ecc1d2244bddbdaee1b41e6ae5025875572",
+      "size": 16,
+      "source_count": 4,
+      "positive_count": 4,
+      "negative_count": 12,
+      "mean_tokens": 97.1875,
+      "mean_oov_tokens": 34.125,
+      "unique_topics": [
+        "animal shelter",
+        "astronomy camp",
+        "courier route",
+        "library archive"
+      ]
+    },
+    "test": {
+      "path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\language_benchmark\\data\\story_continuation_fit_v1\\splits\\test.pt",
+      "sha256": "128940f75eb7530f1e4a9ab4e5e9a92b04867c01ba8b28bc7397c0799a9fb935",
+      "size": 24,
+      "source_count": 6,
+      "positive_count": 6,
+      "negative_count": 18,
+      "mean_tokens": 93.66666666666667,
+      "mean_oov_tokens": 34.25,
+      "unique_topics": [
+        "chess tournament",
+        "language exam",
+        "mechanic apprenticeship",
+        "neighborhood blackout",
+        "newspaper deadline",
+        "school play understudy"
+      ]
+    }
+  }
+}

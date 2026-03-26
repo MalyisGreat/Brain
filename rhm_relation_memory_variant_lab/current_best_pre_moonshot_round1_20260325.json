@@ -1,0 +1,35 @@
+{
+  "date": "2026-03-25",
+  "best_variant_name": "compute_celllite_condskip",
+  "selection_basis": "best compute-base winner from the 10-idea screen, surviving stage-2 rerun and stage-3 seed-1 verification with both lower FineWeb validation loss and meaningfully better runtime than the prior champion",
+  "notes": [
+    "compute_celllite_condskip is the new compute-base champion for this RHM family.",
+    "It reduces the entity and relation-cell world, tightens conditional relation use, and keeps chunked sparse memory updates.",
+    "On the stage-2 benchmark it beat research_sparse_assoclite on both loss and speed, and it stayed ahead again on the stage-3 verification run.",
+    "The old champion research_sparse_assoclite is preserved in current_best_pre_compute_round1_20260325.json and remains useful as a language-first reference point.",
+    "Native-task behavior regressed slightly, so this promotion is specifically for the compute-base objective, not a claim that it is the best all-around relational variant."
+  ],
+  "best_runtime_compare": {
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\compute_base_round1\\stage3_verify_seed1.json",
+    "best_val_loss": 3.3504159453805236,
+    "final_token_accuracy": 0.1603570611123827,
+    "runtime_sec": 43.45817269998952,
+    "mean_step_sec": 1.1348007500055246
+  },
+  "previous_quality_champion": {
+    "variant_name": "research_sparse_assoclite",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\compute_base_round1\\stage3_verify_seed1.json",
+    "best_val_loss": 3.382945418679815,
+    "final_token_accuracy": 0.15878538185702296,
+    "runtime_sec": 50.86656409999705,
+    "mean_step_sec": 1.3302915124913852
+  },
+  "previous_efficiency_champion": {
+    "variant_name": "research_sparse_assoclite_chunkresid",
+    "summary_path": "e:\\DEVNEW\\workspace\\20260323_resonant_moonshot\\rhm_relation_memory_variant_lab\\compute_base_round1\\summary.json",
+    "best_val_loss": 3.322689342575178,
+    "final_token_accuracy": 0.15974670023651483,
+    "runtime_sec": 64.39665999999852,
+    "mean_step_sec": 1.1436249599966686
+  }
+}

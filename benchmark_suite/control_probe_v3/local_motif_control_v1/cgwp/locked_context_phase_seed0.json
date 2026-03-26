@@ -1,0 +1,34 @@
+{
+  "benchmark_name": "local_motif_control_v1",
+  "seed": 0,
+  "params": 475,
+  "best_epoch": 3,
+  "val_loss": 0.6775733530521393,
+  "val_accuracy": 0.6953125,
+  "test_loss": 1.098915457725525,
+  "test_accuracy": 0.5625,
+  "runtime_sec": 3.2662772000039695,
+  "manifest_sha256": "f4456d396764f76093a235f1868c9d24e6542e31329469239b50592e818883ae",
+  "split_sha256": {
+    "train": "03c44b41c0f4bebf400127f53c2f6235f5f2f6d785846343845e0e8711acf0b6",
+    "val": "42ddf481ef9b213b56b22fef1c7b91d8c94ea5f0865431900588b6ae9f75cbcc",
+    "test": "42a2462a1dfafb34c3975491cfab443034d3f5175cccfcee5cb371e713c2a86f"
+  },
+  "aux_metrics": {
+    "event_rate": 0.14834964275360107,
+    "active_fraction": 0.75,
+    "mask_sparsity": 0.6666666865348816,
+    "effective_weight_sparsity": 0.6666666865348816
+  },
+  "config": {
+    "epochs": 3,
+    "train_batch_size": 32,
+    "eval_batch_size": 64,
+    "lr": 0.003,
+    "weight_decay": 0.0,
+    "selection_metric": "val_accuracy",
+    "max_train_batches": null,
+    "max_eval_batches": null,
+    "device": "cpu"
+  }
+}
